@@ -1,15 +1,23 @@
 /**
  * ============================================================================
- *  KUCHKA PSEUDO-SERVER  v1.1
+ *  KUCHKA PSEUDO-SERVER  v1.3
  * ============================================================================
  *  Псевдо-локальный сервер для игры (Egret + protobuf), работающий целиком
  *  в браузере пользователя. Перехватывает:
  *    - XMLHttpRequest  (HTTP-эндпоинты mlogin/*, api/*) -> отдаёт локальный JSON
  *    - WebSocket       (протокол falcon.GameSocket)     -> эмулирует игровой сервер
  *
- *  Всё игровое состояние (аккаунт, атрибуты роли, кэш ответов сервера)
- *  сохраняется в localStorage браузера ("кеш браузера"), поэтому данные
- *  переживают перезагрузку страницы и перезаходы.
+ *  Всё игровое состояние (аккаунт, герои, прогресс кампании, атрибуты роли,
+ *  кэш ответов сервера) сохраняется в localStorage браузера ("кеш браузера"),
+ *  поэтому данные переживают перезагрузку страницы и перезаходы.
+ *
+ *  v1.3: восстановлены данные, которые выдавал настоящий сервер:
+ *    - стартовые герои (пуш 56) со статами;
+ *    - предпросмотр боя (173 -> battle.S2c_display);
+ *    - полный бой кампании (1067 -> battle.S2c_start) с составом врагов
+ *      из конфигов игры и статами по формулам клиента;
+ *    - состав врагов уровня (1528);
+ *    - итог боя (102) с продвижением прогресса кампании.
  *
  *  Форматы пакетов (big-endian, как egret.ByteArray):
  *    Клиент -> Сервер : [msgId u16][crc16 u16][seq u32][protobuf payload]
@@ -22,7 +30,7 @@
 (function () {
     'use strict';
 
-    var VERSION = '1.1';
+    var VERSION = '1.3';
     var TAG = '%c[PseudoServer]';
     var TAG_STYLE = 'color:#0a7d32;font-weight:bold';
 
@@ -76,6 +84,8 @@
 
     var store = {
         account: lsGet('account', null),   // {uid,name,sex,created_at}
+        heroes:  lsGet('heroes',  []),     // стартовые герои: [{id,heroNo,rare,grade,score}]
+        campaign: lsGet('campaign', null), // прогресс кампании {chapter_id, pass_id}
         attrs:   lsGet('attrs',   {}),     // числовые атрибуты: {attrId: value}
         sattrs:  lsGet('sattrs',  {}),     // строковые атрибуты: {key: value}
         cache:   lsGet('cache',   {}),     // кэш ответов: {msgId: base64}
@@ -90,6 +100,8 @@
 
     function persist() {
         lsSet('account', store.account);
+        lsSet('heroes',  store.heroes);
+        lsSet('campaign', store.campaign);
         lsSet('attrs',   store.attrs);
         lsSet('sattrs',  store.sattrs);
         lsSet('cache',   store.cache);
@@ -236,7 +248,6 @@
         14: 'HeroCoin', 32: 'HeadFrame', 33: 'HeroGridCnt', 34: 'HeroMaxGridCnt',
         41: 'CorpId', 52: 'CamPass', 94: 'VipState'
     };
-    var STRING_ATTRS = { Name: 1, Urs: 1, ClubName: 1, ArmyClubName: 1 };
 
     function engineDay() {
         var first = store.meta.first_launch || Date.now();
@@ -249,12 +260,6 @@
         for (var id in BASE_ATTRS) {
             if (store.attrs[id] === undefined) store.attrs[id] = BASE_ATTRS[id];
         }
-    }
-
-    /** Получить значение атрибута по числовому id */
-    function getAttr(id) {
-        if (store.attrs[id] !== undefined) return store.attrs[id];
-        return BASE_ATTRS[id] !== undefined ? BASE_ATTRS[id] : 0;
     }
 
     /** Внутренние хэндлеры, требующие особой логики */
@@ -301,11 +306,13 @@
             store.attrs = {};
             store.sattrs = {};
             store.cache = {}; // новая роль — сбрасываем кэш прошлых ответов
+            store.campaign = null;
             ensureAccountDefaults();
             store.attrs[1] = uid;
             store.attrs[6] = sex;
             store.sattrs['Name'] = name;
             store.sattrs['Urs'] = SAVE_SLOT;
+            seedHeroes();
             addLog('создан аккаунт uid=' + uid + ' name=' + name);
             log('создан новый аккаунт:', name, 'uid=' + uid);
             persist();
@@ -332,11 +339,12 @@
             r.server_name = window.AppVars.serverName;
             r.login_day = engineDay();
             r.last_onlinesce = 0;
-            // после верификации пушим серверное время (клиент слушает 181) и держим интервал
+            // после верификации: пушим время (181), список героев (56), держим интервал
             return {
                 bytes: p.response.encode(r).finish(),
                 after: function (sock) {
                     pushServerTime(sock);
+                    pushHeroFrame(sock);
                     if (!sock._timeTimer) {
                         sock._timeTimer = setInterval(function () {
                             if (sock._alive) pushServerTime(sock);
@@ -412,35 +420,297 @@
         },
 
         /** 157 campaign.C2s_campaign -> campaign.S2c_campaign (прогресс кампании).
-         *  Данные вычисляем ИЗ КОНФИГА ИГРЫ: первая глава + первый уровень.
-         *  chapter_id=0 невалиден и ломал battleInfoBack (reading 'PassId'). */
+         *  Используем сохранённый прогресс; для новой роли — первая глава из конфига. */
         157: function () {
             var p = getProto(157);
             var r = new p.response();
-            var chapterId = 1, passId = 10001;
-            try {
-                var data = window.Conf && window.Conf.CampaignData;
-                if (data) {
-                    var keys = Object.keys(data);
-                    for (var i = 0; i < keys.length; i++) {
-                        var ch = data[keys[i]];
-                        if (ch && ch.PassId && Object.keys(ch.PassId).length) {
-                            chapterId = +keys[i] || (1e-4 * (+Object.keys(ch.PassId)[0]) | 0);
-                            passId = +Object.keys(ch.PassId)[0];
-                            break;
-                        }
-                    }
-                }
-            } catch (e) { warn('campaign conf read failed:', e && e.message); }
-            r.player_pass = [];          // новая роль: ничего не пройдено
-            r.chapter_id = chapterId;
-            r.pass_id = passId;
+            var prog = campaignProgress();
+            r.player_pass = [];          // пройденные уровни (для новой роли пусто)
+            r.chapter_id = prog.chapter_id;
+            r.pass_id = prog.pass_id;
             r.state = 0;                 // 0 = текущий уровень не пройден
             r.time = 0;
-            log('кампания: chapter=' + chapterId + ' pass=' + passId);
+            log('кампания: chapter=' + r.chapter_id + ' pass=' + r.pass_id);
+            return { bytes: p.response.encode(r).finish() };
+        },
+
+        /** 173 campaign.C2s_battle_start -> battle.S2c_display (предпросмотр боя) */
+        173: function () {
+            var p = getProto(173);
+            var r = new p.response();
+            var prog = campaignProgress();
+            r.fid = String(prog.pass_id);
+            r.battle_type = 1;
+            // свой отряд (формирование из сохранённых героев)
+            r.owarlist = (store.heroes || []).slice(0, 5).map(function (h, i) {
+                var w = new window.battle.Battle_ownside_warrior();
+                w.hero_id = String(h.id);
+                w.pos = i + 1;
+                return w;
+            });
+            // предпросмотр врагов из конфига главы
+            var cm = chapterMonsters(prog.chapter_id);
+            if (cm) {
+                r.ewarlist = cm.mons.map(function (m, i) {
+                    var w = new window.battle.Battle_display_enemy_warrior();
+                    var md = (window.Conf.MonsterData || {})[String(m.MonsterNo)] || {};
+                    w.no = m.MonsterNo;
+                    w.enemy_id = 'm_' + m.MonsterNo + '_' + i;
+                    w.pos = m.Pos || (i + 1);
+                    w.name = md.Name || '';
+                    w.rare = m.Rare || 1;
+                    w.grade = m.Grade || 1;
+                    w.modle = String(md.Modle || '');
+                    w.camp = md.Camp || 2;
+                    w.career = md.Career || 1;
+                    return w;
+                });
+            }
+            log('предпросмотр боя ' + r.fid + ': врагов ' + (r.ewarlist ? r.ewarlist.length : 0));
+            return { bytes: p.response.encode(r).finish() };
+        },
+
+        /** 1067 campaign.C2s_battle_start -> battle.S2c_start (полные данные боя) */
+        1067: function () {
+            var p = getProto(1067);
+            var r = new p.response();
+            var prog = campaignProgress();
+            r.fid = String(prog.pass_id);
+            r.battle_type = 1;
+            r.time = 0;              // 0 = без лимита времени
+            r.is_losecheck = 0;
+            // свой отряд со статами
+            r.owarlist = (store.heroes || []).slice(0, 5).map(function (h, i) {
+                var w = new window.battle.Battle_ownside_warrior_enc();
+                w.hero_id = String(h.id);
+                w.pos = i + 1;
+                w.i_attr = heroAttrList(h);
+                return w;
+            });
+            // враги со статами из формулы клиента
+            var cm = chapterMonsters(prog.chapter_id);
+            if (cm) {
+                r.ewarlist = cm.mons.map(function (m, i) {
+                    var w = new window.battle.Battle_enemy_warrior();
+                    var md = (window.Conf.MonsterData || {})[String(m.MonsterNo)] || {};
+                    w.no = m.MonsterNo;
+                    w.enemy_id = 'm_' + m.MonsterNo + '_' + i;
+                    w.pos = m.Pos || (i + 1);
+                    w.name = md.Name || '';
+                    w.rare = m.Rare || 1;
+                    w.grade = m.Grade || 1;
+                    w.fgrade = m.FGrade || m.Grade || 1;
+                    w.modle = String(md.Modle || '');
+                    w.camp = md.Camp || 2;
+                    w.career = md.Career || 1;
+                    w.ragekill = md.RageKill || 0;
+                    w.exlusive_grade = 0;
+                    w.score = 1000;
+                    w.i_attr = monsterAttrList(m.MonsterNo, m.Grade || 1);
+                    return w;
+                });
+            }
+            log('старт боя ' + r.fid + ': героев ' + r.owarlist.length + ', врагов ' + (r.ewarlist ? r.ewarlist.length : 0));
+            return { bytes: p.response.encode(r).finish() };
+        },
+
+        /** 1528 battle.C2s_GetMonsPosInfos -> S2c_GetMonsPosInfos (состав врагов уровня) */
+        1528: function (req) {
+            var p = getProto(1528);
+            var r = new p.response();
+            var battleNo = req && req.battle_no;
+            var mons = null;
+            if (battleNo && window.Conf.BattleData[String(battleNo)]) {
+                mons = window.Conf.BattleData[String(battleNo)].MonsterPosInfos;
+            }
+            if (!mons) {
+                var prog = campaignProgress();
+                var cm = chapterMonsters(prog.chapter_id);
+                mons = cm && cm.mons;
+            }
+            if (mons) {
+                r.mons_infos = mons.map(function (m) {
+                    return { MonsterNo: m.MonsterNo, Pos: m.Pos, Rare: m.Rare || 1, FGrade: m.FGrade || 0, Grade: m.Grade || 1 };
+                });
+                r.leader_pos = mons.length ? mons[mons.length - 1].Pos : 0;
+            }
+            return { bytes: p.response.encode(r).finish() };
+        },
+
+        /** 102 battle.C2s_finish -> battle.S2c_finish (итог боя + прогресс кампании).
+         *  При победе (result=1) продвигаем сохранённый прогресс уровня. */
+        102: function (req) {
+            var p = getProto(102);
+            var r = new p.response();
+            var fid = req && req.fid;
+            var result = req && req.result || 0;
+            r.fid = String(fid || '');
+            r.result = result;
+            log('итог боя ' + r.fid + ': result=' + result);
+            if (result === 1 && fid) {
+                try {
+                    var passId = parseInt(fid, 10);
+                    if (passId > 0) {
+                        var chapterId = 1e-4 * passId | 0;
+                        var conf = window.Conf.CampaignData[String(chapterId)];
+                        var nextPass = passId + 1;
+                        if (!conf || !conf.PassId[String(nextPass)]) {
+                            // глава пройдена — ищем следующую главу
+                            var keys = Object.keys(window.Conf.CampaignData).map(Number).sort(function (a, b) { return a - b; });
+                            var idx = keys.indexOf(chapterId);
+                            if (idx >= 0 && idx + 1 < keys.length) {
+                                var nch = window.Conf.CampaignData[String(keys[idx + 1])];
+                                if (nch && nch.PassId) {
+                                    chapterId = keys[idx + 1];
+                                    nextPass = +Object.keys(nch.PassId)[0];
+                                }
+                            }
+                        }
+                        if (conf && conf.PassId[String(nextPass)] || store.campaign) {
+                            store.campaign = { chapter_id: chapterId, pass_id: nextPass };
+                            persist();
+                            log('прогресс кампании: chapter=' + chapterId + ' pass=' + nextPass);
+                        }
+                    }
+                } catch (e) { warn('campaign progress update failed:', e && e.message); }
+            }
             return { bytes: p.response.encode(r).finish() };
         }
     };
+
+    /* ======================================================================
+     * 5.1 ГЕРОИ И БОЙ (восстановление данных, которые выдавал сервер)
+     * ====================================================================== */
+    var STARTER_HEROES = [201, 202, 203, 204, 205]; // Волк, Мечник, Маг, Лучник, Разбойник
+
+    function seedHeroes() {
+        if (store.heroes && store.heroes.length) return;
+        store.heroes = STARTER_HEROES.map(function (no, i) {
+            return { id: String(90001 + i), heroNo: no, rare: 1, grade: 1, score: 1000 };
+        });
+        log('выданы стартовые герои:', STARTER_HEROES.join(', '));
+        persist();
+    }
+
+    /** Статы героя (как их раньше считал сервер): важные атрибуты + нули */
+    function heroAttrList(hero) {
+        var names = window.PROP_NAME || ['MaxHp', 'Ack', 'Def'];
+        var rare = hero.rare || 1;
+        var vals = {
+            MaxHp: 4000 + rare * 1000,
+            Ack: 600 + rare * 200,
+            Def: 100 + rare * 50,
+            AckSp: 1,
+            MoveSp: 200
+        };
+        return names.map(function (n) {
+            var item = new window.battle.Battle_attr_int_enc();
+            item.key = n;
+            item.value = vals[n] || 0;
+            item.encvalue = 0;
+            return item;
+        });
+    }
+
+    /** Множитель статов монстра по уровню (формула из клиента, createMonstersData) */
+    function gradeFactor(w, T) {
+        if (w === 0 || w === 1) {
+            return 2 * Math.pow(10, -9) * Math.pow(T, 4) - 8 * Math.pow(10, -6) * Math.pow(T, 3) + 0.016 * T * T - 0.3761 * T + 3;
+        }
+        if (w === 2) return Math.min(15 * T, 12000);
+        if (w === 14 || w === 15) return 1e4;
+        return 0;
+    }
+
+    /** Статы монстра (формула клиента): base * S * 1e-4 */
+    function monsterAttrList(monsterNo, grade) {
+        var names = window.PROP_NAME || ['MaxHp', 'Ack', 'Def'];
+        var base = (window.Conf.MonsterAttrData && window.Conf.MonsterAttrData[String(monsterNo)]) || {};
+        return names.map(function (n, w) {
+            var b = base[n] || 0;
+            var S = gradeFactor(w, grade || 1);
+            var item = new window.battle.Battle_attr_int_enc();
+            item.key = n;
+            item.value = Math.floor(b * S * 1e-4);
+            item.encvalue = 0;
+            return item;
+        });
+    }
+
+    /** Состав врагов для главы: HookBattleNo из конфига кампании (BattleData) */
+    function chapterMonsters(chapterId) {
+        try {
+            var conf = window.Conf.CampaignData[String(chapterId)] || window.Conf.CampaignData[chapterId];
+            if (!conf) return null;
+            var passKeys = Object.keys(conf.PassId || {});
+            if (!passKeys.length) return null;
+            var firstPass = conf.PassId[passKeys[0]];
+            var hookNos = firstPass.HookBattleNo || [];
+            for (var i = 0; i < hookNos.length; i++) {
+                var bd = window.Conf.BattleData[String(hookNos[i])];
+                if (bd && bd.MonsterPosInfos && bd.MonsterPosInfos.length) {
+                    return { hookNo: hookNos[i], mons: bd.MonsterPosInfos };
+                }
+            }
+        } catch (e) { warn('chapterMonsters failed:', e && e.message); }
+        return null;
+    }
+
+    /** Заполненный OneHeroInfo для пуша 56 */
+    function buildOneHeroInfo(hero) {
+        var OneHero = window.hero.OneHeroInfo;
+        var x = new OneHero();
+        x.Id = String(hero.id);
+        x.HeroNo = hero.heroNo;
+        x.Rare = hero.rare || 1;
+        x.Grade = hero.grade || 1;
+        x.Score = hero.score || 1000;
+        var names = window.PROP_NAME || ['MaxHp', 'Ack', 'Def'];
+        var rare = hero.rare || 1;
+        var vals = {
+            MaxHp: 4000 + rare * 1000,
+            Ack: 600 + rare * 200,
+            Def: 100 + rare * 50,
+            AckSp: 1,
+            MoveSp: 200
+        };
+        names.forEach(function (n) { if (vals[n] !== undefined) x[n] = vals[n]; });
+        return x;
+    }
+
+    /** Пуш полного списка героев (msg 56, push-формат) */
+    function pushHeroFrame(sock) {
+        try {
+            seedHeroes();
+            var proto = getProto(56);
+            if (!proto || !proto.response) return;
+            var frame = new proto.response();
+            frame.hinfo = store.heroes.map(buildOneHeroInfo);
+            sock._deliver(packetPush(56, proto.response.encode(frame).finish()));
+            log('выдан список героев: ' + frame.hinfo.length);
+        } catch (e) { warn('push 56 failed:', e && e.message); }
+    }
+
+    /** Прогресс кампании (или первая глава из конфига) */
+    function campaignProgress() {
+        if (store.campaign && store.campaign.chapter_id) return store.campaign;
+        var chapterId = 1, passId = 10001;
+        try {
+            var data = window.Conf && window.Conf.CampaignData;
+            if (data) {
+                var keys = Object.keys(data);
+                for (var i = 0; i < keys.length; i++) {
+                    var ch = data[keys[i]];
+                    if (ch && ch.PassId && Object.keys(ch.PassId).length) {
+                        chapterId = +keys[i] || (1e-4 * (+Object.keys(ch.PassId)[0]) | 0);
+                        passId = +Object.keys(ch.PassId)[0];
+                        break;
+                    }
+                }
+            }
+        } catch (e) { warn('campaign conf read failed:', e && e.message); }
+        return { chapter_id: chapterId, pass_id: passId };
+    }
 
     /** Пуш серверного времени (msg 181 login.S2c_ServerTime, push-формат без errCode) */
     function pushServerTime(sock) {
@@ -455,7 +725,7 @@
     }
 
     /* ID, ответ которых не кэшируется (динамические / на каждое действие) */
-    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 157: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
+    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 157: 1, 173: 1, 1067: 1, 1528: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
 
     /* ======================================================================
      * 6. ВИРТУАЛЬНЫЙ WEBSOCKET
@@ -711,6 +981,8 @@
                 version: VERSION,
                 slot: SAVE_SLOT,
                 account: store.account,
+                heroes: store.heroes,
+                campaign: store.campaign,
                 attrs: store.attrs,
                 sattrs: store.sattrs,
                 cached_msgs: Object.keys(store.cache),
@@ -719,7 +991,7 @@
             };
         },
         reset: function () {
-            ['account', 'attrs', 'sattrs', 'cache', 'meta', 'log'].forEach(function (k) {
+            ['account', 'heroes', 'campaign', 'attrs', 'sattrs', 'cache', 'meta', 'log'].forEach(function (k) {
                 try { localStorage.removeItem(LS_PREFIX + k); } catch (e) { /* noop */ }
             });
             log('сохранение слота "' + SAVE_SLOT + '" сброшено. Перезагрузите страницу.');
@@ -727,7 +999,8 @@
         exportSave: function () {
             return JSON.stringify({
                 v: VERSION, slot: SAVE_SLOT,
-                account: store.account, attrs: store.attrs, sattrs: store.sattrs,
+                account: store.account, heroes: store.heroes, campaign: store.campaign,
+                attrs: store.attrs, sattrs: store.sattrs,
                 cache: store.cache, meta: store.meta
             });
         },
@@ -735,6 +1008,8 @@
             try {
                 var data = typeof json === 'string' ? JSON.parse(json) : json;
                 if (data.account) store.account = data.account;
+                if (data.heroes) store.heroes = data.heroes;
+                if (data.campaign) store.campaign = data.campaign;
                 if (data.attrs) store.attrs = data.attrs;
                 if (data.sattrs) store.sattrs = data.sattrs;
                 if (data.cache) store.cache = data.cache;
