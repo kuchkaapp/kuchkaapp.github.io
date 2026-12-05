@@ -2,6 +2,7 @@
     "pseudo-server.js",
     "lib.min.js",
     "protobuf-bundles.min.js",
+    "proto-stubs.js",
     "thm.min.js",
     "timsort.js",    
 	"Box2dweb.js",
