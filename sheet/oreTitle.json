@@ -1,0 +1,5 @@
+{"file":"oreTitle.png","frames":{
+"ore_curr_png":{"x":120,"y":0,"w":83,"h":70,"offX":11,"offY":0,"sourceW":105,"sourceH":71},
+"ore_title_icon_png":{"x":0,"y":0,"w":118,"h":81,"offX":0,"offY":0,"sourceW":118,"sourceH":81},
+"ore_title_icon2_png":{"x":0,"y":83,"w":80,"h":18,"offX":0,"offY":0,"sourceW":80,"sourceH":18},
+"ore_title_name_png":{"x":120,"y":72,"w":108,"h":24,"offX":0,"offY":0,"sourceW":108,"sourceH":24}}}

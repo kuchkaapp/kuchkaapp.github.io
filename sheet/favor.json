@@ -1,0 +1,13 @@
+{"file":"favor.png","frames":{
+"favor_btm1_png":{"x":0,"y":135,"w":263,"h":74,"offX":0,"offY":0,"sourceW":263,"sourceH":74},
+"favor_btm2_png":{"x":0,"y":0,"w":297,"h":133,"offX":0,"offY":0,"sourceW":297,"sourceH":133},
+"favor_frame1_png":{"x":299,"y":0,"w":100,"h":100,"offX":0,"offY":0,"sourceW":100,"sourceH":100},
+"favor_heart_png":{"x":399,"y":135,"w":69,"h":60,"offX":0,"offY":0,"sourceW":69,"sourceH":60},
+"favor_heart1_png":{"x":401,"y":0,"w":78,"h":68,"offX":0,"offY":0,"sourceW":78,"sourceH":68},
+"favor_heart_btm_png":{"x":265,"y":135,"w":132,"h":80,"offX":0,"offY":0,"sourceW":132,"sourceH":80},
+"favor_tips1_png":{"x":276,"y":217,"w":169,"h":26,"offX":0,"offY":0,"sourceW":169,"sourceH":26},
+"favor_title_png":{"x":401,"y":70,"w":99,"h":20,"offX":0,"offY":0,"sourceW":99,"sourceH":20},
+"favor_title_hero_up_png":{"x":299,"y":102,"w":183,"h":31,"offX":0,"offY":0,"sourceW":183,"sourceH":31},
+"favor_title_info_png":{"x":365,"y":245,"w":73,"h":24,"offX":0,"offY":0,"sourceW":73,"sourceH":24},
+"favor_title_reward_png":{"x":276,"y":245,"w":87,"h":38,"offX":0,"offY":0,"sourceW":87,"sourceH":38},
+"favor_title_upgrade_png":{"x":0,"y":217,"w":274,"h":37,"offX":0,"offY":0,"sourceW":274,"sourceH":37}}}

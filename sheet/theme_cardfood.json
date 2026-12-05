@@ -1,0 +1,12 @@
+{"file":"theme_cardfood.png","frames":{
+"th_cardfood_btnbook_png":{"x":0,"y":103,"w":51,"h":52,"offX":0,"offY":0,"sourceW":51,"sourceH":52},
+"th_cardfood_btnshare_png":{"x":410,"y":72,"w":52,"h":51,"offX":0,"offY":0,"sourceW":52,"sourceH":51},
+"th_cardfood_menu_png":{"x":464,"y":99,"w":26,"h":24,"offX":0,"offY":0,"sourceW":26,"sourceH":24},
+"th_cardfood_newmenu_png":{"x":0,"y":0,"w":262,"h":37,"offX":0,"offY":0,"sourceW":262,"sourceH":37},
+"th_cardfood_reward_png":{"x":410,"y":39,"w":85,"h":31,"offX":0,"offY":1,"sourceW":87,"sourceH":33},
+"th_cardfood_shaer_png":{"x":464,"y":72,"w":44,"h":25,"offX":0,"offY":0,"sourceW":44,"sourceH":25},
+"th_cardfood_titlebook_png":{"x":0,"y":39,"w":65,"h":24,"offX":0,"offY":0,"sourceW":65,"sourceH":24},
+"th_cardfood_title_act_png":{"x":353,"y":0,"w":144,"h":37,"offX":0,"offY":0,"sourceW":144,"sourceH":37},
+"th_cardfood_valubg_png":{"x":264,"y":0,"w":87,"h":101,"offX":1,"offY":1,"sourceW":88,"sourceH":102},
+"th_cardfood_valuetxt_png":{"x":0,"y":65,"w":63,"h":23,"offX":0,"offY":0,"sourceW":63,"sourceH":23},
+"th_cardfood_wenhao_png":{"x":353,"y":39,"w":55,"h":67,"offX":15,"offY":11,"sourceW":88,"sourceH":88}}}

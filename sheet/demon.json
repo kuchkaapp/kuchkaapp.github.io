@@ -1,0 +1,6 @@
+{"file":"demon.png","frames":{
+"demon_btm_png":{"x":148,"y":60,"w":105,"h":25,"offX":0,"offY":0,"sourceW":105,"sourceH":25},
+"demon_help_png":{"x":148,"y":0,"w":58,"h":58,"offX":0,"offY":0,"sourceW":58,"sourceH":58},
+"demon_item_bg_png":{"x":0,"y":0,"w":146,"h":182,"offX":0,"offY":0,"sourceW":146,"sourceH":182},
+"demon_item_select_png":{"x":0,"y":184,"w":142,"h":176,"offX":0,"offY":0,"sourceW":142,"sourceH":176},
+"demon_reward_box_png":{"x":144,"y":184,"w":89,"h":87,"offX":0,"offY":0,"sourceW":89,"sourceH":87}}}

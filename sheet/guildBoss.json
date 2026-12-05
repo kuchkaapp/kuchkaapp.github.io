@@ -1,0 +1,13 @@
+{"file":"guildBoss.png","frames":{
+"guildBoss_alr_pass_png":{"x":862,"y":282,"w":131,"h":41,"offX":0,"offY":0,"sourceW":131,"sourceH":41},
+"guildBoss_bottom_png":{"x":582,"y":0,"w":166,"h":203,"offX":0,"offY":0,"sourceW":166,"sourceH":203},
+"guildBoss_btm_png":{"x":970,"y":325,"w":52,"h":78,"offX":0,"offY":0,"sourceW":52,"sourceH":78},
+"guildBoss_btm1_png":{"x":737,"y":205,"w":123,"h":100,"offX":0,"offY":0,"sourceW":123,"sourceH":100},
+"guildBoss_btm2_png":{"x":0,"y":0,"w":580,"h":333,"offX":0,"offY":0,"sourceW":580,"sourceH":333},
+"guildBoss_btn_rank_png":{"x":937,"y":205,"w":73,"h":73,"offX":0,"offY":0,"sourceW":73,"sourceH":73},
+"guildBoss_btn_reward_png":{"x":862,"y":205,"w":73,"h":75,"offX":0,"offY":0,"sourceW":73,"sourceH":75},
+"guildBoss_harm_title_png":{"x":737,"y":325,"w":163,"h":28,"offX":0,"offY":0,"sourceW":163,"sourceH":28},
+"guildBoss_head_select_png":{"x":582,"y":205,"w":153,"h":130,"offX":0,"offY":0,"sourceW":153,"sourceH":130},
+"guildBoss_lock_png":{"x":902,"y":325,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"guildBoss_rank_title_png":{"x":750,"y":0,"w":93,"h":23,"offX":0,"offY":0,"sourceW":93,"sourceH":23},
+"guildBoss_title_png":{"x":845,"y":0,"w":67,"h":20,"offX":0,"offY":0,"sourceW":67,"sourceH":20}}}

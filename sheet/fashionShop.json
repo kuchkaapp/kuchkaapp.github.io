@@ -1,0 +1,16 @@
+{"file":"fashionShop.png","frames":{
+"fashop_back1_png":{"x":536,"y":0,"w":160,"h":236,"offX":0,"offY":0,"sourceW":160,"sourceH":236},
+"fashop_back2_png":{"x":536,"y":238,"w":150,"h":226,"offX":5,"offY":4,"sourceW":160,"sourceH":236},
+"fashop_back3_png":{"x":0,"y":0,"w":534,"h":281,"offX":0,"offY":0,"sourceW":534,"sourceH":281},
+"fashop_ba_0_png":{"x":202,"y":466,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"fashop_ba_1_png":{"x":262,"y":466,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"fashop_ba_2_png":{"x":322,"y":466,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"fashop_ba_3_png":{"x":382,"y":466,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"fashop_ba_4_png":{"x":442,"y":466,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"fashop_ba_5_png":{"x":502,"y":466,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"fashop_best_icon_png":{"x":688,"y":412,"w":62,"h":33,"offX":0,"offY":0,"sourceW":62,"sourceH":33},
+"fashop_buy_btn_png":{"x":688,"y":238,"w":124,"h":117,"offX":0,"offY":0,"sourceW":124,"sourceH":117},
+"fashop_buy_btn1_png":{"x":0,"y":466,"w":158,"h":36,"offX":0,"offY":0,"sourceW":158,"sourceH":36},
+"fashop_free_icon_png":{"x":160,"y":466,"w":40,"h":41,"offX":0,"offY":0,"sourceW":40,"sourceH":41},
+"fashop_po_icon_png":{"x":688,"y":357,"w":62,"h":53,"offX":0,"offY":0,"sourceW":62,"sourceH":53},
+"fashop_tit_2_png":{"x":688,"y":447,"w":68,"h":24,"offX":0,"offY":0,"sourceW":68,"sourceH":24}}}

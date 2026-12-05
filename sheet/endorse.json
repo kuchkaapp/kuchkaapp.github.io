@@ -1,0 +1,7 @@
+{"file":"endorse.png","frames":{
+"ed_guide_btn1_png":{"x":0,"y":0,"w":179,"h":62,"offX":0,"offY":0,"sourceW":179,"sourceH":62},
+"ed_guide_btn2_png":{"x":181,"y":0,"w":179,"h":62,"offX":0,"offY":0,"sourceW":179,"sourceH":62},
+"ed_guide_btn3_png":{"x":0,"y":64,"w":179,"h":62,"offX":0,"offY":0,"sourceW":179,"sourceH":62},
+"ed_guide_condBg_png":{"x":360,"y":89,"w":118,"h":22,"offX":0,"offY":0,"sourceW":118,"sourceH":22},
+"ed_guide_item_png":{"x":362,"y":0,"w":87,"h":87,"offX":0,"offY":0,"sourceW":87,"sourceH":87},
+"ed_guide_timeBg_png":{"x":181,"y":64,"w":177,"h":26,"offX":0,"offY":0,"sourceW":177,"sourceH":26}}}

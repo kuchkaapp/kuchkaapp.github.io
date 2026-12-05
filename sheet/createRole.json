@@ -1,0 +1,9 @@
+{"file":"createRole.png","frames":{
+"createRole_bottom_png":{"x":0,"y":0,"w":419,"h":360,"offX":0,"offY":0,"sourceW":419,"sourceH":360},
+"createRole_btn_png":{"x":0,"y":362,"w":160,"h":48,"offX":0,"offY":0,"sourceW":160,"sourceH":48},
+"createRole_btn_refresh_png":{"x":421,"y":220,"w":39,"h":41,"offX":1,"offY":1,"sourceW":40,"sourceH":42},
+"createRole_name_bottom_png":{"x":462,"y":220,"w":46,"h":31,"offX":0,"offY":0,"sourceW":46,"sourceH":32},
+"createRole_sex0_png":{"x":421,"y":0,"w":63,"h":53,"offX":0,"offY":0,"sourceW":63,"sourceH":53},
+"createRole_sex0_2_png":{"x":421,"y":55,"w":63,"h":53,"offX":0,"offY":0,"sourceW":63,"sourceH":53},
+"createRole_sex1_png":{"x":421,"y":110,"w":63,"h":53,"offX":0,"offY":0,"sourceW":63,"sourceH":53},
+"createRole_sex1_2_png":{"x":421,"y":165,"w":63,"h":53,"offX":0,"offY":0,"sourceW":63,"sourceH":53}}}

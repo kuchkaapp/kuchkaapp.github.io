@@ -1,0 +1,5 @@
+{"file":"lotteryHero.png","frames":{
+"lotteryHero_btn1_png":{"x":534,"y":0,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"lotteryHero_free_png":{"x":611,"y":0,"w":167,"h":23,"offX":0,"offY":0,"sourceW":167,"sourceH":23},
+"lotteryHero_rewBg_png":{"x":0,"y":0,"w":532,"h":81,"offX":0,"offY":0,"sourceW":532,"sourceH":81},
+"lotteryHero_skill_txt_png":{"x":780,"y":0,"w":96,"h":22,"offX":0,"offY":0,"sourceW":96,"sourceH":22}}}

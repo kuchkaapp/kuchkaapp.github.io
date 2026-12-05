@@ -1,0 +1,11 @@
+{"file":"jadeActFont.png","frames":{
+"0":{"x":36,"y":0,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"1":{"x":36,"y":68,"w":10,"h":21,"offX":4,"offY":2,"sourceW":20,"sourceH":25},
+"2":{"x":18,"y":0,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"3":{"x":18,"y":23,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"4":{"x":18,"y":46,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"5":{"x":36,"y":23,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"6":{"x":36,"y":46,"w":16,"h":20,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"7":{"x":0,"y":46,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"8":{"x":0,"y":23,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25},
+"9":{"x":0,"y":0,"w":16,"h":21,"offX":2,"offY":2,"sourceW":20,"sourceH":25}}}

@@ -1,0 +1,15 @@
+{"file":"answer.png","frames":{
+"anser_btn_1_png":{"x":298,"y":233,"w":185,"h":53,"offX":0,"offY":0,"sourceW":185,"sourceH":53},
+"anser_btn_2_png":{"x":0,"y":272,"w":173,"h":41,"offX":6,"offY":6,"sourceW":185,"sourceH":53},
+"answer_icon_1_png":{"x":0,"y":452,"w":32,"h":32,"offX":0,"offY":0,"sourceW":32,"sourceH":32},
+"answer_icon_2_png":{"x":100,"y":315,"w":22,"h":22,"offX":5,"offY":5,"sourceW":32,"sourceH":32},
+"answer_icon_3_png":{"x":0,"y":0,"w":296,"h":270,"offX":0,"offY":0,"sourceW":296,"sourceH":270},
+"answer_icon_d_png":{"x":186,"y":346,"w":58,"h":44,"offX":0,"offY":0,"sourceW":58,"sourceH":45},
+"answer_icon_u_png":{"x":0,"y":413,"w":37,"h":37,"offX":0,"offY":0,"sourceW":37,"sourceH":45},
+"answer_reward_bg_png":{"x":298,"y":0,"w":142,"h":231,"offX":0,"offY":0,"sourceW":142,"sourceH":231},
+"answer_text_1_png":{"x":100,"y":432,"w":112,"h":25,"offX":0,"offY":0,"sourceW":112,"sourceH":25},
+"answer_text_2_png":{"x":0,"y":389,"w":97,"h":22,"offX":0,"offY":0,"sourceW":97,"sourceH":22},
+"answer_text_3_png":{"x":175,"y":272,"w":98,"h":72,"offX":0,"offY":0,"sourceW":98,"sourceH":72},
+"answer_text_4_png":{"x":0,"y":315,"w":98,"h":72,"offX":0,"offY":0,"sourceW":98,"sourceH":72},
+"answer_text_5_png":{"x":275,"y":288,"w":84,"h":84,"offX":0,"offY":0,"sourceW":84,"sourceH":84},
+"answer_text_6_png":{"x":100,"y":346,"w":84,"h":84,"offX":0,"offY":0,"sourceW":84,"sourceH":84}}}

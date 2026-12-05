@@ -1,0 +1,15 @@
+{"file":"worldCup.png","frames":{
+"worldCup_bet_png":{"x":424,"y":207,"w":59,"h":44,"offX":0,"offY":0,"sourceW":59,"sourceH":44},
+"worldCup_btn1_png":{"x":437,"y":0,"w":36,"h":37,"offX":0,"offY":0,"sourceW":36,"sourceH":37},
+"worldCup_price_png":{"x":100,"y":132,"w":89,"h":89,"offX":0,"offY":0,"sourceW":89,"sourceH":89},
+"worldCup_question_png":{"x":424,"y":160,"w":85,"h":45,"offX":0,"offY":0,"sourceW":85,"sourceH":45},
+"worldCup_shop_png":{"x":346,"y":160,"w":76,"h":75,"offX":0,"offY":0,"sourceW":76,"sourceH":75},
+"worldCup_tab1_png":{"x":0,"y":132,"w":98,"h":98,"offX":16,"offY":16,"sourceW":130,"sourceH":130},
+"worldCup_tab2_png":{"x":0,"y":0,"w":130,"h":130,"offX":0,"offY":0,"sourceW":130,"sourceH":130},
+"worldCup_tab3_png":{"x":100,"y":223,"w":244,"h":26,"offX":0,"offY":0,"sourceW":244,"sourceH":26},
+"worldCup_tab4_png":{"x":191,"y":132,"w":244,"h":26,"offX":0,"offY":0,"sourceW":244,"sourceH":26},
+"worldCup_tab_txt1_png":{"x":191,"y":160,"w":82,"h":23,"offX":0,"offY":0,"sourceW":82,"sourceH":23},
+"worldCup_tab_txt2_png":{"x":191,"y":185,"w":82,"h":23,"offX":0,"offY":0,"sourceW":82,"sourceH":23},
+"worldCup_tab_txt3_png":{"x":132,"y":0,"w":82,"h":23,"offX":0,"offY":0,"sourceW":82,"sourceH":23},
+"worldCup_tick_png":{"x":275,"y":160,"w":47,"h":38,"offX":0,"offY":0,"sourceW":48,"sourceH":38},
+"worldCup_vs_png":{"x":437,"y":39,"w":43,"h":23,"offX":0,"offY":0,"sourceW":43,"sourceH":23}}}

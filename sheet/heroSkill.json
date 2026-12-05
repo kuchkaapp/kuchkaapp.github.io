@@ -1,0 +1,5 @@
+{"file":"heroSkill.png","frames":{
+"hero_details_grade_back_png":{"x":0,"y":76,"w":38,"h":16,"offX":0,"offY":0,"sourceW":38,"sourceH":16},
+"hero_details_skills_back1_png":{"x":0,"y":0,"w":80,"h":74,"offX":0,"offY":0,"sourceW":80,"sourceH":74},
+"hero_details_skills_back2_png":{"x":82,"y":0,"w":72,"h":72,"offX":0,"offY":0,"sourceW":72,"sourceH":72},
+"hero_details_skills_title_1_png":{"x":82,"y":74,"w":37,"h":38,"offX":2,"offY":0,"sourceW":40,"sourceH":39}}}

@@ -1,0 +1,158 @@
+[
+  {
+    "id": 1,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 1
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 3000
+    }
+  },
+  {
+    "id": 2,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 2
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 4000
+    }
+  },
+  {
+    "id": 3,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 3
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 5000
+    }
+  },
+  {
+    "id": 4,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 4
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 6000
+    }
+  },
+  {
+    "id": 5,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 5
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 7000
+    }
+  },
+  {
+    "id": 6,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 6
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 8000
+    }
+  },
+  {
+    "id": 7,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 7
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 9000
+    }
+  },
+  {
+    "id": 8,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 8
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 10000
+    }
+  },
+  {
+    "id": 9,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 9
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 11000
+    }
+  },
+  {
+    "id": 10,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 10
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 12000
+    }
+  },
+  {
+    "id": 11,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 11
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 13000
+    }
+  },
+  {
+    "id": 12,
+    "monster": {
+      "atk": 1,
+      "hp": 300,
+      "number": 3,
+      "wave": 12
+    },
+    "boss": {
+      "atk": 2,
+      "hp": 14000
+    }
+  }
+]

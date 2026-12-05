@@ -1,0 +1,12 @@
+{"file":"WorldCupNum.png","frames":{
+"_":{"x":85,"y":38,"w":13,"h":27,"offX":9,"offY":5,"sourceW":30,"sourceH":37},
+"0":{"x":0,"y":38,"w":29,"h":37,"offX":1,"offY":0,"sourceW":30,"sourceH":37},
+"1":{"x":62,"y":37,"w":21,"h":36,"offX":5,"offY":0,"sourceW":30,"sourceH":37},
+"2":{"x":91,"y":0,"w":28,"h":36,"offX":2,"offY":0,"sourceW":30,"sourceH":37},
+"3":{"x":0,"y":77,"w":29,"h":37,"offX":1,"offY":0,"sourceW":30,"sourceH":37},
+"4":{"x":0,"y":0,"w":30,"h":36,"offX":0,"offY":0,"sourceW":30,"sourceH":37},
+"5":{"x":32,"y":0,"w":28,"h":36,"offX":1,"offY":1,"sourceW":30,"sourceH":37},
+"6":{"x":31,"y":77,"w":28,"h":37,"offX":1,"offY":0,"sourceW":30,"sourceH":37},
+"7":{"x":62,"y":0,"w":27,"h":35,"offX":2,"offY":1,"sourceW":30,"sourceH":37},
+"8":{"x":31,"y":38,"w":29,"h":37,"offX":1,"offY":0,"sourceW":30,"sourceH":37},
+"9":{"x":61,"y":77,"w":28,"h":37,"offX":1,"offY":0,"sourceW":30,"sourceH":37}}}

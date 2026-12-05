@@ -1,0 +1,10 @@
+{"file":"linkActScene.png","frames":{
+"linkAct_enter1_png":{"x":0,"y":0,"w":176,"h":72,"offX":0,"offY":0,"sourceW":176,"sourceH":72},
+"linkAct_enter2_png":{"x":178,"y":0,"w":176,"h":72,"offX":0,"offY":0,"sourceW":176,"sourceH":72},
+"linkAct_enter3_png":{"x":0,"y":74,"w":176,"h":72,"offX":0,"offY":0,"sourceW":176,"sourceH":72},
+"linkAct_enter4_png":{"x":178,"y":74,"w":176,"h":72,"offX":0,"offY":0,"sourceW":176,"sourceH":72},
+"linkAct_enter5_png":{"x":0,"y":148,"w":176,"h":72,"offX":0,"offY":0,"sourceW":176,"sourceH":72},
+"linkAct_enter6_png":{"x":178,"y":148,"w":176,"h":72,"offX":0,"offY":0,"sourceW":176,"sourceH":72},
+"linkAct_enter7_png":{"x":0,"y":222,"w":176,"h":72,"offX":0,"offY":0,"sourceW":176,"sourceH":72},
+"linkAct_nameBg_png":{"x":356,"y":0,"w":150,"h":49,"offX":0,"offY":0,"sourceW":150,"sourceH":49},
+"linkAct_talk_png":{"x":356,"y":51,"w":31,"h":26,"offX":0,"offY":0,"sourceW":31,"sourceH":26}}}

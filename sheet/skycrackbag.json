@@ -1,0 +1,14 @@
+{"file":"skycrackbag.png","frames":{
+"skycrabag_btnbook_png":{"x":265,"y":455,"w":51,"h":53,"offX":0,"offY":0,"sourceW":51,"sourceH":54},
+"skycrabag_btnrefresh_png":{"x":267,"y":360,"w":51,"h":51,"offX":0,"offY":0,"sourceW":51,"sourceH":54},
+"skycrabag_buffbg1_png":{"x":0,"y":720,"w":93,"h":93,"offX":0,"offY":0,"sourceW":93,"sourceH":93},
+"skycrabag_buffbg4_png":{"x":172,"y":360,"w":93,"h":93,"offX":0,"offY":0,"sourceW":93,"sourceH":93},
+"skycrabag_buffbg5_png":{"x":172,"y":696,"w":93,"h":93,"offX":0,"offY":0,"sourceW":93,"sourceH":93},
+"skycrabag_cardbg_png":{"x":344,"y":348,"w":158,"h":346,"offX":0,"offY":0,"sourceW":158,"sourceH":346},
+"skycrabag_cardmask_png":{"x":344,"y":0,"w":158,"h":346,"offX":0,"offY":0,"sourceW":158,"sourceH":346},
+"skycrabag_iconempty_png":{"x":172,"y":455,"w":91,"h":91,"offX":0,"offY":0,"sourceW":91,"sourceH":91},
+"skycrabag_light1_png":{"x":0,"y":0,"w":170,"h":358,"offX":0,"offY":0,"sourceW":170,"sourceH":358},
+"skycrabag_light4_png":{"x":0,"y":360,"w":170,"h":358,"offX":0,"offY":0,"sourceW":170,"sourceH":358},
+"skycrabag_light5_png":{"x":172,"y":0,"w":170,"h":358,"offX":0,"offY":0,"sourceW":170,"sourceH":358},
+"skycrabag_lockbg_png":{"x":172,"y":548,"w":156,"h":35,"offX":0,"offY":0,"sourceW":156,"sourceH":35},
+"skycrabag_txtempty_png":{"x":265,"y":510,"w":40,"h":15,"offX":0,"offY":0,"sourceW":40,"sourceH":15}}}

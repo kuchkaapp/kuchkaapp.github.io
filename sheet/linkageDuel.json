@@ -1,0 +1,15 @@
+{"file":"linkageDuel.png","frames":{
+"linkage_tit_png":{"x":643,"y":270,"w":90,"h":25,"offX":0,"offY":0,"sourceW":90,"sourceH":25},
+"linkDuel_fight_png":{"x":865,"y":236,"w":80,"h":80,"offX":0,"offY":0,"sourceW":80,"sourceH":80},
+"linkDuel_icon_1_png":{"x":764,"y":121,"w":116,"h":113,"offX":10,"offY":9,"sourceW":136,"sourceH":136},
+"linkDuel_icon_2_png":{"x":525,"y":125,"w":116,"h":112,"offX":10,"offY":9,"sourceW":136,"sourceH":136},
+"linkDuel_icon_3_png":{"x":882,"y":121,"w":116,"h":113,"offX":10,"offY":9,"sourceW":136,"sourceH":136},
+"linkDuel_icon_4_png":{"x":646,"y":121,"w":116,"h":115,"offX":10,"offY":9,"sourceW":136,"sourceH":136},
+"linkDuel_icon_5_png":{"x":891,"y":0,"w":119,"h":119,"offX":8,"offY":9,"sourceW":136,"sourceH":136},
+"linkDuel_icon_6_png":{"x":525,"y":0,"w":119,"h":123,"offX":8,"offY":5,"sourceW":136,"sourceH":136},
+"linkDuel_icon_7_png":{"x":646,"y":0,"w":122,"h":119,"offX":5,"offY":9,"sourceW":136,"sourceH":136},
+"linkDuel_icon_8_png":{"x":770,"y":0,"w":119,"h":119,"offX":8,"offY":9,"sourceW":136,"sourceH":136},
+"linkDuel_pre_back_png":{"x":0,"y":0,"w":523,"h":486,"offX":0,"offY":0,"sourceW":523,"sourceH":486},
+"linkDuel_sweep_png":{"x":764,"y":236,"w":99,"h":80,"offX":0,"offY":0,"sourceW":99,"sourceH":80},
+"linkDuel_tit_back_png":{"x":643,"y":238,"w":116,"h":30,"offX":0,"offY":0,"sourceW":116,"sourceH":30},
+"linkDuel_tit_final_png":{"x":525,"y":239,"w":116,"h":30,"offX":0,"offY":0,"sourceW":116,"sourceH":30}}}

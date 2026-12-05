@@ -1,0 +1,12 @@
+{"file":"guildRelicGuess.png","frames":{
+"guildRelic_btm_flag_png":{"x":0,"y":0,"w":179,"h":180,"offX":0,"offY":0,"sourceW":180,"sourceH":180},
+"guildRelic_guess_noOpen_png":{"x":0,"y":350,"w":136,"h":18,"offX":0,"offY":0,"sourceW":136,"sourceH":18},
+"guildRelic_guess_tip_png":{"x":0,"y":329,"w":222,"h":19,"offX":0,"offY":0,"sourceW":222,"sourceH":19},
+"guildRelic_icon_stake_png":{"x":0,"y":182,"w":83,"h":62,"offX":0,"offY":0,"sourceW":83,"sourceH":62},
+"guildRelic_tab_1_png":{"x":85,"y":182,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"guildRelic_tab_1_light_png":{"x":181,"y":0,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"guildRelic_tab_2_png":{"x":151,"y":249,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"guildRelic_tab_2_light_png":{"x":181,"y":83,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"guildRelic_tab_3_png":{"x":0,"y":246,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"guildRelic_tab_3_light_png":{"x":181,"y":166,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"guildRelic_title_compet_png":{"x":66,"y":262,"w":80,"h":22,"offX":0,"offY":0,"sourceW":80,"sourceH":22}}}

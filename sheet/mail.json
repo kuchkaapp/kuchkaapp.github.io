@@ -1,0 +1,7 @@
+{"file":"mail.png","frames":{
+"mail_back_png":{"x":0,"y":0,"w":487,"h":93,"offX":0,"offY":0,"sourceW":487,"sourceH":93},
+"mail_icon_png":{"x":148,"y":174,"w":69,"h":45,"offX":6,"offY":14,"sourceW":77,"sourceH":73},
+"mail_icon_1_png":{"x":77,"y":174,"w":69,"h":65,"offX":6,"offY":4,"sourceW":77,"sourceH":73},
+"mail_icon_back1_png":{"x":0,"y":95,"w":76,"h":77,"offX":0,"offY":0,"sourceW":76,"sourceH":77},
+"mail_icon_back2_png":{"x":0,"y":174,"w":75,"h":75,"offX":0,"offY":0,"sourceW":75,"sourceH":75},
+"mail_title_png":{"x":148,"y":221,"w":62,"h":20,"offX":0,"offY":0,"sourceW":62,"sourceH":20}}}

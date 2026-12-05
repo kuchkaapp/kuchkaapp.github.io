@@ -1,0 +1,8 @@
+{"file":"dungeonfloor_lottery.png","frames":{
+"dfilottery_arrow_png":{"x":398,"y":171,"w":33,"h":56,"offX":0,"offY":0,"sourceW":33,"sourceH":56},
+"dfilottery_btn1_png":{"x":0,"y":138,"w":135,"h":111,"offX":0,"offY":0,"sourceW":135,"sourceH":111},
+"dfilottery_frame_png":{"x":235,"y":142,"w":161,"h":51,"offX":0,"offY":0,"sourceW":161,"sourceH":51},
+"dfilottery_itemselect_png":{"x":137,"y":138,"w":96,"h":96,"offX":0,"offY":0,"sourceW":96,"sourceH":96},
+"dfilottery_select2_png":{"x":327,"y":0,"w":163,"h":140,"offX":0,"offY":0,"sourceW":163,"sourceH":140},
+"dfilottery_title_png":{"x":398,"y":142,"w":96,"h":27,"offX":0,"offY":0,"sourceW":96,"sourceH":27},
+"dfilottery_titles_png":{"x":0,"y":0,"w":325,"h":136,"offX":0,"offY":0,"sourceW":325,"sourceH":136}}}

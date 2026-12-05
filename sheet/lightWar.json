@@ -1,0 +1,5 @@
+{"file":"lightWar.png","frames":{
+"lightWar_blue_png":{"x":19,"y":39,"w":18,"h":28,"offX":0,"offY":0,"sourceW":18,"sourceH":28},
+"lightWar_mirror_png":{"x":0,"y":0,"w":117,"h":37,"offX":0,"offY":0,"sourceW":118,"sourceH":38},
+"lightWar_red_png":{"x":0,"y":79,"w":18,"h":28,"offX":0,"offY":0,"sourceW":18,"sourceH":28},
+"lightWar_talk_png":{"x":0,"y":39,"w":17,"h":38,"offX":0,"offY":0,"sourceW":17,"sourceH":38}}}

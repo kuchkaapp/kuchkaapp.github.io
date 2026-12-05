@@ -1,0 +1,11 @@
+{"file":"guildAdvSmallMap.png","frames":{
+"guild_map_10100_png":{"x":258,"y":315,"w":5,"h":5,"offX":0,"offY":0,"sourceW":196,"sourceH":167},
+"guild_map_10101_png":{"x":129,"y":211,"w":127,"h":103,"offX":1,"offY":0,"sourceW":128,"sourceH":103},
+"guild_map_10102_png":{"x":0,"y":211,"w":127,"h":103,"offX":0,"offY":0,"sourceW":128,"sourceH":103},
+"guild_map_10103_png":{"x":0,"y":0,"w":128,"h":104,"offX":0,"offY":0,"sourceW":128,"sourceH":104},
+"guild_map_10104_png":{"x":130,"y":0,"w":128,"h":104,"offX":0,"offY":0,"sourceW":128,"sourceH":104},
+"guild_map_10105_png":{"x":260,"y":0,"w":128,"h":103,"offX":0,"offY":0,"sourceW":128,"sourceH":103},
+"guild_map_10106_png":{"x":260,"y":105,"w":128,"h":103,"offX":0,"offY":0,"sourceW":128,"sourceH":103},
+"guild_map_10107_png":{"x":0,"y":106,"w":128,"h":103,"offX":0,"offY":0,"sourceW":128,"sourceH":103},
+"guild_map_10108_png":{"x":130,"y":106,"w":128,"h":103,"offX":0,"offY":0,"sourceW":128,"sourceH":103},
+"guild_map_10109_png":{"x":260,"y":210,"w":128,"h":103,"offX":0,"offY":0,"sourceW":128,"sourceH":103}}}

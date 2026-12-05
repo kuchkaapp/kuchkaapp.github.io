@@ -1,0 +1,9 @@
+{"file":"fashionAct.png","frames":{
+"fashionAct_btn1_down_png":{"x":783,"y":0,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"fashionAct_btn1_up_png":{"x":927,"y":0,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"fashionAct_btn2_down_png":{"x":855,"y":0,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"fashionAct_btn2_up_png":{"x":927,"y":80,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"fashionAct_img1_png":{"x":0,"y":0,"w":582,"h":137,"offX":0,"offY":0,"sourceW":582,"sourceH":137},
+"fashionAct_img2_png":{"x":555,"y":139,"w":161,"h":137,"offX":0,"offY":0,"sourceW":161,"sourceH":137},
+"fashionAct_img3_png":{"x":0,"y":139,"w":553,"h":97,"offX":0,"offY":0,"sourceW":553,"sourceH":97},
+"fashionAct_txt2_png":{"x":584,"y":0,"w":197,"h":74,"offX":0,"offY":0,"sourceW":197,"sourceH":74}}}

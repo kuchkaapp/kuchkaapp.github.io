@@ -1,0 +1,9 @@
+{"file":"riskNote.png","frames":{
+"riskNote_bar_png":{"x":0,"y":0,"w":483,"h":20,"offX":0,"offY":0,"sourceW":484,"sourceH":20},
+"riskNote_box_png":{"x":0,"y":112,"w":71,"h":72,"offX":0,"offY":0,"sourceW":71,"sourceH":72},
+"riskNote_btm_grade_png":{"x":0,"y":22,"w":109,"h":88,"offX":0,"offY":0,"sourceW":109,"sourceH":88},
+"riskNote_btm_icon_png":{"x":91,"y":212,"w":33,"h":34,"offX":0,"offY":0,"sourceW":33,"sourceH":34},
+"riskNote_dot_png":{"x":485,"y":0,"w":11,"h":11,"offX":0,"offY":0,"sourceW":12,"sourceH":12},
+"riskNote_grade_bottom_png":{"x":0,"y":234,"w":78,"h":17,"offX":0,"offY":0,"sourceW":78,"sourceH":17},
+"riskNote_next_grade_png":{"x":0,"y":212,"w":89,"h":20,"offX":0,"offY":0,"sourceW":89,"sourceH":20},
+"riskNote_title_png":{"x":0,"y":186,"w":92,"h":24,"offX":0,"offY":0,"sourceW":92,"sourceH":24}}}

@@ -1,0 +1,13 @@
+{"file":"jadethrone_font.png","frames":{
+"5":{"x":34,"y":0,"w":16,"h":22,"offX":1,"offY":2,"sourceW":19,"sourceH":26},
+"6":{"x":112,"y":0,"w":15,"h":22,"offX":2,"offY":2,"sourceW":19,"sourceH":26},
+"7":{"x":15,"y":22,"w":15,"h":21,"offX":2,"offY":2,"sourceW":19,"sourceH":26},
+"8":{"x":82,"y":0,"w":15,"h":22,"offX":2,"offY":2,"sourceW":19,"sourceH":26},
+"9":{"x":66,"y":21,"w":15,"h":22,"offX":2,"offY":2,"sourceW":19,"sourceH":26},
+"L":{"x":0,"y":0,"w":34,"h":22,"offX":0,"offY":0,"sourceW":34,"sourceH":22},
+"x":{"x":30,"y":22,"w":12,"h":26,"offX":0,"offY":0,"sourceW":12,"sourceH":26},
+"0":{"x":97,"y":0,"w":15,"h":22,"offX":2,"offY":2,"sourceW":19,"sourceH":26},
+"1":{"x":42,"y":22,"w":14,"h":21,"offX":3,"offY":2,"sourceW":19,"sourceH":26},
+"2":{"x":0,"y":22,"w":15,"h":21,"offX":2,"offY":2,"sourceW":19,"sourceH":26},
+"3":{"x":50,"y":0,"w":16,"h":22,"offX":1,"offY":2,"sourceW":19,"sourceH":26},
+"4":{"x":66,"y":0,"w":16,"h":21,"offX":1,"offY":2,"sourceW":19,"sourceH":26}}}

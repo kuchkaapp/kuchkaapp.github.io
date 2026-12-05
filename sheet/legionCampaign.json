@@ -1,0 +1,16 @@
+{"file":"legionCampaign.png","frames":{
+"legCam_btn_campaign_png":{"x":917,"y":80,"w":68,"h":68,"offX":0,"offY":0,"sourceW":68,"sourceH":68},
+"legCam_btn_list_png":{"x":628,"y":78,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"legCam_btn_look_png":{"x":917,"y":150,"w":75,"h":57,"offX":0,"offY":0,"sourceW":75,"sourceH":57},
+"legCam_btn_myFight_png":{"x":628,"y":0,"w":76,"h":76,"offX":0,"offY":0,"sourceW":76,"sourceH":76},
+"legCam_head_di_png":{"x":532,"y":0,"w":94,"h":95,"offX":0,"offY":0,"sourceW":94,"sourceH":95},
+"legCam_img_success_png":{"x":705,"y":83,"w":59,"h":72,"offX":0,"offY":0,"sourceW":59,"sourceH":72},
+"legCam_tab1_png":{"x":851,"y":0,"w":71,"h":78,"offX":8,"offY":5,"sourceW":86,"sourceH":86},
+"legCam_tab1_s_png":{"x":706,"y":0,"w":71,"h":81,"offX":7,"offY":3,"sourceW":86,"sourceH":86},
+"legCam_tab2_png":{"x":924,"y":0,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"legCam_tab2_s_png":{"x":779,"y":0,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"legCam_tab3_png":{"x":851,"y":80,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"legCam_tab3_s_png":{"x":532,"y":97,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"legCam_title1_png":{"x":0,"y":136,"w":115,"h":21,"offX":0,"offY":0,"sourceW":115,"sourceH":21},
+"legCam_title2_png":{"x":705,"y":157,"w":140,"h":24,"offX":0,"offY":0,"sourceW":140,"sourceH":24},
+"legCam_title3_png":{"x":0,"y":0,"w":530,"h":134,"offX":0,"offY":0,"sourceW":530,"sourceH":134}}}

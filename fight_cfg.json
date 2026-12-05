@@ -1,0 +1,67 @@
+{
+	"read_me":false,
+	"skill_test":false,
+	"log_test":false,
+	"time":99999999,
+	"rageSkill":false,
+	"skip":false,
+	"isHexie":false,
+	"hero_scale":1,
+	"eff_scale":1,
+	"random":false,
+	"teamA":[
+		{"objectId":11,"heroId":1002,"posId":1,"grade":330,"rare":17,"power":100,"godsoul_kind":0,"godsoul_max":0,"godsoul_total":0,"attri":{"MaxHp":3000,"Ack":1000,"Def":100},"passiveSkill":[910008],"passiveSkillVice":[]},
+		{"objectId":12,"heroId":1009,"posId":2,"grade":330,"rare":17,"power":100,"godsoul_kind":0,"godsoul_max":0,"godsoul_total":0,"attri":{"MaxHp":200,"Ack":1,"Def":100},"passiveSkill":[]}
+
+	],
+	
+	"teamB":[		
+		{"objectId":21,"heroId":6004,"posId":1,"grade":1,"rare":17,"power":100,"godsoul_kind":0,"godsoul_max":0,"godsoul_total":0,"attri":{"MaxHp":1000000,"Ack":1000,"Def":100},"passiveSkill":[]},
+		{"objectId":22,"heroId":1004,"posId":5,"grade":1,"rare":17,"power":100,"godsoul_kind":0,"godsoul_max":0,"godsoul_total":0,"attri":{"MaxHp":1000000,"Ack":1000,"Def":100},"passiveSkill":[]}
+	],
+	"assistA":{"objectId":100,"heroId":201,"posId":1,"grade":221,"rare":17,"power":100,"godsoul_kind":0,"godsoul_max":0,"godsoul_total":0,"attri":{"MaxHp":100,"Ack":1000,"Def":100},"passiveSkill":[]},
+	"assistB":{"objectId":101,"heroId":2005,"posId":1,"grade":330,"rare":17,"power":100,"godsoul_kind":0,"godsoul_max":0,"godsoul_total":0,"attri":{"MaxHp":1000,"Ack":1000,"Def":1000},"passiveSkill":[]},
+	"extraBuffSkll":[],
+	"elflistA":[
+		{"itemNo":810011,"id":"11","pos":1,"passiveSkill":[]},
+		{"itemNo":810012,"id":"12","pos":2,"passiveSkill":[]}
+	],
+	"elfAttrA":{"MaxHp":1000000,"Ack":1000,"Def":100,"Shield":13200},
+	"elflistB":[
+		{"itemNo":810011,"id":"21","pos":1},
+		{"itemNo":810012,"id":"22","pos":2}
+	],
+	"elfAttrB":{"MaxHp":1000000,"Ack":1000,"Def":100,"Shield":13200},	
+    "A_POS" : [{"x":195,"y":564},
+			   {"x":195,"y":402},
+			   {"x":75,"y":645},
+			   {"x":75,"y":483},
+			   {"x":75,"y":321}],
+
+    "B_POS" : [{"x":385,"y":564},
+			   {"x":385,"y":402},
+			   {"x":505,"y":645},
+			   {"x":505,"y":483},
+			   {"x":505,"y":321}],    
+	"备注":"time--战斗时间秒为单位，填0不限时间，rageSkill--为true时候不读怒气配置，无限放怒气技",
+	"godsoul_kind":"元素偏向",
+	"godsoul_max":"主元素等级",
+	"godsoul_total":"总元素等级",
+	"MaxHp":"生命",
+    "Ack":"攻击",
+    "Def":"防御",
+    "Mdrr":"魔法减伤率",
+    "Pdrr":"物理减伤率",
+    "Crit":"暴击率",
+    "Rcrit":"暴击抵抗率(抗爆)",
+    "CriAdd":"暴伤加成",
+    "CriRecude":"暴伤减免",
+    "Hit":"命中",
+    "Dodge":"闪避",
+    "Haste":"急速",
+    "Heal":"每秒回血",
+    "SuckLv":"吸血等级",
+    "AckSp":"攻击速度",
+    "MoveSp":"移动速度 "
+	
+}

@@ -1,0 +1,8 @@
+{"file":"divination.png","frames":{
+"divination_btm1_png":{"x":580,"y":725,"w":265,"h":106,"offX":0,"offY":0,"sourceW":265,"sourceH":106},
+"divination_btm2_png":{"x":0,"y":725,"w":578,"h":93,"offX":0,"offY":0,"sourceW":578,"sourceH":93},
+"divination_btm3_png":{"x":0,"y":0,"w":580,"h":723,"offX":0,"offY":1,"sourceW":580,"sourceH":724},
+"divination_frame_png":{"x":937,"y":725,"w":77,"h":90,"offX":0,"offY":0,"sourceW":77,"sourceH":90},
+"divination_frameBtm_png":{"x":847,"y":725,"w":88,"h":102,"offX":0,"offY":0,"sourceW":88,"sourceH":102},
+"divination_tips_png":{"x":847,"y":829,"w":53,"h":16,"offX":0,"offY":0,"sourceW":53,"sourceH":16},
+"divination_title_png":{"x":937,"y":817,"w":83,"h":16,"offX":0,"offY":0,"sourceW":83,"sourceH":16}}}

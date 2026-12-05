@@ -1,0 +1,12 @@
+{"file":"imaginePuzzle.png","frames":{
+"ip_bg_item_png":{"x":0,"y":0,"w":96,"h":96,"offX":9,"offY":9,"sourceW":114,"sourceH":114},
+"ip_bg_progress_png":{"x":98,"y":0,"w":154,"h":39,"offX":2,"offY":2,"sourceW":158,"sourceH":43},
+"ip_bg_time_png":{"x":0,"y":104,"w":117,"h":38,"offX":0,"offY":0,"sourceW":117,"sourceH":38},
+"ip_btn_restart_png":{"x":98,"y":41,"w":83,"h":61,"offX":0,"offY":0,"sourceW":83,"sourceH":61},
+"ip_btn_stop_png":{"x":183,"y":41,"w":62,"h":62,"offX":0,"offY":0,"sourceW":62,"sourceH":62},
+"ip_btn_tips_png":{"x":119,"y":104,"w":62,"h":61,"offX":0,"offY":0,"sourceW":62,"sourceH":61},
+"ip_img_hand_png":{"x":0,"y":144,"w":32,"h":49,"offX":7,"offY":4,"sourceW":47,"sourceH":56},
+"ip_img_right_png":{"x":34,"y":144,"w":36,"h":34,"offX":4,"offY":7,"sourceW":46,"sourceH":46},
+"ip_img_sel_png":{"x":183,"y":105,"w":45,"h":46,"offX":5,"offY":4,"sourceW":55,"sourceH":55},
+"ip_img_tips_png":{"x":183,"y":153,"w":45,"h":46,"offX":5,"offY":5,"sourceW":54,"sourceH":54},
+"ip_img_wrong_png":{"x":72,"y":144,"w":34,"h":34,"offX":6,"offY":6,"sourceW":46,"sourceH":46}}}

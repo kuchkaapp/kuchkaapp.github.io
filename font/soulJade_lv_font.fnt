@@ -1,0 +1,11 @@
+{"file":"soulJade_lv_font.png","frames":{
+"0":{"x":31,"y":0,"w":13,"h":19,"offX":1,"offY":0,"sourceW":12,"sourceH":19},
+"1":{"x":31,"y":41,"w":13,"h":18,"offX":1,"offY":1,"sourceW":12,"sourceH":19},
+"2":{"x":16,"y":0,"w":13,"h":19,"offX":1,"offY":0,"sourceW":12,"sourceH":19},
+"3":{"x":0,"y":0,"w":14,"h":19,"offX":0,"offY":0,"sourceW":12,"sourceH":19},
+"4":{"x":0,"y":21,"w":14,"h":18,"offX":0,"offY":1,"sourceW":12,"sourceH":19},
+"5":{"x":0,"y":41,"w":14,"h":18,"offX":0,"offY":1,"sourceW":12,"sourceH":19},
+"6":{"x":16,"y":42,"w":13,"h":19,"offX":1,"offY":0,"sourceW":12,"sourceH":19},
+"7":{"x":31,"y":21,"w":13,"h":18,"offX":1,"offY":1,"sourceW":11,"sourceH":19},
+"8":{"x":46,"y":0,"w":13,"h":19,"offX":1,"offY":0,"sourceW":12,"sourceH":19},
+"9":{"x":16,"y":21,"w":13,"h":19,"offX":1,"offY":0,"sourceW":12,"sourceH":19}}}

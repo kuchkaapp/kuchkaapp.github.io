@@ -1,0 +1,12 @@
+{"file":"memory_font.png","frames":{
+"6_png":{"x":44,"y":0,"w":15,"h":21,"offX":0,"offY":0,"sourceW":15,"sourceH":22},
+"7_png":{"x":95,"y":0,"w":15,"h":20,"offX":0,"offY":1,"sourceW":15,"sourceH":22},
+"8_png":{"x":78,"y":22,"w":15,"h":20,"offX":0,"offY":1,"sourceW":15,"sourceH":22},
+"9_png":{"x":78,"y":0,"w":15,"h":20,"offX":0,"offY":1,"sourceW":15,"sourceH":22},
+"步_png":{"x":0,"y":0,"w":25,"h":21,"offX":0,"offY":0,"sourceW":25,"sourceH":21},
+"0_png":{"x":17,"y":23,"w":15,"h":20,"offX":0,"offY":1,"sourceW":15,"sourceH":22},
+"1_png":{"x":34,"y":23,"w":9,"h":20,"offX":3,"offY":1,"sourceW":15,"sourceH":22},
+"2_png":{"x":27,"y":0,"w":15,"h":21,"offX":0,"offY":0,"sourceW":15,"sourceH":22},
+"3_png":{"x":95,"y":22,"w":15,"h":20,"offX":0,"offY":1,"sourceW":15,"sourceH":22},
+"4_png":{"x":0,"y":23,"w":15,"h":20,"offX":0,"offY":1,"sourceW":15,"sourceH":22},
+"5_png":{"x":61,"y":0,"w":15,"h":21,"offX":0,"offY":1,"sourceW":15,"sourceH":22}}}

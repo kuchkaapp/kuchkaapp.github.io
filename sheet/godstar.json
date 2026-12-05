@@ -1,0 +1,12 @@
+{"file":"godstar.png","frames":{
+"godstar_btn_attr_png":{"x":77,"y":176,"w":75,"h":75,"offX":1,"offY":0,"sourceW":77,"sourceH":75},
+"godstar_btn_reset_png":{"x":0,"y":176,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"godstar_destroy_png":{"x":52,"y":59,"w":69,"h":27,"offX":0,"offY":0,"sourceW":69,"sourceH":27},
+"godstar_item_b_png":{"x":0,"y":90,"w":84,"h":84,"offX":0,"offY":0,"sourceW":84,"sourceH":84},
+"godstar_item_m_png":{"x":154,"y":176,"w":66,"h":65,"offX":0,"offY":0,"sourceW":66,"sourceH":65},
+"godstar_item_s_png":{"x":0,"y":37,"w":50,"h":51,"offX":0,"offY":0,"sourceW":50,"sourceH":51},
+"godstar_line_dark_png":{"x":176,"y":243,"w":12,"h":2,"offX":0,"offY":0,"sourceW":12,"sourceH":2},
+"godstar_line_light_png":{"x":154,"y":243,"w":20,"h":10,"offX":0,"offY":0,"sourceW":20,"sourceH":10},
+"godstar_name0_png":{"x":0,"y":0,"w":396,"h":35,"offX":0,"offY":0,"sourceW":396,"sourceH":35},
+"godstar_select1_png":{"x":398,"y":0,"w":87,"h":88,"offX":0,"offY":0,"sourceW":87,"sourceH":88},
+"godstar_wintitle_png":{"x":52,"y":37,"w":110,"h":20,"offX":0,"offY":0,"sourceW":110,"sourceH":20}}}

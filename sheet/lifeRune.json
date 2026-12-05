@@ -1,0 +1,10 @@
+{"file":"lifeRune.png","frames":{
+"lifeRune_choose_tit_png":{"x":0,"y":575,"w":110,"h":25,"offX":0,"offY":0,"sourceW":110,"sourceH":25},
+"lifeRune_destroy_tit_png":{"x":112,"y":589,"w":109,"h":25,"offX":0,"offY":0,"sourceW":109,"sourceH":25},
+"lifeRune_item_back_png":{"x":127,"y":448,"w":111,"h":111,"offX":0,"offY":0,"sourceW":111,"sourceH":111},
+"lifeRune_item_back1_png":{"x":0,"y":448,"w":125,"h":125,"offX":0,"offY":0,"sourceW":125,"sourceH":125},
+"lifeRune_item_back3_png":{"x":256,"y":424,"w":174,"h":171,"offX":2,"offY":3,"sourceW":179,"sourceH":179},
+"lifeRune_pre_tit_png":{"x":0,"y":602,"w":105,"h":24,"offX":0,"offY":0,"sourceW":105,"sourceH":24},
+"lifeRune_sellect1_png":{"x":0,"y":0,"w":254,"h":446,"offX":0,"offY":0,"sourceW":254,"sourceH":446},
+"lifeRune_sellect2_png":{"x":256,"y":0,"w":232,"h":422,"offX":13,"offY":12,"sourceW":254,"sourceH":446},
+"lifeRune_tit_png":{"x":127,"y":561,"w":125,"h":26,"offX":0,"offY":0,"sourceW":125,"sourceH":26}}}

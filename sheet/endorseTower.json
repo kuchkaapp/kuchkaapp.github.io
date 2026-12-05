@@ -1,0 +1,10 @@
+{"file":"endorseTower.png","frames":{
+"endorse_tower_rewardbg_png":{"x":846,"y":0,"w":109,"h":137,"offX":0,"offY":0,"sourceW":110,"sourceH":138},
+"endorse_tower_tbuff1_png":{"x":246,"y":35,"w":103,"h":120,"offX":2,"offY":1,"sourceW":108,"sourceH":131},
+"endorse_tower_tbuff2_png":{"x":0,"y":88,"w":103,"h":120,"offX":2,"offY":1,"sourceW":108,"sourceH":131},
+"endorse_tower_title1_png":{"x":0,"y":0,"w":244,"h":86,"offX":0,"offY":0,"sourceW":244,"sourceH":86},
+"endorse_tower_title2_png":{"x":586,"y":35,"w":137,"h":24,"offX":0,"offY":0,"sourceW":137,"sourceH":24},
+"endorse_tower_title3_png":{"x":246,"y":0,"w":598,"h":33,"offX":0,"offY":0,"sourceW":598,"sourceH":33},
+"endorse_tower_title4_png":{"x":725,"y":35,"w":113,"h":16,"offX":0,"offY":0,"sourceW":113,"sourceH":16},
+"endorse_tower_ui2_png":{"x":351,"y":61,"w":468,"h":10,"offX":0,"offY":0,"sourceW":468,"sourceH":10},
+"endorse_tower_ui3_png":{"x":351,"y":35,"w":233,"h":24,"offX":0,"offY":0,"sourceW":233,"sourceH":24}}}

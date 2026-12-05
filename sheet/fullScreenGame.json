@@ -1,0 +1,9 @@
+{"file":"fullScreenGame.png","frames":{
+"FSGBall_png":{"x":368,"y":122,"w":54,"h":54,"offX":0,"offY":0,"sourceW":54,"sourceH":54},
+"FSGCircle_png":{"x":0,"y":254,"w":136,"h":136,"offX":0,"offY":0,"sourceW":136,"sourceH":136},
+"FSGFail_png":{"x":0,"y":122,"w":366,"h":88,"offX":0,"offY":0,"sourceW":366,"sourceH":88},
+"FSGReward_png":{"x":0,"y":392,"w":414,"h":38,"offX":0,"offY":0,"sourceW":414,"sourceH":38},
+"FSGSuccess_png":{"x":0,"y":0,"w":374,"h":120,"offX":0,"offY":0,"sourceW":374,"sourceH":120},
+"FSGTip_png":{"x":0,"y":212,"w":507,"h":40,"offX":0,"offY":0,"sourceW":507,"sourceH":40},
+"FSGTitle_png":{"x":368,"y":178,"w":91,"h":25,"offX":0,"offY":0,"sourceW":91,"sourceH":25},
+"FSGTxtBg_png":{"x":424,"y":0,"w":81,"h":20,"offX":0,"offY":0,"sourceW":81,"sourceH":20}}}

@@ -1,0 +1,11 @@
+{"file":"theme_expedition.png","frames":{
+"theme_expedition_box_png":{"x":0,"y":74,"w":75,"h":74,"offX":0,"offY":0,"sourceW":75,"sourceH":74},
+"theme_expedition_di_png":{"x":958,"y":0,"w":26,"h":20,"offX":0,"offY":0,"sourceW":26,"sourceH":20},
+"theme_expedition_fgx1_png":{"x":384,"y":0,"w":572,"h":13,"offX":0,"offY":0,"sourceW":572,"sourceH":13},
+"theme_expedition_fgx2_png":{"x":372,"y":99,"w":548,"h":5,"offX":0,"offY":0,"sourceW":548,"sourceH":5},
+"theme_expedition_help_png":{"x":77,"y":74,"w":77,"h":68,"offX":0,"offY":0,"sourceW":77,"sourceH":68},
+"theme_expedition_icon1_png":{"x":156,"y":74,"w":68,"h":68,"offX":0,"offY":0,"sourceW":68,"sourceH":68},
+"theme_expedition_jhzz_png":{"x":922,"y":99,"w":90,"h":26,"offX":0,"offY":0,"sourceW":90,"sourceH":26},
+"theme_expedition_ljbs_png":{"x":384,"y":15,"w":75,"h":82,"offX":0,"offY":0,"sourceW":75,"sourceH":82},
+"theme_expedition_title_png":{"x":0,"y":0,"w":382,"h":72,"offX":0,"offY":0,"sourceW":382,"sourceH":72},
+"theme_expedition_titleBg_png":{"x":226,"y":74,"w":144,"h":27,"offX":0,"offY":0,"sourceW":144,"sourceH":27}}}

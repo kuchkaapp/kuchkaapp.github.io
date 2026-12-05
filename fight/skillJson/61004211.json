@@ -1,0 +1,1 @@
+{"name":"attack","headType":0,"back":{"time":0,"width":0},"fly":{"time":0,"width":0,"height":0},"hurt":[{"url":"61004211_hurt1","effect_type":1,"time":1.3333333333333333,"isBullect":false,"isScreen":false,"isCircle":false,"isReverse":false,"traje":0,"zOrder":2,"offsetX":-10,"offsetY":-100,"delay":0,"scale":0.5,"speed":100,"multi":0}],"attack":[]}

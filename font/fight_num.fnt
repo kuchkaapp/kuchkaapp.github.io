@@ -1,0 +1,14 @@
+{"file":"fight_num.png","frames":{
+".":{"x":95,"y":22,"w":7,"h":7,"offX":2,"offY":15,"sourceW":11,"sourceH":23},
+"0":{"x":40,"y":22,"w":15,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"1":{"x":85,"y":22,"w":10,"h":22,"offX":1,"offY":1,"sourceW":15,"sourceH":24},
+"2":{"x":56,"y":0,"w":15,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"3":{"x":71,"y":0,"w":14,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"4":{"x":41,"y":0,"w":15,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"5":{"x":85,"y":0,"w":13,"h":22,"offX":1,"offY":1,"sourceW":15,"sourceH":24},
+"6":{"x":25,"y":24,"w":15,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"7":{"x":26,"y":0,"w":15,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"8":{"x":55,"y":22,"w":15,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"9":{"x":70,"y":22,"w":15,"h":22,"offX":0,"offY":1,"sourceW":15,"sourceH":24},
+"万":{"x":0,"y":0,"w":26,"h":24,"offX":0,"offY":0,"sourceW":26,"sourceH":24},
+"亿":{"x":0,"y":24,"w":25,"h":24,"offX":0,"offY":0,"sourceW":26,"sourceH":24}}}

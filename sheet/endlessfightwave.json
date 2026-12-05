@@ -1,0 +1,13 @@
+{"file":"endlessfightwave.png","frames":{
+"endlessfw_bg_png":{"x":0,"y":0,"w":580,"h":64,"offX":0,"offY":0,"sourceW":580,"sourceH":64},
+"endlessfw_desc_png":{"x":582,"y":0,"w":176,"h":61,"offX":0,"offY":0,"sourceW":176,"sourceH":61},
+"endlessfw_num0_png":{"x":760,"y":0,"w":51,"h":65,"offX":0,"offY":0,"sourceW":51,"sourceH":65},
+"endlessfw_num1_png":{"x":970,"y":0,"w":35,"h":64,"offX":0,"offY":0,"sourceW":35,"sourceH":64},
+"endlessfw_num2_png":{"x":582,"y":63,"w":51,"h":65,"offX":0,"offY":0,"sourceW":51,"sourceH":65},
+"endlessfw_num3_png":{"x":866,"y":0,"w":50,"h":65,"offX":0,"offY":0,"sourceW":50,"sourceH":65},
+"endlessfw_num4_png":{"x":813,"y":0,"w":51,"h":64,"offX":0,"offY":0,"sourceW":51,"sourceH":64},
+"endlessfw_num5_png":{"x":918,"y":0,"w":50,"h":65,"offX":0,"offY":0,"sourceW":50,"sourceH":65},
+"endlessfw_num6_png":{"x":635,"y":63,"w":51,"h":65,"offX":0,"offY":0,"sourceW":51,"sourceH":65},
+"endlessfw_num7_png":{"x":813,"y":66,"w":50,"h":65,"offX":0,"offY":0,"sourceW":50,"sourceH":65},
+"endlessfw_num8_png":{"x":741,"y":67,"w":50,"h":65,"offX":0,"offY":0,"sourceW":50,"sourceH":65},
+"endlessfw_num9_png":{"x":688,"y":63,"w":51,"h":65,"offX":0,"offY":0,"sourceW":51,"sourceH":65}}}

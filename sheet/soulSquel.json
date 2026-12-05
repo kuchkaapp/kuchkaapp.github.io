@@ -1,0 +1,12 @@
+{"file":"soulSquel.png","frames":{
+"soulSquel_com_back_png":{"x":646,"y":999,"w":121,"h":32,"offX":0,"offY":0,"sourceW":121,"sourceH":32},
+"soulSquel_com_back1_png":{"x":546,"y":1089,"w":150,"h":30,"offX":0,"offY":0,"sourceW":150,"sourceH":30},
+"soulSquel_map_1_png":{"x":0,"y":1147,"w":550,"h":512,"offX":0,"offY":40,"sourceW":580,"sourceH":584},
+"soulSquel_map_2_png":{"x":0,"y":0,"w":579,"h":583,"offX":0,"offY":0,"sourceW":579,"sourceH":587},
+"soulSquel_map_3_png":{"x":0,"y":585,"w":544,"h":560,"offX":0,"offY":0,"sourceW":556,"sourceH":569},
+"soultab_down_1_png":{"x":546,"y":585,"w":136,"h":136,"offX":0,"offY":0,"sourceW":136,"sourceH":136},
+"soultab_down_2_png":{"x":546,"y":723,"w":136,"h":136,"offX":0,"offY":0,"sourceW":136,"sourceH":136},
+"soultab_down_3_png":{"x":546,"y":861,"w":136,"h":136,"offX":0,"offY":0,"sourceW":136,"sourceH":136},
+"soultab_up_1_png":{"x":581,"y":0,"w":93,"h":88,"offX":22,"offY":25,"sourceW":136,"sourceH":136},
+"soultab_up_2_png":{"x":546,"y":999,"w":98,"h":88,"offX":19,"offY":25,"sourceW":136,"sourceH":136},
+"soultab_up_3_png":{"x":676,"y":0,"w":88,"h":88,"offX":25,"offY":25,"sourceW":136,"sourceH":136}}}

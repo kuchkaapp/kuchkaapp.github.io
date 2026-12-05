@@ -1,0 +1,15 @@
+{"file":"heroBag.png","frames":{
+"heroBag_4_png":{"x":917,"y":31,"w":19,"h":22,"offX":0,"offY":0,"sourceW":19,"sourceH":22},
+"heroBag_5_png":{"x":909,"y":149,"w":32,"h":30,"offX":0,"offY":0,"sourceW":32,"sourceH":30},
+"heroBag_6_png":{"x":970,"y":60,"w":51,"h":57,"offX":4,"offY":0,"sourceW":59,"sourceH":58},
+"heroBag_7_png":{"x":688,"y":0,"w":104,"h":42,"offX":0,"offY":0,"sourceW":104,"sourceH":42},
+"heroBag_8_png":{"x":582,"y":0,"w":104,"h":42,"offX":0,"offY":0,"sourceW":104,"sourceH":42},
+"heroBag_9_png":{"x":0,"y":0,"w":580,"h":83,"offX":0,"offY":0,"sourceW":580,"sourceH":83},
+"heroBag_add_back_png":{"x":794,"y":0,"w":148,"h":29,"offX":0,"offY":0,"sourceW":148,"sourceH":29},
+"heroBag_add_btn_png":{"x":909,"y":120,"w":46,"h":27,"offX":0,"offY":0,"sourceW":46,"sourceH":27},
+"heroBag_btn_array_png":{"x":856,"y":90,"w":51,"h":54,"offX":4,"offY":0,"sourceW":59,"sourceH":58},
+"heroBag_btn_assist_png":{"x":970,"y":119,"w":51,"h":57,"offX":4,"offY":0,"sourceW":59,"sourceH":58},
+"heroBag_btn_favor_png":{"x":856,"y":31,"w":59,"h":57,"offX":0,"offY":0,"sourceW":59,"sourceH":58},
+"heroBag_btn_queen_png":{"x":917,"y":60,"w":51,"h":58,"offX":4,"offY":0,"sourceW":59,"sourceH":58},
+"heroBag_btn_referrer_png":{"x":944,"y":0,"w":73,"h":58,"offX":0,"offY":0,"sourceW":73,"sourceH":58},
+"heroBag_no_have_png":{"x":794,"y":31,"w":60,"h":68,"offX":0,"offY":0,"sourceW":60,"sourceH":68}}}

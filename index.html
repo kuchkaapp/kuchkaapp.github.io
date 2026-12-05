@@ -1,0 +1,191 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Egret</title>
+    <meta name="viewport"
+        content="width=device-width,initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="full-screen" content="true" />
+    <meta name="screen-orientation" content="portrait" />
+    <meta name="x5-fullscreen" content="true" />
+    <meta name="360-fullscreen" content="true" />
+    <style>
+        html,
+        body {
+            -ms-touch-action: none;
+            background: #888888;
+            padding: 0;
+            border: 0;
+            margin: 0;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div style="margin: auto;width: 100%;height: 100%;max-width: 580px;max-height:1031px;" id="container"
+        class="egret-player" data-entry-class="Main" data-orientation="auto" data-scale-mode="fixedNarrow"
+        data-frame-rate="60" data-content-width="580" data-content-height="930" data-show-paint-rect="false"
+        data-multi-fingered="2" data-show-fps="false" data-show-log="false"
+        data-show-fps-style="x:0,y:0,size:12,textColor:0xffffff,bgAlpha:0.9">
+    </div>
+    <script>
+        var getAppVars = function () {
+            var params = {};
+            var query = location.search.substr(1);
+            var pairs = query.split("&");
+            for (var i = 0; i < pairs.length; i++) {
+                var kv = pairs[i].split("=");
+                // 保存值前将数字字符转成数值
+                params[kv[0]] = kv[0] == 'user' || isNaN(+kv[1]) ? kv[1] : +kv[1];
+            }
+            return params;
+        };
+        var urlParams = getAppVars();
+
+        var loadScript = function (list, callback) {
+            var loaded = 0;
+            var loadNext = function () {
+                loadSingleScript(list[loaded], function () {
+                    loaded++;
+                    if (loaded >= list.length) {
+                        callback();
+                    }
+                    else {
+                        loadNext();
+                    }
+                })
+            };
+            loadNext();
+        };
+
+        var loadSingleScript = function (src, callback) {
+            var s = document.createElement('script');
+            s.async = false;
+            s.src = src;
+            s.addEventListener('load', function () {
+                s.parentNode.removeChild(s);
+                s.removeEventListener('load', arguments.callee, false);
+                callback();
+            }, false);
+            document.body.appendChild(s);
+        };
+
+        runApp();
+
+        function runApp() {
+            var dirs = urlParams.dirs ? urlParams.dirs.split(",") : [''];
+            var xhr = new XMLHttpRequest();
+            xhr.open('GET', (dirs[0] ? dirs[0] + "/" : '') + 'manifest.json', true);
+            xhr.addEventListener("load", function () {
+                var list = JSON.parse(xhr.response);
+                // 多语言包需要补全js文件的目录
+                if (dirs.length > 1) {
+                    for (var i = 0; i < list.length; i++) {
+                        var dir = dirs[i + 1];
+                        if (dir) list[i] = dir + "/" + list[i];
+                    }
+                }
+                loadScript(list, function () {
+                    egret.runEgret({
+                        renderMode: "webgl", audioType: 0, calculateCanvasScaleFactor: function (context) {
+                            var backingStore = context.backingStorePixelRatio ||
+                                context.webkitBackingStorePixelRatio ||
+                                context.mozBackingStorePixelRatio ||
+                                context.msBackingStorePixelRatio ||
+                                context.oBackingStorePixelRatio ||
+                                context.backingStorePixelRatio || 1;
+                            return (window.devicePixelRatio || 1) / backingStore;
+                        }
+                    });
+                });
+            });
+            xhr.send();
+        }
+
+        function logout() {
+            location.reload();
+        }
+
+        function showLoadProgress() {
+        }
+
+        function showGame() {
+        }
+
+        function stop() {
+            return false;
+        }
+
+        function sdkInit() {
+        }
+
+        function showRecharge() {
+        }
+
+        function showQrCode() {
+        }
+
+        function connectError() {
+        }
+
+        function closeSocket() {
+        }
+
+        function checkAWY() {
+        }
+
+        function reportSDK() {
+        }
+
+        function rand_name_callback() {
+        }
+
+        function enterGame() {
+        }
+
+        function createRole() {
+        }
+
+        function isFocus() {
+        }
+
+        function isShare() {
+        }
+
+        function roleUp() {
+        }
+
+        function getVipInfo() {
+        }
+
+        function isShowGameDesktop() {
+        }
+
+        function saveGameDesktop() {
+        }
+
+        function getClientVersion(callback) {
+            if (callback) callback(0);
+        }
+
+        function isVerify() {
+        }
+
+        function showVerify() {
+        }
+
+        function isIos() {
+            return false;
+        }
+
+        function isShowPay(callback) {
+            callback(true);
+        }
+
+    </script>
+</body>
+
+</html>

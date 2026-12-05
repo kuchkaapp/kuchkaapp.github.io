@@ -1,0 +1,13 @@
+{"file":"dungeonfloor_item.png","frames":{
+"dfi_2000_png":{"x":101,"y":0,"w":78,"h":79,"offX":0,"offY":0,"sourceW":78,"sourceH":79},
+"dfi_2001_png":{"x":0,"y":188,"w":70,"h":64,"offX":4,"offY":8,"sourceW":78,"sourceH":79},
+"dfi_2002_png":{"x":262,"y":0,"w":67,"h":68,"offX":7,"offY":7,"sourceW":78,"sourceH":79},
+"dfi_3000_png":{"x":199,"y":77,"w":76,"h":76,"offX":1,"offY":2,"sourceW":78,"sourceH":79},
+"dfi_4000_png":{"x":0,"y":0,"w":99,"h":92,"offX":1,"offY":4,"sourceW":100,"sourceH":100},
+"dfi_4001_png":{"x":0,"y":94,"w":98,"h":92,"offX":2,"offY":4,"sourceW":100,"sourceH":100},
+"dfi_boss_png":{"x":262,"y":155,"w":68,"h":84,"offX":16,"offY":7,"sourceW":100,"sourceH":100},
+"dfi_buff_png":{"x":406,"y":155,"w":80,"h":70,"offX":9,"offY":13,"sourceW":100,"sourceH":100},
+"dfi_door_png":{"x":181,"y":0,"w":79,"h":75,"offX":10,"offY":9,"sourceW":100,"sourceH":100},
+"dfi_lottery_png":{"x":332,"y":155,"w":72,"h":78,"offX":14,"offY":11,"sourceW":100,"sourceH":100},
+"dfi_money_png":{"x":72,"y":188,"w":68,"h":65,"offX":17,"offY":17,"sourceW":100,"sourceH":100},
+"dfi_shop_png":{"x":100,"y":94,"w":97,"h":92,"offX":0,"offY":0,"sourceW":97,"sourceH":92}}}

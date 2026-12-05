@@ -1,0 +1,11 @@
+{"file":"miku.png","frames":{
+"miku_drawShop_title_png":{"x":338,"y":99,"w":91,"h":25,"offX":0,"offY":0,"sourceW":91,"sourceH":25},
+"miku_draw_btn1_png":{"x":271,"y":147,"w":233,"h":95,"offX":0,"offY":0,"sourceW":233,"sourceH":95},
+"miku_draw_btn2_png":{"x":271,"y":244,"w":233,"h":95,"offX":0,"offY":0,"sourceW":233,"sourceH":95},
+"miku_draw_itemBg_png":{"x":338,"y":0,"w":97,"h":97,"offX":0,"offY":0,"sourceW":97,"sourceH":97},
+"miku_draw_numBg_png":{"x":0,"y":147,"w":269,"h":137,"offX":0,"offY":0,"sourceW":269,"sourceH":137},
+"miku_draw_shop_png":{"x":0,"y":286,"w":77,"h":75,"offX":0,"offY":0,"sourceW":77,"sourceH":75},
+"miku_draw_title_png":{"x":0,"y":0,"w":336,"h":145,"offX":0,"offY":0,"sourceW":336,"sourceH":145},
+"miku_draw_title2_png":{"x":79,"y":286,"w":91,"h":25,"offX":0,"offY":0,"sourceW":91,"sourceH":25},
+"miku_hero_play_png":{"x":172,"y":286,"w":91,"h":25,"offX":0,"offY":0,"sourceW":91,"sourceH":25},
+"miku_shangyejie_png":{"x":431,"y":99,"w":68,"h":25,"offX":2,"offY":2,"sourceW":72,"sourceH":29}}}

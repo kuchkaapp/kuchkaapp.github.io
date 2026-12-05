@@ -1,0 +1,11 @@
+{"file":"invest.png","frames":{
+"invest_btm1_png":{"x":0,"y":0,"w":226,"h":34,"offX":0,"offY":0,"sourceW":226,"sourceH":34},
+"invest_tab0_png":{"x":144,"y":181,"w":67,"h":66,"offX":3,"offY":7,"sourceW":73,"sourceH":75},
+"invest_tab0_light_png":{"x":0,"y":36,"w":73,"h":75,"offX":0,"offY":0,"sourceW":73,"sourceH":75},
+"invest_tab1_png":{"x":75,"y":181,"w":67,"h":66,"offX":3,"offY":7,"sourceW":73,"sourceH":75},
+"invest_tab1_light_png":{"x":0,"y":113,"w":73,"h":75,"offX":0,"offY":0,"sourceW":73,"sourceH":75},
+"invest_tab2_png":{"x":75,"y":113,"w":67,"h":66,"offX":3,"offY":7,"sourceW":73,"sourceH":75},
+"invest_tab2_light_png":{"x":75,"y":36,"w":73,"h":75,"offX":0,"offY":0,"sourceW":73,"sourceH":75},
+"invest_tab3_png":{"x":144,"y":113,"w":67,"h":66,"offX":3,"offY":7,"sourceW":73,"sourceH":75},
+"invest_tab3_light_png":{"x":150,"y":36,"w":73,"h":75,"offX":0,"offY":0,"sourceW":73,"sourceH":75},
+"invest_title_png":{"x":0,"y":190,"w":47,"h":25,"offX":0,"offY":0,"sourceW":48,"sourceH":26}}}

@@ -1,0 +1,15 @@
+{"file":"wellfilling.png","frames":{
+"wlf_back_png":{"x":218,"y":173,"w":99,"h":100,"offX":0,"offY":0,"sourceW":99,"sourceH":100},
+"wlf_guang_png":{"x":0,"y":0,"w":142,"h":142,"offX":0,"offY":0,"sourceW":142,"sourceH":142},
+"wlf_hong_png":{"x":144,"y":61,"w":282,"h":58,"offX":0,"offY":0,"sourceW":282,"sourceH":58},
+"wlf_hongk_png":{"x":201,"y":275,"w":96,"h":96,"offX":0,"offY":0,"sourceW":96,"sourceH":96},
+"wlf_lan_png":{"x":144,"y":0,"w":281,"h":59,"offX":0,"offY":0,"sourceW":281,"sourceH":59},
+"wlf_lank_png":{"x":319,"y":223,"w":99,"h":100,"offX":0,"offY":0,"sourceW":99,"sourceH":100},
+"wlf_qipao_png":{"x":427,"y":0,"w":49,"h":46,"offX":0,"offY":0,"sourceW":49,"sourceH":46},
+"wlf_tbg_png":{"x":319,"y":173,"w":24,"h":24,"offX":0,"offY":0,"sourceW":24,"sourceH":24},
+"ywlf_back_png":{"x":362,"y":121,"w":99,"h":100,"offX":0,"offY":0,"sourceW":99,"sourceH":100},
+"ywlf_hong_png":{"x":144,"y":121,"w":216,"h":50,"offX":0,"offY":0,"sourceW":216,"sourceH":50},
+"ywlf_hongk_png":{"x":101,"y":225,"w":98,"h":98,"offX":0,"offY":0,"sourceW":98,"sourceH":98},
+"ywlf_lan_png":{"x":0,"y":173,"w":216,"h":50,"offX":0,"offY":0,"sourceW":216,"sourceH":50},
+"ywlf_lank_png":{"x":0,"y":225,"w":99,"h":100,"offX":0,"offY":0,"sourceW":99,"sourceH":100},
+"ywlf_tbg_png":{"x":299,"y":325,"w":208,"h":24,"offX":0,"offY":0,"sourceW":208,"sourceH":24}}}

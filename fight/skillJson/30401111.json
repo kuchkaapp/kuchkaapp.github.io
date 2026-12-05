@@ -1,0 +1,1 @@
+{"name":"singleattack","headType":0,"back":{"time":0,"width":0},"fly":{"time":0,"width":0,"height":0},"hurt":[],"attack":[{"url":"tx4_002","effect_type":0,"time":0.16666666666666666,"isBullect":true,"isScreen":false,"isCircle":true,"isReverse":false,"traje":0,"zOrder":4,"offsetX":60,"offsetY":-110,"delay":470,"scale":0.5,"speed":1500,"multi":0}]}

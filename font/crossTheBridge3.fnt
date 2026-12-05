@@ -1,0 +1,11 @@
+{"file":"crossTheBridge3.png","frames":{
+"0":{"x":0,"y":54,"w":37,"h":52,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"1":{"x":38,"y":160,"w":21,"h":52,"offX":10,"offY":2,"sourceW":41,"sourceH":54},
+"2":{"x":39,"y":107,"w":36,"h":51,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"3":{"x":40,"y":0,"w":37,"h":52,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"4":{"x":0,"y":0,"w":38,"h":52,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"5":{"x":78,"y":54,"w":36,"h":52,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"6":{"x":79,"y":0,"w":37,"h":52,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"7":{"x":0,"y":108,"w":36,"h":51,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"8":{"x":77,"y":108,"w":36,"h":51,"offX":2,"offY":2,"sourceW":41,"sourceH":54},
+"9":{"x":39,"y":54,"w":37,"h":51,"offX":2,"offY":2,"sourceW":41,"sourceH":54}}}

@@ -1,0 +1,8 @@
+{"file":"heroUpGod.png","frames":{
+"heroGod_btm_png":{"x":0,"y":0,"w":477,"h":158,"offX":0,"offY":0,"sourceW":477,"sourceH":158},
+"heroGod_btn_add_png":{"x":72,"y":160,"w":68,"h":59,"offX":2,"offY":3,"sourceW":70,"sourceH":65},
+"heroGod_star_png":{"x":0,"y":160,"w":70,"h":67,"offX":0,"offY":0,"sourceW":70,"sourceH":67},
+"heroGod_starGray_png":{"x":0,"y":229,"w":22,"h":8,"offX":0,"offY":0,"sourceW":22,"sourceH":8},
+"heroGod_starLight_png":{"x":0,"y":239,"w":22,"h":8,"offX":0,"offY":0,"sourceW":22,"sourceH":8},
+"heroGod_title_act_png":{"x":72,"y":221,"w":90,"h":26,"offX":0,"offY":0,"sourceW":91,"sourceH":27},
+"heroGod_title_add_png":{"x":164,"y":221,"w":90,"h":26,"offX":0,"offY":0,"sourceW":91,"sourceH":27}}}

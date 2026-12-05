@@ -1,0 +1,10 @@
+{"file":"crystalWar_military_big_num.png","frames":{
+"1":{"x":40,"y":112,"w":18,"h":51,"offX":10,"offY":5,"sourceW":40,"sourceH":60},
+"2":{"x":2,"y":112,"w":34,"h":51,"offX":3,"offY":5,"sourceW":40,"sourceH":60},
+"3":{"x":40,"y":57,"w":34,"h":51,"offX":3,"offY":5,"sourceW":40,"sourceH":60},
+"4":{"x":2,"y":2,"w":36,"h":51,"offX":2,"offY":5,"sourceW":40,"sourceH":60},
+"5":{"x":78,"y":57,"w":34,"h":51,"offX":3,"offY":5,"sourceW":40,"sourceH":60},
+"6":{"x":81,"y":2,"w":35,"h":51,"offX":2,"offY":5,"sourceW":40,"sourceH":60},
+"7":{"x":2,"y":167,"w":34,"h":51,"offX":2,"offY":5,"sourceW":40,"sourceH":60},
+"8":{"x":2,"y":57,"w":34,"h":51,"offX":3,"offY":5,"sourceW":40,"sourceH":60},
+"9":{"x":42,"y":2,"w":35,"h":51,"offX":2,"offY":5,"sourceW":40,"sourceH":60}}}

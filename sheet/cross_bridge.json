@@ -1,0 +1,12 @@
+{"file":"cross_bridge.png","frames":{
+"cross_bridge_1_png":{"x":0,"y":0,"w":256,"h":116,"offX":0,"offY":0,"sourceW":256,"sourceH":116},
+"cross_bridge_2_png":{"x":0,"y":118,"w":256,"h":116,"offX":0,"offY":0,"sourceW":256,"sourceH":116},
+"cross_bridge_3_png":{"x":0,"y":236,"w":256,"h":116,"offX":0,"offY":0,"sourceW":256,"sourceH":116},
+"cross_bridge_line_png":{"x":471,"y":382,"w":17,"h":11,"offX":0,"offY":0,"sourceW":17,"sourceH":11},
+"cross_bridge_line_gray_png":{"x":490,"y":382,"w":11,"h":9,"offX":0,"offY":0,"sourceW":11,"sourceH":9},
+"cross_bridge_point_png":{"x":438,"y":382,"w":31,"h":31,"offX":0,"offY":0,"sourceW":31,"sourceH":31},
+"cross_bridge_stone_png":{"x":438,"y":316,"w":66,"h":64,"offX":0,"offY":0,"sourceW":66,"sourceH":64},
+"cross_bridge_title_png":{"x":350,"y":274,"w":152,"h":40,"offX":0,"offY":0,"sourceW":152,"sourceH":40},
+"cross_bridge_tree1_png":{"x":258,"y":0,"w":107,"h":272,"offX":0,"offY":0,"sourceW":107,"sourceH":272},
+"cross_bridge_tree2_png":{"x":350,"y":316,"w":86,"h":70,"offX":0,"offY":0,"sourceW":86,"sourceH":70},
+"cross_bridge_tree3_png":{"x":258,"y":274,"w":90,"h":133,"offX":0,"offY":0,"sourceW":90,"sourceH":133}}}

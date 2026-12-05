@@ -1,0 +1,10 @@
+{"file":"godCome.png","frames":{
+"godCome_btn_fore_png":{"x":117,"y":0,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"godCome_frame_png":{"x":0,"y":0,"w":115,"h":113,"offX":0,"offY":0,"sourceW":115,"sourceH":113},
+"godCome_giftIcon_png":{"x":0,"y":173,"w":71,"h":58,"offX":0,"offY":0,"sourceW":71,"sourceH":58},
+"godCome_new_score_png":{"x":0,"y":144,"w":194,"h":27,"offX":0,"offY":0,"sourceW":194,"sourceH":27},
+"godCome_prop_get_png":{"x":194,"y":0,"w":55,"h":50,"offX":0,"offY":0,"sourceW":55,"sourceH":50},
+"godCome_tips_first_png":{"x":0,"y":233,"w":97,"h":21,"offX":0,"offY":0,"sourceW":97,"sourceH":21},
+"godCome_tips_max_png":{"x":0,"y":115,"w":240,"h":27,"offX":0,"offY":0,"sourceW":240,"sourceH":27},
+"godCome_title_png":{"x":117,"y":78,"w":107,"h":31,"offX":0,"offY":0,"sourceW":107,"sourceH":31},
+"godCome_title_preview_png":{"x":73,"y":173,"w":105,"h":24,"offX":0,"offY":0,"sourceW":105,"sourceH":24}}}

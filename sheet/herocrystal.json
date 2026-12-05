@@ -1,0 +1,10 @@
+{"file":"herocrystal.png","frames":{
+"herocrystal_btn_preview_png":{"x":0,"y":150,"w":76,"h":76,"offX":0,"offY":0,"sourceW":76,"sourceH":76},
+"herocrystal_itembg_png":{"x":0,"y":0,"w":149,"h":148,"offX":0,"offY":0,"sourceW":149,"sourceH":148},
+"herocrystal_maxgrade_png":{"x":151,"y":80,"w":112,"h":29,"offX":0,"offY":0,"sourceW":112,"sourceH":29},
+"herocrystal_tab_1_png":{"x":217,"y":0,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"herocrystal_tab_1_light_png":{"x":78,"y":150,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"herocrystal_tab_2_png":{"x":151,"y":0,"w":64,"h":78,"offX":11,"offY":5,"sourceW":86,"sourceH":86},
+"herocrystal_tab_2_light_png":{"x":150,"y":150,"w":70,"h":81,"offX":8,"offY":4,"sourceW":86,"sourceH":86},
+"herocrystal_title0_png":{"x":151,"y":111,"w":115,"h":25,"offX":0,"offY":0,"sourceW":115,"sourceH":25},
+"herocrystal_title1_png":{"x":265,"y":80,"w":115,"h":23,"offX":0,"offY":0,"sourceW":115,"sourceH":23}}}

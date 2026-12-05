@@ -1,0 +1,6 @@
+{"file":"gameClub.png","frames":{
+"gameClub_item_png":{"x":0,"y":0,"w":476,"h":118,"offX":0,"offY":0,"sourceW":476,"sourceH":118},
+"gameClub_item_bg_png":{"x":0,"y":120,"w":126,"h":152,"offX":0,"offY":0,"sourceW":126,"sourceH":152},
+"gameClub_item_bg_get_png":{"x":0,"y":274,"w":124,"h":150,"offX":0,"offY":0,"sourceW":124,"sourceH":150},
+"gameClub_line_png":{"x":105,"y":426,"w":78,"h":11,"offX":0,"offY":0,"sourceW":78,"sourceH":11},
+"gameClub_tab_png":{"x":0,"y":426,"w":103,"h":84,"offX":0,"offY":0,"sourceW":103,"sourceH":84}}}

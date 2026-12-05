@@ -1,0 +1,11 @@
+{"file":"musicGame3.png","frames":{
+"5":{"x":0,"y":82,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43},
+"6":{"x":58,"y":0,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43},
+"7":{"x":29,"y":82,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43},
+"8":{"x":0,"y":41,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43},
+"9":{"x":87,"y":0,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43},
+"x":{"x":58,"y":41,"w":32,"h":30,"offX":0,"offY":8,"sourceW":32,"sourceH":34},
+"1":{"x":92,"y":41,"w":16,"h":39,"offX":0,"offY":0,"sourceW":16,"sourceH":39},
+"2":{"x":29,"y":41,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43},
+"3":{"x":0,"y":0,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43},
+"4":{"x":29,"y":0,"w":27,"h":39,"offX":0,"offY":2,"sourceW":27,"sourceH":43}}}

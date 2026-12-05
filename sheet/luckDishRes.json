@@ -1,0 +1,13 @@
+{"file":"luckDishRes.png","frames":{
+"luckDish_btm1_png":{"x":0,"y":0,"w":497,"h":504,"offX":0,"offY":0,"sourceW":497,"sourceH":504},
+"luckDish_btm2_png":{"x":413,"y":770,"w":215,"h":215,"offX":0,"offY":0,"sourceW":215,"sourceH":215},
+"luckDish_btm3_png":{"x":0,"y":506,"w":411,"h":411,"offX":0,"offY":0,"sourceW":411,"sourceH":411},
+"luckDish_btm_arraw_png":{"x":801,"y":770,"w":110,"h":133,"offX":0,"offY":0,"sourceW":110,"sourceH":133},
+"luckDish_light_png":{"x":630,"y":770,"w":169,"h":118,"offX":0,"offY":0,"sourceW":169,"sourceH":118},
+"luckDish_start_png":{"x":337,"y":919,"w":66,"h":27,"offX":0,"offY":0,"sourceW":66,"sourceH":27},
+"luckDish_tips1_png":{"x":0,"y":919,"w":283,"h":64,"offX":0,"offY":0,"sourceW":283,"sourceH":64},
+"luckDish_tips2_png":{"x":0,"y":985,"w":335,"h":27,"offX":0,"offY":0,"sourceW":335,"sourceH":27},
+"luckDish_tips3_png":{"x":285,"y":948,"w":82,"h":21,"offX":0,"offY":0,"sourceW":82,"sourceH":21},
+"luckDish_tips4_png":{"x":337,"y":987,"w":133,"h":22,"offX":0,"offY":0,"sourceW":133,"sourceH":22},
+"luckDish_tips5_png":{"x":630,"y":890,"w":164,"h":21,"offX":0,"offY":0,"sourceW":164,"sourceH":21},
+"luckDish_tips_btm_png":{"x":413,"y":506,"w":585,"h":262,"offX":0,"offY":0,"sourceW":585,"sourceH":262}}}

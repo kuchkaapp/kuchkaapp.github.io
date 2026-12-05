@@ -1,0 +1,7 @@
+{"file":"mercenary.png","frames":{
+"friend_title2_png":{"x":73,"y":22,"w":93,"h":20,"offX":0,"offY":0,"sourceW":93,"sourceH":20},
+"mercenary_apply_img_png":{"x":168,"y":0,"w":55,"h":17,"offX":0,"offY":0,"sourceW":55,"sourceH":17},
+"mercenary_apply_title_png":{"x":124,"y":44,"w":69,"h":20,"offX":0,"offY":0,"sourceW":69,"sourceH":20},
+"mercenary_borrow_title_png":{"x":0,"y":53,"w":122,"h":20,"offX":0,"offY":0,"sourceW":122,"sourceH":20},
+"mercenary_friend_title_png":{"x":73,"y":0,"w":93,"h":20,"offX":0,"offY":0,"sourceW":93,"sourceH":20},
+"mercenary_tab_png":{"x":0,"y":0,"w":71,"h":51,"offX":0,"offY":0,"sourceW":71,"sourceH":51}}}

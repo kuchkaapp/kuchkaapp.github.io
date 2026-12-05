@@ -1,0 +1,16 @@
+{"file":"fight_camp.png","frames":{
+"fight_camp_1_png":{"x":186,"y":339,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_10_png":{"x":186,"y":401,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_11_png":{"x":149,"y":78,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_2_png":{"x":0,"y":342,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_3_png":{"x":0,"y":404,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_4_png":{"x":62,"y":342,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_5_png":{"x":65,"y":277,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_6_png":{"x":62,"y":404,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_7_png":{"x":124,"y":339,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_8_png":{"x":127,"y":277,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_9_png":{"x":124,"y":401,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_camp_itembg1_png":{"x":0,"y":78,"w":147,"h":197,"offX":0,"offY":0,"sourceW":147,"sourceH":197},
+"fight_camp_itembg2_png":{"x":0,"y":0,"w":471,"h":76,"offX":0,"offY":0,"sourceW":471,"sourceH":76},
+"fight_icon_camp_empty_png":{"x":248,"y":401,"w":60,"h":60,"offX":0,"offY":0,"sourceW":60,"sourceH":60},
+"fight_icon_god_empty_png":{"x":0,"y":277,"w":63,"h":63,"offX":0,"offY":0,"sourceW":63,"sourceH":63}}}

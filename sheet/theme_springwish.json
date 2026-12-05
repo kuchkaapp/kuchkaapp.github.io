@@ -1,0 +1,9 @@
+{"file":"theme_springwish.png","frames":{
+"tm_spr_alwish_png":{"x":0,"y":425,"w":85,"h":38,"offX":0,"offY":0,"sourceW":85,"sourceH":38},
+"tm_spr_btn_png":{"x":579,"y":369,"w":359,"h":90,"offX":0,"offY":0,"sourceW":359,"sourceH":90},
+"tm_spr_card_png":{"x":0,"y":0,"w":577,"h":423,"offX":0,"offY":0,"sourceW":577,"sourceH":423},
+"tm_spr_lan_png":{"x":579,"y":0,"w":218,"h":242,"offX":0,"offY":0,"sourceW":218,"sourceH":242},
+"tm_spr_lanBtn_png":{"x":940,"y":369,"w":65,"h":73,"offX":0,"offY":0,"sourceW":65,"sourceH":73},
+"tm_spr_text_png":{"x":940,"y":444,"w":75,"h":25,"offX":0,"offY":0,"sourceW":75,"sourceH":25},
+"tm_spr_text2_png":{"x":87,"y":425,"w":100,"h":23,"offX":0,"offY":0,"sourceW":100,"sourceH":23},
+"tm_spr_title_png":{"x":579,"y":244,"w":284,"h":123,"offX":5,"offY":3,"sourceW":297,"sourceH":132}}}

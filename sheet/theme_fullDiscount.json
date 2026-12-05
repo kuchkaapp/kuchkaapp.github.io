@@ -1,0 +1,10 @@
+{"file":"theme_fullDiscount.png","frames":{
+"full_discount_arrow_png":{"x":197,"y":587,"w":47,"h":39,"offX":0,"offY":0,"sourceW":47,"sourceH":39},
+"full_discount_bg2_png":{"x":176,"y":645,"w":82,"h":20,"offX":0,"offY":0,"sourceW":82,"sourceH":20},
+"full_discount_bottle_png":{"x":0,"y":587,"w":95,"h":96,"offX":0,"offY":0,"sourceW":95,"sourceH":96},
+"full_discount_chimes_png":{"x":0,"y":0,"w":95,"h":565,"offX":0,"offY":0,"sourceW":95,"sourceH":565},
+"full_discount_star1_png":{"x":97,"y":587,"w":48,"h":56,"offX":0,"offY":0,"sourceW":48,"sourceH":56},
+"full_discount_star2_png":{"x":147,"y":587,"w":48,"h":56,"offX":0,"offY":0,"sourceW":48,"sourceH":56},
+"full_discount_tip_png":{"x":0,"y":685,"w":241,"h":19,"offX":66,"offY":5,"sourceW":372,"sourceH":25},
+"full_discount_title_png":{"x":97,"y":645,"w":77,"h":25,"offX":0,"offY":0,"sourceW":77,"sourceH":25},
+"full_discount_top_png":{"x":0,"y":567,"w":477,"h":18,"offX":0,"offY":0,"sourceW":477,"sourceH":18}}}

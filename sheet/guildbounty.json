@@ -1,0 +1,7 @@
+{"file":"guildbounty.png","frames":{
+"guildbounty_btn_auction_png":{"x":0,"y":0,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"guildbounty_btn_rank_png":{"x":0,"y":78,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"guildbounty_order_png":{"x":0,"y":156,"w":72,"h":77,"offX":0,"offY":0,"sourceW":72,"sourceH":77},
+"guildbounty_skill0_png":{"x":77,"y":0,"w":33,"h":117,"offX":0,"offY":0,"sourceW":33,"sourceH":117},
+"guildbounty_title_rank_png":{"x":77,"y":119,"w":82,"h":24,"offX":0,"offY":0,"sourceW":82,"sourceH":24},
+"guildbounty_title_win_png":{"x":74,"y":156,"w":113,"h":20,"offX":0,"offY":0,"sourceW":113,"sourceH":20}}}

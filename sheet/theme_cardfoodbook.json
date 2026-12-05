@@ -1,0 +1,14 @@
+{"file":"theme_cardfoodbook.png","frames":{
+"th_cdb_itemgray_png":{"x":749,"y":0,"w":157,"h":174,"offX":0,"offY":0,"sourceW":157,"sourceH":174},
+"th_cdb_item_bg_png":{"x":749,"y":176,"w":157,"h":174,"offX":0,"offY":0,"sourceW":157,"sourceH":174},
+"th_cdb_item_select_png":{"x":582,"y":0,"w":165,"h":183,"offX":0,"offY":0,"sourceW":165,"sourceH":183},
+"th_cdb_pro0_png":{"x":970,"y":209,"w":10,"h":22,"offX":0,"offY":0,"sourceW":10,"sourceH":22},
+"th_cdb_pro1_png":{"x":970,"y":233,"w":10,"h":22,"offX":0,"offY":0,"sourceW":10,"sourceH":22},
+"th_cdb_probg_png":{"x":0,"y":0,"w":580,"h":137,"offX":0,"offY":0,"sourceW":580,"sourceH":137},
+"th_cdb_pro_bg_png":{"x":908,"y":259,"w":81,"h":19,"offX":5,"offY":0,"sourceW":86,"sourceH":19},
+"th_cdb_pro_bgnum_png":{"x":970,"y":189,"w":46,"h":18,"offX":0,"offY":0,"sourceW":46,"sourceH":18},
+"th_cdb_pro_item_png":{"x":908,"y":100,"w":76,"h":87,"offX":0,"offY":0,"sourceW":76,"sourceH":87},
+"th_cdb_pro_item0_png":{"x":908,"y":0,"w":86,"h":98,"offX":1,"offY":2,"sourceW":87,"sourceH":101},
+"th_cdb_txt1_png":{"x":0,"y":352,"w":286,"h":38,"offX":0,"offY":0,"sourceW":286,"sourceH":38},
+"th_cdb_txt2_png":{"x":908,"y":280,"w":76,"h":14,"offX":0,"offY":0,"sourceW":76,"sourceH":14},
+"th_cdb_unactive_png":{"x":908,"y":189,"w":60,"h":68,"offX":2,"offY":2,"sourceW":62,"sourceH":70}}}

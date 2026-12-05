@@ -1,0 +1,7 @@
+{"file":"year_puzzle.png","frames":{
+"year_puzzle_help_png":{"x":117,"y":180,"w":53,"h":54,"offX":3,"offY":3,"sourceW":58,"sourceH":58},
+"year_puzzle_icon_png":{"x":172,"y":180,"w":34,"h":30,"offX":0,"offY":0,"sourceW":34,"sourceH":30},
+"year_puzzle_rew_1_png":{"x":0,"y":180,"w":57,"h":65,"offX":16,"offY":14,"sourceW":88,"sourceH":88},
+"year_puzzle_rew_1_act_png":{"x":0,"y":0,"w":88,"h":88,"offX":0,"offY":0,"sourceW":88,"sourceH":88},
+"year_puzzle_rew_2_png":{"x":59,"y":180,"w":56,"h":62,"offX":14,"offY":15,"sourceW":88,"sourceH":88},
+"year_puzzle_rew_2_act_png":{"x":0,"y":90,"w":88,"h":88,"offX":0,"offY":0,"sourceW":88,"sourceH":88}}}

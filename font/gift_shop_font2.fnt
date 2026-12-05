@@ -1,0 +1,13 @@
+{"file":"gift_shop_font2.png","frames":{
+"1":{"x":18,"y":48,"w":11,"h":22,"offX":2,"offY":0,"sourceW":12,"sourceH":22},
+"2":{"x":38,"y":24,"w":16,"h":22,"offX":1,"offY":0,"sourceW":15,"sourceH":22},
+"3":{"x":0,"y":72,"w":15,"h":22,"offX":1,"offY":0,"sourceW":15,"sourceH":22},
+"4":{"x":38,"y":0,"w":17,"h":22,"offX":0,"offY":0,"sourceW":15,"sourceH":22},
+"5":{"x":0,"y":96,"w":15,"h":22,"offX":1,"offY":0,"sourceW":15,"sourceH":22},
+"6":{"x":0,"y":48,"w":16,"h":22,"offX":1,"offY":0,"sourceW":15,"sourceH":22},
+"7":{"x":0,"y":0,"w":17,"h":22,"offX":0,"offY":0,"sourceW":15,"sourceH":22},
+"8":{"x":0,"y":24,"w":17,"h":22,"offX":0,"offY":0,"sourceW":15,"sourceH":22},
+"9":{"x":19,"y":24,"w":17,"h":22,"offX":0,"offY":0,"sourceW":15,"sourceH":22},
+"m":{"x":17,"y":72,"w":13,"h":24,"offX":2,"offY":-1,"sourceW":15,"sourceH":22},
+".":{"x":31,"y":48,"w":7,"h":8,"offX":2,"offY":14,"sourceW":8,"sourceH":22},
+"0":{"x":19,"y":0,"w":17,"h":22,"offX":0,"offY":0,"sourceW":15,"sourceH":22}}}

@@ -1,0 +1,10 @@
+{"file":"tmSummon.png","frames":{
+"tms_btn1_png":{"x":161,"y":294,"w":204,"h":73,"offX":1,"offY":1,"sourceW":206,"sourceH":76},
+"tms_btn2_png":{"x":161,"y":369,"w":204,"h":73,"offX":1,"offY":1,"sourceW":206,"sourceH":76},
+"tms_equip_tag_png":{"x":259,"y":486,"w":92,"h":22,"offX":0,"offY":0,"sourceW":92,"sourceH":22},
+"tms_item_bg_png":{"x":0,"y":0,"w":160,"h":292,"offX":4,"offY":3,"sourceW":167,"sourceH":297},
+"tms_pao_png":{"x":0,"y":294,"w":159,"h":156,"offX":9,"offY":10,"sourceW":168,"sourceH":166},
+"tms_text_tips_png":{"x":0,"y":452,"w":397,"h":32,"offX":2,"offY":2,"sourceW":401,"sourceH":36},
+"tms_title1_png":{"x":353,"y":486,"w":88,"h":22,"offX":0,"offY":0,"sourceW":88,"sourceH":22},
+"tms_title2_png":{"x":151,"y":486,"w":106,"h":22,"offX":0,"offY":0,"sourceW":106,"sourceH":22},
+"tms_title3_png":{"x":0,"y":486,"w":149,"h":19,"offX":0,"offY":0,"sourceW":149,"sourceH":19}}}

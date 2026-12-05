@@ -1,0 +1,8 @@
+{"file":"relicforce.png","frames":{
+"relic_force_kua1_png":{"x":495,"y":16,"w":14,"h":14,"offX":0,"offY":0,"sourceW":14,"sourceH":14},
+"relic_force_kua2_png":{"x":495,"y":0,"w":14,"h":14,"offX":0,"offY":0,"sourceW":14,"sourceH":14},
+"relic_force_line1_png":{"x":498,"y":32,"w":1,"h":28,"offX":0,"offY":0,"sourceW":1,"sourceH":28},
+"relic_force_line2_png":{"x":495,"y":32,"w":1,"h":28,"offX":0,"offY":0,"sourceW":1,"sourceH":28},
+"relic_force_nowbg_png":{"x":0,"y":0,"w":493,"h":104,"offX":0,"offY":0,"sourceW":493,"sourceH":104},
+"relic_force_t1_png":{"x":0,"y":106,"w":92,"h":28,"offX":0,"offY":0,"sourceW":92,"sourceH":28},
+"relic_force_t2_png":{"x":0,"y":136,"w":92,"h":28,"offX":0,"offY":0,"sourceW":92,"sourceH":28}}}

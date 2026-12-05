@@ -1,0 +1,15 @@
+{"file":"starSoulOrder.png","frames":{
+"starSoulOrder_bg2_png":{"x":318,"y":107,"w":27,"h":27,"offX":0,"offY":0,"sourceW":27,"sourceH":27},
+"starSoulOrder_bg4_png":{"x":381,"y":115,"w":26,"h":31,"offX":0,"offY":0,"sourceW":26,"sourceH":31},
+"starSoulOrder_buy_title1_png":{"x":138,"y":40,"w":288,"h":38,"offX":0,"offY":0,"sourceW":288,"sourceH":38},
+"starSoulOrder_buy_title2_png":{"x":0,"y":110,"w":316,"h":38,"offX":0,"offY":0,"sourceW":316,"sourceH":38},
+"starSoulOrder_buy_title3_png":{"x":138,"y":0,"w":290,"h":38,"offX":0,"offY":0,"sourceW":290,"sourceH":38},
+"starSoulOrder_icon_png":{"x":0,"y":0,"w":136,"h":108,"offX":0,"offY":0,"sourceW":136,"sourceH":108},
+"starSoulOrder_icon1_png":{"x":428,"y":108,"w":65,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"starSoulOrder_icon2_png":{"x":428,"y":40,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"starSoulOrder_lock_png":{"x":381,"y":80,"w":27,"h":33,"offX":0,"offY":0,"sourceW":27,"sourceH":33},
+"starSoulOrder_name_png":{"x":138,"y":80,"w":126,"h":27,"offX":0,"offY":0,"sourceW":126,"sourceH":27},
+"starSoulOrder_title_png":{"x":266,"y":80,"w":113,"h":25,"offX":0,"offY":0,"sourceW":113,"sourceH":25},
+"starSoulOrder_txt1_png":{"x":430,"y":17,"w":25,"h":15,"offX":0,"offY":0,"sourceW":25,"sourceH":15},
+"starSoulOrder_txt2_png":{"x":430,"y":0,"w":78,"h":15,"offX":0,"offY":0,"sourceW":78,"sourceH":15},
+"starSoulOrder_txt3_png":{"x":0,"y":176,"w":122,"h":15,"offX":0,"offY":0,"sourceW":122,"sourceH":15}}}

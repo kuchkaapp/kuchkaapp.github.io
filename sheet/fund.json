@@ -1,0 +1,6 @@
+{"file":"fund.png","frames":{
+"fund_btn_reward_png":{"x":119,"y":340,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"fund_item_bottom_1_png":{"x":0,"y":0,"w":128,"h":168,"offX":0,"offY":0,"sourceW":128,"sourceH":168},
+"fund_item_bottom_2_png":{"x":0,"y":340,"w":117,"h":157,"offX":0,"offY":0,"sourceW":117,"sourceH":157},
+"fund_item_bottom_3_png":{"x":0,"y":170,"w":128,"h":168,"offX":0,"offY":0,"sourceW":128,"sourceH":168},
+"fund_pre_png":{"x":119,"y":418,"w":106,"h":18,"offX":0,"offY":0,"sourceW":106,"sourceH":18}}}

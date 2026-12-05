@@ -1,0 +1,11 @@
+{"file":"mg_tg.png","frames":{
+"0":{"x":29,"y":78,"w":29,"h":39,"offX":2,"offY":3,"sourceW":32,"sourceH":44},
+"1":{"x":58,"y":78,"w":19,"h":39,"offX":6,"offY":2,"sourceW":32,"sourceH":44},
+"2":{"x":87,"y":0,"w":29,"h":39,"offX":2,"offY":2,"sourceW":32,"sourceH":44},
+"3":{"x":0,"y":39,"w":29,"h":39,"offX":2,"offY":2,"sourceW":32,"sourceH":44},
+"4":{"x":0,"y":0,"w":29,"h":39,"offX":1,"offY":2,"sourceW":32,"sourceH":44},
+"5":{"x":58,"y":0,"w":29,"h":39,"offX":2,"offY":2,"sourceW":32,"sourceH":44},
+"6":{"x":0,"y":78,"w":29,"h":39,"offX":2,"offY":2,"sourceW":32,"sourceH":44},
+"7":{"x":58,"y":39,"w":28,"h":39,"offX":2,"offY":2,"sourceW":32,"sourceH":44},
+"8":{"x":29,"y":0,"w":29,"h":39,"offX":2,"offY":3,"sourceW":32,"sourceH":44},
+"9":{"x":29,"y":39,"w":29,"h":39,"offX":2,"offY":3,"sourceW":32,"sourceH":44}}}

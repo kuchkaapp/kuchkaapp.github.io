@@ -1,0 +1,5 @@
+{"file":"guildRelicBox.png","frames":{
+"guildRelic_box_0_png":{"x":410,"y":0,"w":92,"h":82,"offX":0,"offY":2,"sourceW":92,"sourceH":86},
+"guildRelic_box_1_png":{"x":318,"y":0,"w":90,"h":86,"offX":1,"offY":0,"sourceW":92,"sourceH":86},
+"guildRelic_box_btm_1_png":{"x":0,"y":0,"w":157,"h":155,"offX":0,"offY":0,"sourceW":158,"sourceH":156},
+"guildRelic_box_btm_2_png":{"x":159,"y":0,"w":157,"h":155,"offX":0,"offY":0,"sourceW":158,"sourceH":156}}}

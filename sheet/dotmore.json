@@ -1,0 +1,11 @@
+{"file":"dotmore.png","frames":{
+"DotMoreBoxImg1_png":{"x":258,"y":397,"w":132,"h":93,"offX":0,"offY":23,"sourceW":132,"sourceH":135},
+"DotMoreBoxImg2_png":{"x":388,"y":160,"w":116,"h":122,"offX":6,"offY":13,"sourceW":132,"sourceH":135},
+"DotMoreBoxImg3_png":{"x":258,"y":160,"w":128,"h":135,"offX":0,"offY":0,"sourceW":132,"sourceH":135},
+"dotmoreL1_png":{"x":0,"y":0,"w":513,"h":158,"offX":0,"offY":0,"sourceW":513,"sourceH":158},
+"dotmoreL2_png":{"x":388,"y":284,"w":99,"h":24,"offX":0,"offY":0,"sourceW":99,"sourceH":24},
+"dotmore_2_png":{"x":258,"y":297,"w":128,"h":98,"offX":1,"offY":1,"sourceW":130,"sourceH":100},
+"dotmore_4_png":{"x":0,"y":484,"w":212,"h":24,"offX":0,"offY":0,"sourceW":212,"sourceH":24},
+"dotmore_t1_png":{"x":515,"y":0,"w":127,"h":322,"offX":0,"offY":0,"sourceW":127,"sourceH":322},
+"dotmore_t2_png":{"x":0,"y":160,"w":127,"h":322,"offX":0,"offY":0,"sourceW":127,"sourceH":322},
+"dotmore_t3_png":{"x":129,"y":160,"w":127,"h":322,"offX":0,"offY":0,"sourceW":127,"sourceH":322}}}

@@ -1,0 +1,11 @@
+[
+    "lib.min.js",
+    "protobuf-bundles.min.js",
+    "thm.min.js",
+    "timsort.js",    
+	"Box2dweb.js",
+	"fairygui.min.js",
+	"rawinflate.min.js",
+	"gamebase.min.js",
+    "main.min.js"
+]

@@ -1,0 +1,4 @@
+{"file":"worldMap.png","frames":{
+"worldMap_flag_bright_png":{"x":173,"y":0,"w":35,"h":50,"offX":0,"offY":0,"sourceW":35,"sourceH":50},
+"worldMap_flag_dark_png":{"x":136,"y":0,"w":35,"h":50,"offX":0,"offY":0,"sourceW":35,"sourceH":50},
+"worldMap_item_btm_png":{"x":0,"y":0,"w":134,"h":28,"offX":0,"offY":0,"sourceW":134,"sourceH":28}}}

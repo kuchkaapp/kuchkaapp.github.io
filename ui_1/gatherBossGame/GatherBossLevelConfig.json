@@ -1,0 +1,429 @@
+{
+    "level_1": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "5",
+                "rightMark": "x",
+                "rightValue": "2"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "+",
+                "value_1": "5",
+                "mark_2": "+",
+                "value_2": "2",
+                "mark_3": "+",
+                "value_3": "4",
+                "mark_4": "+",
+                "value_4": "7",
+                "mark_5": "+",
+                "value_5": "1"
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "2",
+                "rightMark": "+",
+                "rightValue": "7"
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "1",
+                "rightMark": "+",
+                "rightValue": "5"
+            },
+            {
+                "type": "boss",
+                "value": 10
+            },
+            {
+                "type": "final"
+            }
+        ]
+    },
+    "level_2": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "3",
+                "rightMark": "+",
+                "rightValue": "5"
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "2",
+                "rightMark": "+",
+                "rightValue": "6"
+            },
+            {
+                "type": "monster",
+                "value": 8
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "15",
+                "rightMark": "x",
+                "rightValue": "2"
+            },
+            {
+                "type": "boss",
+                "value": 15
+            },
+            {
+                "type": "final"
+            }
+        ]
+    },
+    "level_3": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "1",
+                "rightMark": "x",
+                "rightValue": "3"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "2",
+                "rightMark": "+",
+                "rightValue": "6"
+            },
+            {
+                "type": "monster",
+                "value": 5
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "13",
+                "rightMark": "x",
+                "rightValue": "2"
+            },
+            {
+                "type": "monster",
+                "value": 15
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "10",
+                "rightMark": "x",
+                "rightValue": "2"
+            },
+            {
+                "type": "final"
+            }
+        ]
+    },
+    "level_4": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "5",
+                "rightMark": "+",
+                "rightValue": "3"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "+",
+                "value_1": "1",
+                "mark_2": "+",
+                "value_2": "7",
+                "mark_3": "+",
+                "value_3": "4",
+                "mark_4": "+",
+                "value_4": "2"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "2",
+                "rightMark": "+",
+                "rightValue": "6"
+            },
+            {
+                "type": "monster",
+                "value": 5
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "13",
+                "rightMark": "x",
+                "rightValue": "2"
+            },
+            {
+                "type": "boss",
+                "value": 21
+            },
+            {
+                "type": "final"
+            }
+        ]
+    },
+    "level_5": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "10",
+                "rightMark": "+",
+                "rightValue": "15"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "+",
+                "value_1": "1",
+                "mark_2": "-",
+                "value_2": "5",
+                "mark_3": "+",
+                "value_3": "4",
+                "mark_4": "+",
+                "value_4": "2"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "2",
+                "rightMark": "+",
+                "rightValue": "6"
+            },
+            {
+                "type": "monster",
+                "value": 15
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "13",
+                "rightMark": "x",
+                "rightValue": "2"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "+",
+                "value_1": "10",
+                "mark_2": "x",
+                "value_2": "2",
+                "mark_3": "+",
+                "value_3": "5",
+                "mark_4": "+",
+                "value_4": "3"
+            },
+            {
+                "type": "boss",
+                "value": 30
+            },
+            {
+                "type": "final"
+            }
+        ]
+    },
+    "level_6": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "1",
+                "rightMark": "+",
+                "rightValue": "3"
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "3",
+                "rightMark": "+",
+                "rightValue": "5"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "+",
+                "value_1": "1",
+                "mark_2": "-",
+                "value_2": "5",
+                "mark_3": "+",
+                "value_3": "4",
+                "mark_4": "+",
+                "value_4": "2"
+            },
+            {
+                "type": "monster",
+                "value": 6
+            },
+            {
+                "type": "fence",
+                "leftMark": "x",
+                "leftValue": "2",
+                "rightMark": "x",
+                "rightValue": "3"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "+",
+                "value_1": "10",
+                "mark_2": "x",
+                "value_2": "2",
+                "mark_3": "+",
+                "value_3": "5",
+                "mark_4": "+",
+                "value_4": "3"
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "5",
+                "rightMark": "+",
+                "rightValue": "7"
+            },
+            {
+                "type": "boss",
+                "value": 30
+            },
+            {
+                "type": "final"
+            }
+        ]
+    },
+    "level_7": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "10",
+                "rightMark": "+",
+                "rightValue": "15"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "3",
+                "rightMark": "-",
+                "rightValue": "2"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "1",
+                "rightMark": "-",
+                "rightValue": "5"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "+",
+                "value_1": "1",
+                "mark_2": "+",
+                "value_2": "3",
+                "mark_3": "-",
+                "value_3": "3",
+                "mark_4": "+",
+                "value_4": "4"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "-",
+                "value_1": "1",
+                "mark_2": "+",
+                "value_2": "5",
+                "mark_3": "+",
+                "value_3": "2",
+                "mark_4": "+",
+                "value_4": "3"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "-",
+                "value_1": "1",
+                "mark_2": "+",
+                "value_2": "5",
+                "mark_3": "+",
+                "value_3": "2",
+                "mark_4": "-",
+                "value_4": "3"
+            },
+            {
+                "type": "boss",
+                "value": 10
+            },
+            {
+                "type": "final"
+            }
+        ]
+    },
+    "level_8": {
+        "data": [
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "10",
+                "rightMark": "+",
+                "rightValue": "15"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "3",
+                "rightMark": "-",
+                "rightValue": "2"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "1",
+                "rightMark": "-",
+                "rightValue": "5"
+            },
+            {
+                "type": "fence",
+                "leftMark": "-",
+                "leftValue": "5",
+                "rightMark": "-",
+                "rightValue": "1"
+            },
+            {
+                "type": "rolling",
+                "mark_1": "-",
+                "value_1": "1",
+                "mark_2": "+",
+                "value_2": "5",
+                "mark_3": "+",
+                "value_3": "2",
+                "mark_4": "-",
+                "value_4": "3"
+            },
+            {
+                "type": "monster",
+                "value": 10
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "3",
+                "rightMark": "+",
+                "rightValue": "8"
+            },
+            {
+                "type": "fence",
+                "leftMark": "+",
+                "leftValue": "5",
+                "rightMark": "-",
+                "rightValue": "5"
+            },
+            {
+                "type": "boss",
+                "value": 15
+            },
+            {
+                "type": "final"
+            }
+        ]
+    }
+}

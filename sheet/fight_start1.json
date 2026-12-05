@@ -1,0 +1,6 @@
+{"file":"fight_start1.png","frames":{
+"fight_start1_bg1_png":{"x":0,"y":351,"w":463,"h":64,"offX":0,"offY":199,"sourceW":463,"sourceH":463},
+"fight_start1_bg2_png":{"x":0,"y":0,"w":349,"h":349,"offX":0,"offY":0,"sourceW":349,"sourceH":349},
+"fight_start1_r1_png":{"x":465,"y":0,"w":35,"h":64,"offX":0,"offY":0,"sourceW":35,"sourceH":64},
+"fight_start1_r2_png":{"x":141,"y":417,"w":51,"h":65,"offX":0,"offY":0,"sourceW":51,"sourceH":65},
+"fight_start1_txt_png":{"x":0,"y":417,"w":139,"h":49,"offX":0,"offY":0,"sourceW":139,"sourceH":49}}}

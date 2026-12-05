@@ -1,0 +1,13 @@
+{"file":"theme_luckyBag.png","frames":{
+"luackyBag_item_png":{"x":265,"y":136,"w":52,"h":77,"offX":0,"offY":0,"sourceW":52,"sourceH":77},
+"luackyBag_item2_png":{"x":59,"y":129,"w":68,"h":68,"offX":0,"offY":0,"sourceW":68,"sourceH":68},
+"luackyBag_item_next_png":{"x":0,"y":0,"w":91,"h":127,"offX":0,"offY":0,"sourceW":91,"sourceH":127},
+"luackyBag_item_next_2_png":{"x":0,"y":129,"w":57,"h":111,"offX":0,"offY":0,"sourceW":57,"sourceH":111},
+"theme_luackyBag_select_png":{"x":297,"y":0,"w":175,"h":24,"offX":0,"offY":0,"sourceW":175,"sourceH":24},
+"theme_rare_1_png":{"x":129,"y":129,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"theme_rare_2_png":{"x":197,"y":129,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"theme_rare_3_png":{"x":93,"y":0,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"theme_rare_4_png":{"x":161,"y":0,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"theme_rare_5_png":{"x":229,"y":0,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"theme_rare_6_png":{"x":265,"y":68,"w":66,"h":66,"offX":0,"offY":0,"sourceW":66,"sourceH":66},
+"theme_reward_des_png":{"x":129,"y":197,"w":73,"h":24,"offX":0,"offY":0,"sourceW":73,"sourceH":24}}}

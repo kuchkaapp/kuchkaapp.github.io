@@ -1,0 +1,14 @@
+{"file":"fight_font_8.png","frames":{
+"r":{"x":0,"y":0,"w":51,"h":26,"offX":0,"offY":0,"sourceW":51,"sourceH":26},
+"-":{"x":15,"y":117,"w":16,"h":8,"offX":0,"offY":9,"sourceW":16,"sourceH":26},
+"+":{"x":15,"y":99,"w":17,"h":16,"offX":0,"offY":0,"sourceW":17,"sourceH":16},
+"0":{"x":40,"y":28,"w":18,"h":22,"offX":0,"offY":0,"sourceW":18,"sourceH":22},
+"1":{"x":0,"y":99,"w":13,"h":21,"offX":0,"offY":0,"sourceW":13,"sourceH":21},
+"2":{"x":20,"y":52,"w":18,"h":21,"offX":0,"offY":0,"sourceW":18,"sourceH":21},
+"3":{"x":19,"y":75,"w":17,"h":22,"offX":0,"offY":0,"sourceW":17,"sourceH":22},
+"4":{"x":0,"y":52,"w":18,"h":21,"offX":0,"offY":0,"sourceW":18,"sourceH":21},
+"5":{"x":0,"y":28,"w":18,"h":22,"offX":0,"offY":0,"sourceW":18,"sourceH":22},
+"6":{"x":40,"y":52,"w":17,"h":22,"offX":0,"offY":0,"sourceW":17,"sourceH":22},
+"7":{"x":38,"y":76,"w":17,"h":21,"offX":0,"offY":0,"sourceW":17,"sourceH":21},
+"8":{"x":20,"y":28,"w":18,"h":22,"offX":0,"offY":0,"sourceW":18,"sourceH":22},
+"9":{"x":0,"y":75,"w":17,"h":22,"offX":0,"offY":0,"sourceW":17,"sourceH":22}}}

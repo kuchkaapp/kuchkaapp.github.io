@@ -1,0 +1,14 @@
+{"file":"datingGame.png","frames":{
+"dating_enter_png":{"x":0,"y":63,"w":167,"h":60,"offX":0,"offY":0,"sourceW":167,"sourceH":60},
+"dat_com_line_png":{"x":0,"y":0,"w":580,"h":61,"offX":0,"offY":0,"sourceW":580,"sourceH":61},
+"dat_talkbg_1_png":{"x":768,"y":111,"w":155,"h":97,"offX":0,"offY":0,"sourceW":155,"sourceH":97},
+"dat_talkbg_2_png":{"x":582,"y":0,"w":184,"h":164,"offX":0,"offY":0,"sourceW":184,"sourceH":164},
+"dat_talkbg_3_png":{"x":768,"y":0,"w":209,"h":109,"offX":0,"offY":0,"sourceW":209,"sourceH":109},
+"dat_talk_1_png":{"x":925,"y":159,"w":88,"h":21,"offX":0,"offY":1,"sourceW":88,"sourceH":24},
+"dat_talk_2_png":{"x":925,"y":136,"w":88,"h":21,"offX":0,"offY":1,"sourceW":88,"sourceH":24},
+"dat_talk_3_png":{"x":925,"y":182,"w":66,"h":21,"offX":11,"offY":1,"sourceW":88,"sourceH":24},
+"dat_talk_4_png":{"x":925,"y":111,"w":88,"h":23,"offX":0,"offY":0,"sourceW":88,"sourceH":24},
+"dat_tit_1_png":{"x":169,"y":63,"w":183,"h":26,"offX":0,"offY":0,"sourceW":183,"sourceH":26},
+"dat_tit_2_png":{"x":354,"y":63,"w":183,"h":26,"offX":0,"offY":0,"sourceW":183,"sourceH":26},
+"dat_tit_3_png":{"x":169,"y":91,"w":128,"h":26,"offX":0,"offY":0,"sourceW":128,"sourceH":26},
+"dat_tit_4_png":{"x":299,"y":91,"w":128,"h":26,"offX":0,"offY":0,"sourceW":128,"sourceH":26}}}

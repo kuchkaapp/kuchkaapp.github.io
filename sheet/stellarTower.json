@@ -1,0 +1,12 @@
+{"file":"stellarTower.png","frames":{
+"st_btn_preview_png":{"x":597,"y":0,"w":86,"h":81,"offX":0,"offY":4,"sourceW":86,"sourceH":86},
+"st_btn_preview1_png":{"x":231,"y":36,"w":86,"h":78,"offX":0,"offY":5,"sourceW":86,"sourceH":86},
+"st_btn_skill_png":{"x":397,"y":104,"w":58,"h":60,"offX":0,"offY":0,"sourceW":58,"sourceH":60},
+"st_btn_tower_png":{"x":319,"y":36,"w":76,"h":76,"offX":0,"offY":0,"sourceW":76,"sourceH":76},
+"st_icon_png":{"x":0,"y":0,"w":229,"h":210,"offX":0,"offY":0,"sourceW":229,"sourceH":210},
+"st_kuan_bg_png":{"x":0,"y":212,"w":598,"h":33,"offX":0,"offY":0,"sourceW":598,"sourceH":33},
+"st_tips_png":{"x":231,"y":0,"w":364,"h":34,"offX":0,"offY":0,"sourceW":364,"sourceH":34},
+"st_tips_pass_png":{"x":397,"y":36,"w":131,"h":41,"offX":0,"offY":0,"sourceW":131,"sourceH":41},
+"st_title_png":{"x":457,"y":104,"w":83,"h":32,"offX":0,"offY":0,"sourceW":83,"sourceH":32},
+"st_title2_png":{"x":565,"y":83,"w":154,"h":22,"offX":0,"offY":0,"sourceW":154,"sourceH":22},
+"st_title3_png":{"x":397,"y":79,"w":166,"h":23,"offX":0,"offY":0,"sourceW":166,"sourceH":23}}}

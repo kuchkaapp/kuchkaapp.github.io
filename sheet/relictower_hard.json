@@ -1,0 +1,9 @@
+{"file":"relictower_hard.png","frames":{
+"relic_tower_hard1_png":{"x":124,"y":32,"w":120,"h":37,"offX":0,"offY":0,"sourceW":120,"sourceH":37},
+"relic_tower_hard2_png":{"x":164,"y":0,"w":78,"h":30,"offX":0,"offY":0,"sourceW":78,"sourceH":30},
+"relic_tower_hard3_png":{"x":0,"y":71,"w":119,"h":30,"offX":0,"offY":0,"sourceW":119,"sourceH":30},
+"relic_tower_hard4_png":{"x":0,"y":103,"w":103,"h":30,"offX":0,"offY":0,"sourceW":103,"sourceH":30},
+"relic_tower_hard5_png":{"x":0,"y":0,"w":162,"h":30,"offX":0,"offY":0,"sourceW":162,"sourceH":30},
+"relic_tower_hard6_png":{"x":121,"y":71,"w":109,"h":30,"offX":0,"offY":0,"sourceW":109,"sourceH":30},
+"relic_tower_hard7_png":{"x":0,"y":32,"w":122,"h":37,"offX":0,"offY":0,"sourceW":122,"sourceH":37},
+"relic_tower_hardtxt_png":{"x":105,"y":103,"w":103,"h":26,"offX":0,"offY":0,"sourceW":103,"sourceH":26}}}

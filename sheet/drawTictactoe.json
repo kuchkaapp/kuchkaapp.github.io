@@ -1,0 +1,7 @@
+{"file":"drawTictactoe.png","frames":{
+"drawTic_back_png":{"x":0,"y":0,"w":520,"h":525,"offX":0,"offY":0,"sourceW":520,"sourceH":525},
+"drawTic_btn1_png":{"x":0,"y":527,"w":97,"h":97,"offX":0,"offY":0,"sourceW":97,"sourceH":97},
+"drawTic_btn2_png":{"x":0,"y":626,"w":97,"h":97,"offX":0,"offY":0,"sourceW":97,"sourceH":97},
+"drawTic_item_back_png":{"x":0,"y":866,"w":66,"h":67,"offX":0,"offY":0,"sourceW":66,"sourceH":67},
+"drawTic_item_back1_png":{"x":0,"y":797,"w":66,"h":67,"offX":0,"offY":0,"sourceW":66,"sourceH":67},
+"drawTic_pro_back2_png":{"x":0,"y":725,"w":79,"h":70,"offX":0,"offY":0,"sourceW":79,"sourceH":70}}}

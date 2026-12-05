@@ -1,0 +1,11 @@
+{"file":"heroDiscuss.png","frames":{
+"heroDiscuss_btm_dark_png":{"x":0,"y":77,"w":84,"h":24,"offX":0,"offY":0,"sourceW":84,"sourceH":24},
+"heroDiscuss_btm_light_png":{"x":0,"y":51,"w":84,"h":24,"offX":0,"offY":0,"sourceW":84,"sourceH":24},
+"heroDiscuss_btn_like_png":{"x":0,"y":0,"w":42,"h":49,"offX":0,"offY":0,"sourceW":42,"sourceH":49},
+"heroDiscuss_down_png":{"x":72,"y":0,"w":18,"h":19,"offX":0,"offY":0,"sourceW":18,"sourceH":19},
+"heroDiscuss_down_2_png":{"x":91,"y":103,"w":18,"h":19,"offX":0,"offY":0,"sourceW":18,"sourceH":19},
+"heroDiscuss_hot_png":{"x":44,"y":0,"w":26,"h":31,"offX":0,"offY":0,"sourceW":26,"sourceH":31},
+"heroDiscuss_love_icon_png":{"x":63,"y":103,"w":26,"h":22,"offX":0,"offY":0,"sourceW":26,"sourceH":22},
+"heroDiscuss_title_png":{"x":0,"y":103,"w":61,"h":20,"offX":0,"offY":0,"sourceW":61,"sourceH":20},
+"heroDiscuss_up_png":{"x":72,"y":21,"w":18,"h":19,"offX":0,"offY":0,"sourceW":18,"sourceH":19},
+"heroDiscuss_up_2_png":{"x":86,"y":42,"w":18,"h":19,"offX":0,"offY":0,"sourceW":18,"sourceH":19}}}

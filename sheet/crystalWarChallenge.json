@@ -1,0 +1,16 @@
+{"file":"crystalWarChallenge.png","frames":{
+"cry_war_build_png":{"x":156,"y":367,"w":89,"h":26,"offX":0,"offY":0,"sourceW":89,"sourceH":26},
+"cry_war_camp_bg_png":{"x":0,"y":313,"w":154,"h":76,"offX":0,"offY":0,"sourceW":154,"sourceH":76},
+"cry_war_close_png":{"x":219,"y":290,"w":29,"h":28,"offX":0,"offY":0,"sourceW":29,"sourceH":28},
+"cry_war_data_bg_png":{"x":0,"y":173,"w":153,"h":138,"offX":0,"offY":0,"sourceW":153,"sourceH":138},
+"cry_war_elite_png":{"x":155,"y":154,"w":68,"h":66,"offX":2,"offY":7,"sourceW":73,"sourceH":75},
+"cry_war_elite_light_png":{"x":135,"y":0,"w":73,"h":75,"offX":0,"offY":0,"sourceW":73,"sourceH":75},
+"cry_war_flag_png":{"x":0,"y":0,"w":133,"h":171,"offX":0,"offY":0,"sourceW":133,"sourceH":171},
+"cry_war_flag_bg_png":{"x":0,"y":417,"w":109,"h":19,"offX":0,"offY":0,"sourceW":109,"sourceH":19},
+"cry_war_giveup_png":{"x":113,"y":395,"w":49,"h":44,"offX":6,"offY":0,"sourceW":61,"sourceH":49},
+"cry_war_go_png":{"x":156,"y":290,"w":61,"h":47,"offX":0,"offY":0,"sourceW":61,"sourceH":49},
+"cry_war_hero_png":{"x":156,"y":339,"w":90,"h":26,"offX":0,"offY":0,"sourceW":90,"sourceH":26},
+"cry_war_main_png":{"x":155,"y":222,"w":67,"h":66,"offX":3,"offY":7,"sourceW":73,"sourceH":75},
+"cry_war_main_light_png":{"x":135,"y":77,"w":73,"h":75,"offX":0,"offY":0,"sourceW":73,"sourceH":75},
+"cry_war_title1_png":{"x":0,"y":391,"w":111,"h":24,"offX":0,"offY":0,"sourceW":111,"sourceH":24},
+"cry_war_title2_png":{"x":0,"y":438,"w":84,"h":20,"offX":0,"offY":0,"sourceW":84,"sourceH":20}}}

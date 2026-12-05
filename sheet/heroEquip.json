@@ -1,0 +1,14 @@
+{"file":"heroEquip.png","frames":{
+"hero_equip_no_have_png":{"x":795,"y":328,"w":155,"h":48,"offX":0,"offY":0,"sourceW":155,"sourceH":48},
+"hero_equip_no_have_back_png":{"x":0,"y":0,"w":282,"h":292,"offX":0,"offY":1,"sourceW":282,"sourceH":293},
+"hero_equip_no_tip_png":{"x":749,"y":378,"w":95,"h":17,"offX":0,"offY":0,"sourceW":95,"sourceH":17},
+"hero_equip_select_down_png":{"x":698,"y":390,"w":20,"h":30,"offX":0,"offY":0,"sourceW":20,"sourceH":30},
+"hero_equip_select_up_png":{"x":720,"y":390,"w":20,"h":30,"offX":0,"offY":0,"sourceW":20,"sourceH":30},
+"hero_equip_tittle_png":{"x":625,"y":390,"w":71,"h":23,"offX":0,"offY":0,"sourceW":71,"sourceH":23},
+"hero_ex_equip_des_back_png":{"x":0,"y":294,"w":580,"h":32,"offX":0,"offY":0,"sourceW":580,"sourceH":32},
+"hero_ex_equip_lab_back_png":{"x":0,"y":328,"w":532,"h":35,"offX":0,"offY":0,"sourceW":532,"sourceH":35},
+"hero_ex_equip_step_back_png":{"x":534,"y":328,"w":259,"h":32,"offX":0,"offY":0,"sourceW":259,"sourceH":32},
+"hero_ex_equip_streng_back_png":{"x":0,"y":365,"w":532,"h":32,"offX":0,"offY":0,"sourceW":532,"sourceH":32},
+"hero_ex_equip_tittle_png":{"x":655,"y":362,"w":92,"h":26,"offX":0,"offY":0,"sourceW":92,"sourceH":26},
+"hero_godequip_no_tip_png":{"x":534,"y":389,"w":89,"h":22,"offX":0,"offY":0,"sourceW":89,"sourceH":22},
+"hero_godequip_title_png":{"x":534,"y":362,"w":119,"h":25,"offX":0,"offY":0,"sourceW":119,"sourceH":25}}}

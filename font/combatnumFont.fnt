@@ -1,0 +1,14 @@
+{"file":"combatnumFont.png","frames":{
+"0":{"x":77,"y":2,"w":17,"h":24,"offX":3,"offY":0,"sourceW":24,"sourceH":24},
+"1":{"x":51,"y":30,"w":12,"h":24,"offX":6,"offY":0,"sourceW":24,"sourceH":24},
+"2":{"x":56,"y":2,"w":17,"h":24,"offX":3,"offY":0,"sourceW":24,"sourceH":24},
+"3":{"x":23,"y":89,"w":16,"h":24,"offX":4,"offY":0,"sourceW":24,"sourceH":24},
+"4":{"x":33,"y":2,"w":19,"h":24,"offX":2,"offY":0,"sourceW":24,"sourceH":24},
+"5":{"x":32,"y":32,"w":15,"h":24,"offX":4,"offY":0,"sourceW":24,"sourceH":24},
+"6":{"x":2,"y":89,"w":17,"h":24,"offX":3,"offY":0,"sourceW":24,"sourceH":24},
+"7":{"x":98,"y":2,"w":17,"h":24,"offX":3,"offY":0,"sourceW":24,"sourceH":24},
+"8":{"x":2,"y":61,"w":17,"h":24,"offX":3,"offY":0,"sourceW":24,"sourceH":24},
+"9":{"x":23,"y":61,"w":17,"h":24,"offX":3,"offY":0,"sourceW":24,"sourceH":24},
+"万":{"x":2,"y":32,"w":26,"h":25,"offX":0,"offY":0,"sourceW":27,"sourceH":27},
+"亿":{"x":2,"y":2,"w":27,"h":26,"offX":0,"offY":-2,"sourceW":27,"sourceH":27},
+".":{"x":2,"y":117,"w":9,"h":8,"offX":10,"offY":18,"sourceW":27,"sourceH":27}}}

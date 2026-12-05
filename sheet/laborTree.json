@@ -1,0 +1,16 @@
+{"file":"laborTree.png","frames":{
+"laborTree_pro_tit_png":{"x":0,"y":460,"w":85,"h":25,"offX":2,"offY":1,"sourceW":89,"sourceH":26},
+"labor_btn1_png":{"x":396,"y":165,"w":78,"h":58,"offX":0,"offY":0,"sourceW":78,"sourceH":58},
+"labor_btn2_png":{"x":396,"y":225,"w":77,"h":58,"offX":1,"offY":0,"sourceW":78,"sourceH":58},
+"labor_cost_icon_png":{"x":446,"y":331,"w":20,"h":18,"offX":3,"offY":4,"sourceW":26,"sourceH":26},
+"labor_fl_1_png":{"x":0,"y":345,"w":216,"h":113,"offX":0,"offY":0,"sourceW":217,"sourceH":113},
+"labor_fl_2_png":{"x":218,"y":351,"w":216,"h":113,"offX":0,"offY":93,"sourceW":216,"sourceH":206},
+"labor_fl_3_png":{"x":0,"y":208,"w":216,"h":135,"offX":0,"offY":71,"sourceW":216,"sourceH":206},
+"labor_fl_4_png":{"x":218,"y":0,"w":215,"h":163,"offX":1,"offY":43,"sourceW":216,"sourceH":206},
+"labor_fl_5_png":{"x":0,"y":0,"w":216,"h":206,"offX":0,"offY":0,"sourceW":216,"sourceH":206},
+"labor_icon_1_png":{"x":87,"y":460,"w":40,"h":49,"offX":5,"offY":3,"sourceW":50,"sourceH":54},
+"labor_icon_2_png":{"x":446,"y":285,"w":49,"h":44,"offX":1,"offY":5,"sourceW":50,"sourceH":54},
+"labor_icon_3_png":{"x":396,"y":285,"w":48,"h":48,"offX":1,"offY":3,"sourceW":50,"sourceH":54},
+"labor_icon_4_png":{"x":436,"y":433,"w":45,"h":53,"offX":3,"offY":1,"sourceW":50,"sourceH":54},
+"labor_icon_bg_png":{"x":436,"y":351,"w":70,"h":80,"offX":0,"offY":0,"sourceW":70,"sourceH":80},
+"labor_tree_head_png":{"x":218,"y":165,"w":176,"h":184,"offX":0,"offY":0,"sourceW":176,"sourceH":184}}}

@@ -1,0 +1,9 @@
+{"file":"summerpuzzle.png","frames":{
+"sum_puzzle_dbxx_png":{"x":53,"y":162,"w":45,"h":45,"offX":0,"offY":0,"sourceW":45,"sourceH":45},
+"sum_puzzle_dsxx_png":{"x":79,"y":209,"w":32,"h":41,"offX":0,"offY":0,"sourceW":32,"sourceH":41},
+"sum_puzzle_lb_png":{"x":0,"y":162,"w":51,"h":53,"offX":0,"offY":0,"sourceW":51,"sourceH":53},
+"sum_puzzle_lb_bg_png":{"x":0,"y":88,"w":84,"h":72,"offX":0,"offY":0,"sourceW":84,"sourceH":72},
+"sum_puzzle_lb_wz_bg_png":{"x":0,"y":217,"w":77,"h":22,"offX":0,"offY":0,"sourceW":77,"sourceH":22},
+"sum_puzzle_mask_png":{"x":0,"y":0,"w":86,"h":86,"offX":0,"offY":0,"sourceW":86,"sourceH":86},
+"sum_puzzle_xx_png":{"x":86,"y":123,"w":14,"h":19,"offX":0,"offY":0,"sourceW":14,"sourceH":19},
+"sum_puzzle_xx_2_png":{"x":86,"y":88,"w":28,"h":33,"offX":0,"offY":0,"sourceW":28,"sourceH":33}}}

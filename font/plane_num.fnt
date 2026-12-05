@@ -1,0 +1,12 @@
+{"file":"plane_num.png","frames":{
+"0":{"x":60,"y":0,"w":28,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"1":{"x":88,"y":65,"w":15,"h":35,"offX":4,"offY":0,"sourceW":28,"sourceH":35},
+"2":{"x":30,"y":74,"w":27,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"3":{"x":90,"y":0,"w":28,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"4":{"x":30,"y":37,"w":27,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"5":{"x":0,"y":37,"w":28,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"6":{"x":0,"y":74,"w":28,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"7":{"x":0,"y":0,"w":28,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"8":{"x":59,"y":37,"w":27,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"9":{"x":30,"y":0,"w":28,"h":35,"offX":0,"offY":0,"sourceW":28,"sourceH":35},
+"x":{"x":88,"y":37,"w":31,"h":26,"offX":0,"offY":9,"sourceW":31,"sourceH":35}}}

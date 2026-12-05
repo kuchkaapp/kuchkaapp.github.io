@@ -1,0 +1,6 @@
+{"file":"skyisland_map.png","frames":{
+"skyim_bar0_png":{"x":96,"y":283,"w":42,"h":16,"offX":0,"offY":0,"sourceW":42,"sourceH":16},
+"skyim_bar01_png":{"x":0,"y":347,"w":347,"h":16,"offX":0,"offY":0,"sourceW":347,"sourceH":16},
+"skyim_txt_killed_png":{"x":349,"y":239,"w":129,"h":42,"offX":0,"offY":0,"sourceW":129,"sourceH":42},
+"skyim_txt_killed2_png":{"x":0,"y":239,"w":94,"h":106,"offX":60,"offY":0,"sourceW":196,"sourceH":106},
+"skyim_txt_killed2big_png":{"x":0,"y":0,"w":237,"h":237,"offX":0,"offY":0,"sourceW":237,"sourceH":237}}}

@@ -1,0 +1,11 @@
+{"file":"fateDuelFont.png","frames":{
+"3":{"x":12,"y":17,"w":11,"h":18,"offX":2,"offY":0,"sourceW":14,"sourceH":18},
+"4":{"x":23,"y":17,"w":12,"h":16,"offX":1,"offY":1,"sourceW":14,"sourceH":18},
+"5":{"x":24,"y":0,"w":11,"h":17,"offX":2,"offY":1,"sourceW":14,"sourceH":18},
+"6":{"x":0,"y":0,"w":12,"h":18,"offX":2,"offY":0,"sourceW":14,"sourceH":18},
+"7":{"x":24,"y":33,"w":10,"h":16,"offX":3,"offY":1,"sourceW":14,"sourceH":18},
+"8":{"x":0,"y":18,"w":12,"h":17,"offX":2,"offY":1,"sourceW":14,"sourceH":18},
+"9":{"x":12,"y":0,"w":12,"h":17,"offX":2,"offY":1,"sourceW":14,"sourceH":18},
+"0":{"x":0,"y":35,"w":12,"h":17,"offX":1,"offY":1,"sourceW":14,"sourceH":18},
+"1":{"x":34,"y":33,"w":8,"h":16,"offX":4,"offY":1,"sourceW":14,"sourceH":18},
+"2":{"x":12,"y":35,"w":12,"h":16,"offX":1,"offY":1,"sourceW":14,"sourceH":18}}}

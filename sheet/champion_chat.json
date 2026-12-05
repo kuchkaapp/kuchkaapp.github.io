@@ -1,0 +1,11 @@
+{"file":"champion_chat.png","frames":{
+"champion_chat_bg_png":{"x":60,"y":84,"w":32,"h":32,"offX":0,"offY":0,"sourceW":32,"sourceH":32},
+"champion_chat_tag0_png":{"x":0,"y":0,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag1_png":{"x":60,"y":0,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag2_png":{"x":0,"y":21,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag3_png":{"x":60,"y":21,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag4_png":{"x":0,"y":42,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag5_png":{"x":60,"y":42,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag6_png":{"x":0,"y":63,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag7_png":{"x":60,"y":63,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19},
+"champion_chat_tag8_png":{"x":0,"y":84,"w":58,"h":19,"offX":0,"offY":0,"sourceW":58,"sourceH":19}}}

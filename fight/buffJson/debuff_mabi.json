@@ -1,0 +1,1 @@
+{"name":"attack","headType":0,"back":{"time":0,"width":0},"fly":{"time":0,"width":0,"height":0},"hurt":[{"url":"debuff_mabi","effect_type":1,"effect_obj":1,"time":1.8,"isBullect":false,"isScreen":false,"isCircle":false,"isReverse":false,"traje":0,"zOrder":2,"offsetX":0,"offsetY":-80,"delay":0,"scale":0.6,"speed":100,"multi":0}],"attack":[],"fxHurt":[]}

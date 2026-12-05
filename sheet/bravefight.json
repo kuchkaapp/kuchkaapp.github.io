@@ -1,0 +1,14 @@
+{"file":"bravefight.png","frames":{
+"bravefight_arrow_png":{"x":176,"y":430,"w":38,"h":31,"offX":0,"offY":0,"sourceW":38,"sourceH":31},
+"bravefight_bgbosslist_png":{"x":0,"y":0,"w":61,"h":296,"offX":0,"offY":0,"sourceW":61,"sourceH":296},
+"bravefight_btnvideo_png":{"x":77,"y":331,"w":47,"h":49,"offX":0,"offY":0,"sourceW":47,"sourceH":49},
+"bravefight_btn_rank_png":{"x":0,"y":331,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"bravefight_name_1_png":{"x":186,"y":331,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"bravefight_name_2_png":{"x":177,"y":397,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"bravefight_name_3_png":{"x":116,"y":405,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"bravefight_name_4_png":{"x":126,"y":331,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"bravefight_name_5_png":{"x":177,"y":364,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"bravefight_name_bg_png":{"x":216,"y":430,"w":36,"h":26,"offX":0,"offY":0,"sourceW":36,"sourceH":26},
+"bravefight_pass_png":{"x":77,"y":382,"w":98,"h":21,"offX":0,"offY":0,"sourceW":98,"sourceH":21},
+"bravefight_timer_png":{"x":0,"y":298,"w":220,"h":31,"offX":0,"offY":0,"sourceW":220,"sourceH":31},
+"bravefight_titlewin_png":{"x":0,"y":409,"w":114,"h":20,"offX":0,"offY":0,"sourceW":114,"sourceH":20}}}

@@ -1,0 +1,17 @@
+{"file":"dreamland.png","frames":{
+"dreamland_btnvideo_png":{"x":459,"y":0,"w":47,"h":49,"offX":0,"offY":0,"sourceW":47,"sourceH":49},
+"dreamland_btn_prereards_png":{"x":351,"y":77,"w":76,"h":76,"offX":0,"offY":0,"sourceW":76,"sourceH":76},
+"dreamland_btn_rank_png":{"x":429,"y":77,"w":75,"h":76,"offX":1,"offY":0,"sourceW":76,"sourceH":76},
+"dreamland_name_1_png":{"x":351,"y":273,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"dreamland_name_2_png":{"x":0,"y":298,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"dreamland_name_3_png":{"x":452,"y":246,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"dreamland_name_4_png":{"x":452,"y":279,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"dreamland_name_5_png":{"x":452,"y":312,"w":58,"h":31,"offX":0,"offY":0,"sourceW":58,"sourceH":31},
+"dreamland_name_bg_png":{"x":464,"y":187,"w":36,"h":26,"offX":0,"offY":0,"sourceW":36,"sourceH":26},
+"dreamland_newrecord_png":{"x":351,"y":0,"w":106,"h":75,"offX":0,"offY":0,"sourceW":106,"sourceH":75},
+"dreamland_title2b_png":{"x":0,"y":0,"w":286,"h":120,"offX":0,"offY":0,"sourceW":286,"sourceH":120},
+"dreamland_titlewin_png":{"x":351,"y":246,"w":99,"h":25,"offX":0,"offY":0,"sourceW":99,"sourceH":25},
+"dreamland_title_prereards_png":{"x":351,"y":220,"w":105,"h":24,"offX":0,"offY":0,"sourceW":105,"sourceH":24},
+"dreamland_txtbg1_png":{"x":351,"y":187,"w":111,"h":31,"offX":0,"offY":0,"sourceW":111,"sourceH":31},
+"dreamland_txtbg2_png":{"x":288,"y":0,"w":61,"h":296,"offX":0,"offY":0,"sourceW":61,"sourceH":296},
+"dreamland_txtbg3_png":{"x":351,"y":155,"w":118,"h":30,"offX":0,"offY":0,"sourceW":118,"sourceH":30}}}

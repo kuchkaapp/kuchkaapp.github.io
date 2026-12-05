@@ -1,0 +1,11 @@
+{"file":"rob_parking_fnt.png","frames":{
+"9":{"x":180,"y":1,"w":58,"h":50,"offX":0,"offY":1,"sourceW":58,"sourceH":51},
+"0":{"x":1,"y":54,"w":57,"h":50,"offX":0,"offY":1,"sourceW":58,"sourceH":51},
+"1":{"x":172,"y":105,"w":32,"h":51,"offX":13,"offY":0,"sourceW":58,"sourceH":51},
+"2":{"x":61,"y":1,"w":57,"h":51,"offX":0,"offY":0,"sourceW":58,"sourceH":51},
+"3":{"x":120,"y":1,"w":58,"h":50,"offX":0,"offY":1,"sourceW":58,"sourceH":51},
+"4":{"x":60,"y":54,"w":55,"h":50,"offX":1,"offY":1,"sourceW":58,"sourceH":51},
+"5":{"x":120,"y":53,"w":58,"h":50,"offX":0,"offY":1,"sourceW":58,"sourceH":51},
+"6":{"x":180,"y":53,"w":57,"h":50,"offX":0,"offY":1,"sourceW":58,"sourceH":51},
+"7":{"x":117,"y":105,"w":53,"h":51,"offX":2,"offY":0,"sourceW":58,"sourceH":51},
+"8":{"x":1,"y":1,"w":58,"h":51,"offX":0,"offY":0,"sourceW":58,"sourceH":51}}}

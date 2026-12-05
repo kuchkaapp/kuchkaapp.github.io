@@ -1,0 +1,28 @@
+{
+	"groups":[{
+			"keys":"loading_btm_png,loading_bg_jpg,loading_bar_png,loading_bar_bg_png",
+			"name":"res_eui_loading"
+		}],
+	"resources":[
+		{
+			"name":"loading_bg_jpg",
+			"type":"image",
+			"url":"ui_1/loading/loading_bg1.jpg"
+		},
+		{
+			"name":"loading_bar_png",
+			"type":"image",
+			"url":"ui_1/loading/loading_bar.png"
+		},
+		{
+			"name":"loading_bar_bg_png",
+			"type":"image",
+			"url":"ui_1/loading/loading_bar_bg.png"
+		},
+		{
+			"name":"loading_btm_png",
+			"type":"image",
+			"url":"ui_1/loading/loading_btm.png"
+		}
+	]
+}

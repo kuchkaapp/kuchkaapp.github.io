@@ -1,0 +1,12 @@
+{"file":"arena_rank_num_fnt.png","frames":{
+"-":{"x":0,"y":48,"w":21,"h":8,"offX":3,"offY":8,"sourceW":26,"sourceH":24},
+"0":{"x":48,"y":24,"w":24,"h":24,"offX":1,"offY":0,"sourceW":26,"sourceH":24},
+"1":{"x":96,"y":24,"w":13,"h":24,"offX":6,"offY":0,"sourceW":26,"sourceH":24},
+"2":{"x":96,"y":0,"w":22,"h":24,"offX":2,"offY":0,"sourceW":26,"sourceH":24},
+"3":{"x":74,"y":0,"w":22,"h":24,"offX":2,"offY":0,"sourceW":26,"sourceH":24},
+"4":{"x":0,"y":0,"w":26,"h":24,"offX":0,"offY":0,"sourceW":26,"sourceH":24},
+"5":{"x":72,"y":24,"w":24,"h":24,"offX":1,"offY":0,"sourceW":26,"sourceH":24},
+"6":{"x":0,"y":24,"w":24,"h":24,"offX":1,"offY":0,"sourceW":26,"sourceH":24},
+"7":{"x":24,"y":24,"w":24,"h":24,"offX":1,"offY":0,"sourceW":26,"sourceH":24},
+"8":{"x":50,"y":0,"w":24,"h":24,"offX":1,"offY":0,"sourceW":26,"sourceH":24},
+"9":{"x":26,"y":0,"w":24,"h":24,"offX":1,"offY":0,"sourceW":26,"sourceH":24}}}

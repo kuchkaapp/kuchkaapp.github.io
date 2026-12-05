@@ -1,0 +1,5 @@
+{"file":"heroCollect.png","frames":{
+"heroCollect_lock_png":{"x":93,"y":42,"w":31,"h":42,"offX":0,"offY":0,"sourceW":32,"sourceH":42},
+"heroCollect_tab_png":{"x":0,"y":0,"w":122,"h":40,"offX":0,"offY":0,"sourceW":122,"sourceH":40},
+"heroCollect_tab_bg_png":{"x":0,"y":69,"w":51,"h":42,"offX":0,"offY":0,"sourceW":51,"sourceH":42},
+"heroCollect_title_png":{"x":0,"y":42,"w":91,"h":25,"offX":0,"offY":0,"sourceW":92,"sourceH":26}}}
