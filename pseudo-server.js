@@ -14,6 +14,7 @@
  *  v1.3: восстановлены данные, которые выдавал настоящий сервер:
  *    - стартовые герои (пуш 56) со статами;
  *    - предпросмотр боя (173 -> battle.S2c_display);
+ *    - сохранённое построение (209 -> role.S2c_get_formation);
  *    - полный бой кампании (1067 -> battle.S2c_start) с составом врагов
  *      из конфигов игры и статами по формулам клиента;
  *    - состав врагов уровня (1528);
@@ -474,6 +475,24 @@
             return { bytes: p.response.encode(r).finish() };
         },
 
+        /** 209 role.C2s_get_formation -> role.S2c_get_formation (сохранённое построение).
+         *  Клиент ждёт owarlist — иначе arraySystemBack падает на owarlist.map. */
+        209: function () {
+            var p = getProto(209);
+            var r = new p.response();
+            r.owarlist = (store.heroes || []).slice(0, 5).map(function (h, i) {
+                var w = new window.battle.Battle_ownside_warrior();
+                w.hero_id = String(h.id);
+                w.pos = i + 1;
+                return w;
+            });
+            r.assist_id = '';
+            r.oelflist = [];
+            r.otrees_grade = 0;
+            vlog('формирование: героев ' + r.owarlist.length);
+            return { bytes: p.response.encode(r).finish() };
+        },
+
         /** 1067 campaign.C2s_battle_start -> battle.S2c_start (полные данные боя) */
         1067: function () {
             var p = getProto(1067);
@@ -735,7 +754,7 @@
     }
 
     /* ID, ответ которых не кэшируется (динамические / на каждое действие) */
-    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 157: 1, 173: 1, 1067: 1, 1528: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
+    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 157: 1, 173: 1, 209: 1, 1067: 1, 1528: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
 
     /* ======================================================================
      * 6. ВИРТУАЛЬНЫЙ WEBSOCKET
