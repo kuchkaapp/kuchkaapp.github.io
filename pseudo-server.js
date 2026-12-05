@@ -134,7 +134,7 @@
         11: 100,   // ExpMax
         13: 500,   // RealYuanBao (алмазы)
         14: 0,     // HeroCoin
-        32: 0,     // HeadFrame
+        32: 1001,  // HeadFrame (валидный ключ Conf.HeadFrameData)
         33: 20,    // HeroGridCnt
         34: 20,    // HeroMaxGridCnt
         41: 100,   // CorpId
