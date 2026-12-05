@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  KUCHKA PSEUDO-SERVER  v1.0
+ *  KUCHKA PSEUDO-SERVER  v1.1
  * ============================================================================
  *  Псевдо-локальный сервер для игры (Egret + protobuf), работающий целиком
  *  в браузере пользователя. Перехватывает:
@@ -22,7 +22,7 @@
 (function () {
     'use strict';
 
-    var VERSION = '1.0';
+    var VERSION = '1.1';
     var TAG = '%c[PseudoServer]';
     var TAG_STYLE = 'color:#0a7d32;font-weight:bold';
 
@@ -409,6 +409,36 @@
             r.type = 1;
             r.left_time = 0;
             return { bytes: p.response.encode(r).finish() };
+        },
+
+        /** 157 campaign.C2s_campaign -> campaign.S2c_campaign (прогресс кампании).
+         *  Данные вычисляем ИЗ КОНФИГА ИГРЫ: первая глава + первый уровень.
+         *  chapter_id=0 невалиден и ломал battleInfoBack (reading 'PassId'). */
+        157: function () {
+            var p = getProto(157);
+            var r = new p.response();
+            var chapterId = 1, passId = 10001;
+            try {
+                var data = window.Conf && window.Conf.CampaignData;
+                if (data) {
+                    var keys = Object.keys(data);
+                    for (var i = 0; i < keys.length; i++) {
+                        var ch = data[keys[i]];
+                        if (ch && ch.PassId && Object.keys(ch.PassId).length) {
+                            chapterId = +keys[i] || (1e-4 * (+Object.keys(ch.PassId)[0]) | 0);
+                            passId = +Object.keys(ch.PassId)[0];
+                            break;
+                        }
+                    }
+                }
+            } catch (e) { warn('campaign conf read failed:', e && e.message); }
+            r.player_pass = [];          // новая роль: ничего не пройдено
+            r.chapter_id = chapterId;
+            r.pass_id = passId;
+            r.state = 0;                 // 0 = текущий уровень не пройден
+            r.time = 0;
+            log('кампания: chapter=' + chapterId + ' pass=' + passId);
+            return { bytes: p.response.encode(r).finish() };
         }
     };
 
@@ -425,7 +455,7 @@
     }
 
     /* ID, ответ которых не кэшируется (динамические / на каждое действие) */
-    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
+    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 157: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
 
     /* ======================================================================
      * 6. ВИРТУАЛЬНЫЙ WEBSOCKET
