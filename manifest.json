@@ -1,4 +1,5 @@
 [
+    "pseudo-server.js",
     "lib.min.js",
     "protobuf-bundles.min.js",
     "thm.min.js",
