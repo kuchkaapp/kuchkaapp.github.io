@@ -401,6 +401,8 @@
                     sinfo.push(sv);
                 }
             }
+            resp.iinfo = iinfo;
+            resp.sinfo = sinfo;
             log('отдаю данные роли: ' + iinfo.length + ' int / ' + sinfo.length + ' string атрибутов');
             return { bytes: p.response.encode(resp).finish() };
         },
@@ -577,6 +579,12 @@
             return { bytes: p.response.encode(r).finish() };
         }
     };
+
+    /** Получить значение атрибута по числовому id */
+    function getAttr(id) {
+        if (store.attrs[id] !== undefined) return store.attrs[id];
+        return BASE_ATTRS[id] !== undefined ? BASE_ATTRS[id] : 0;
+    }
 
     /* ======================================================================
      * 5.1 ГЕРОИ И БОЙ (восстановление данных, которые выдавал сервер)
