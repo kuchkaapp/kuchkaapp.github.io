@@ -260,6 +260,8 @@
         for (var id in BASE_ATTRS) {
             if (store.attrs[id] === undefined) store.attrs[id] = BASE_ATTRS[id];
         }
+        // миграция старых сохранений: валидный HeadFrame (иначе краш refreshHeadSkin)
+        if (!store.attrs[32]) store.attrs[32] = BASE_ATTRS[32];
     }
 
     /** Внутренние хэндлеры, требующие особой логики */
