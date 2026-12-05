@@ -78,7 +78,7 @@
         function runApp() {
             var dirs = urlParams.dirs ? urlParams.dirs.split(",") : [''];
             var xhr = new XMLHttpRequest();
-            xhr.open('GET', (dirs[0] ? dirs[0] + "/" : '') + 'manifest.json', true);
+            xhr.open('GET', (dirs[0] ? dirs[0] + "/" : '') + 'manifest.json?_=' + Date.now(), true);
             xhr.addEventListener("load", function () {
                 var list = JSON.parse(xhr.response);
                 // 多语言包需要补全js文件的目录
