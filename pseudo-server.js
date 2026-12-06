@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  KUCHKA PSEUDO-SERVER  v1.3
+ *  KUCHKA PSEUDO-SERVER  v1.4
  * ============================================================================
  *  Псевдо-локальный сервер для игры (Egret + protobuf), работающий целиком
  *  в браузере пользователя. Перехватывает:
@@ -11,14 +11,16 @@
  *  кэш ответов сервера) сохраняется в localStorage браузера ("кеш браузера"),
  *  поэтому данные переживают перезагрузку страницы и перезаходы.
  *
+ *  v1.4: бой засчитывается (102 -> campaign.CamBattle + rinfo);
  *  v1.3: восстановлены данные, которые выдавал настоящий сервер:
  *    - стартовые герои (пуш 56) со статами;
  *    - предпросмотр боя (173 -> battle.S2c_display);
  *    - сохранённое построение (209 -> role.S2c_get_formation);
  *    - полный бой кампании (103 confirmstart -> ПУШ 104 battle.S2c_start)
  *      с составом врагов из конфигов игры и статами по формулам клиента;
- *    - состав врагов уровня (1528);
- *    - итог боя (102) с продвижением прогресса кампании.
+ *    - итог боя (102) с ОБЯЗАТЕЛЬНЫМ campaign.CamBattle (без него TypeError
+ *      "reading 'chapter_id'" и бой не засчитывается) + награды rinfo;
+ *    - состав врагов уровня (1528) и враги текущего уровня главы.
  *
  *  Форматы пакетов (big-endian, как egret.ByteArray):
  *    Клиент -> Сервер : [msgId u16][crc16 u16][seq u32][protobuf payload]
@@ -31,7 +33,7 @@
 (function () {
     'use strict';
 
-    var VERSION = '1.3';
+    var VERSION = '1.4';
     var TAG = '%c[PseudoServer]';
     var TAG_STYLE = 'color:#0a7d32;font-weight:bold';
 
@@ -453,8 +455,8 @@
                 w.pos = i + 1;
                 return w;
             });
-            // предпросмотр врагов из конфига главы
-            var cm = chapterMonsters(prog.chapter_id);
+            // предпросмотр врагов из конфига текущего уровня
+            var cm = chapterMonsters(prog.chapter_id, prog.pass_id);
             if (cm) {
                 r.ewarlist = cm.mons.map(function (m, i) {
                     var w = new window.battle.Battle_display_enemy_warrior();
@@ -532,7 +534,7 @@
             }
             if (!mons) {
                 var prog = campaignProgress();
-                var cm = chapterMonsters(prog.chapter_id);
+                var cm = chapterMonsters(prog.chapter_id, prog.pass_id);
                 mons = cm && cm.mons;
             }
             if (mons) {
@@ -545,7 +547,11 @@
         },
 
         /** 102 battle.C2s_finish -> battle.S2c_finish (итог боя + прогресс кампании).
-         *  При победе (result=1) продвигаем сохранённый прогресс уровня. */
+         *  ВАЖНО: при победе клиент (CharpterFightView.onFightResult -> passLevelBack)
+         *  читает campaign.chapter_id. Поле campaign (CamBattle) ОБЯЗАТЕЛЬНО —
+         *  без него TypeError "Cannot read properties of null (reading 'chapter_id')",
+         *  экран результата не открывается и бой не засчитывается.
+         *  CamBattle.decode требует все 3 поля: chapter_id, pass_id, state. */
         102: function (req) {
             var p = getProto(102);
             var r = new p.response();
@@ -554,7 +560,12 @@
             r.fid = String(fid || '');
             r.result = result;
             log('итог боя ' + r.fid + ': result=' + result);
+
+            var prog = campaignProgress();
+            var camp = { chapter_id: prog.chapter_id, pass_id: prog.pass_id, state: 0 };
+
             if (result === 1 && fid) {
+                camp.state = 1;
                 try {
                     var passId = parseInt(fid, 10);
                     if (passId > 0) {
@@ -570,17 +581,62 @@
                                 if (nch && nch.PassId) {
                                     chapterId = keys[idx + 1];
                                     nextPass = +Object.keys(nch.PassId)[0];
+                                } else {
+                                    camp.state = 2; // следующей главы нет — глава завершена
                                 }
+                            } else {
+                                camp.state = 2; // вся игра пройдена
                             }
                         }
-                        if (conf && conf.PassId[String(nextPass)] || store.campaign) {
-                            store.campaign = { chapter_id: chapterId, pass_id: nextPass };
-                            persist();
-                            log('прогресс кампании: chapter=' + chapterId + ' pass=' + nextPass);
-                        }
+                        camp.chapter_id = chapterId;
+                        camp.pass_id = nextPass;
+                        store.campaign = { chapter_id: chapterId, pass_id: nextPass };
+                        persist();
+                        log('прогресс кампании: chapter=' + chapterId + ' pass=' + nextPass);
                     }
                 } catch (e) { warn('campaign progress update failed:', e && e.message); }
+
+                // Награды победы для экрана результата: RewardNo уровня, fallback SureReward
+                try {
+                    var rewards = [];
+                    var winPassId = parseInt(fid, 10) || 0;
+                    var winChapterId = 1e-4 * winPassId | 0;
+                    var winConf = (window.Conf.CampaignData || {})[String(winChapterId)];
+                    var winPass = winConf && winConf.PassId ? winConf.PassId[String(winPassId)] : null;
+                    var rd = winPass && winPass.RewardNo && (window.Conf.RewardData || {})[String(winPass.RewardNo)];
+                    if (rd) {
+                        rd.forEach(function (group) {
+                            var g = group && group[0];
+                            if (!g) return;
+                            var item = new window.reward.OneRewardInfo();
+                            if (g.RewardTag) { item.tagtype = g.RewardTag; item.count = g.AmountMin || 0; }
+                            else if (g.ItemNo) { item.tagtype = 'item'; item.no = g.ItemNo; item.count = g.AmountMin || 0; }
+                            else return;
+                            rewards.push(item);
+                        });
+                    }
+                    if (!rewards.length && winPass && winPass.SureReward) {
+                        winPass.SureReward.forEach(function (sr) {
+                            if (!sr || !sr.Type) return;
+                            var item = new window.reward.OneRewardInfo();
+                            item.tagtype = sr.Type;
+                            item.count = sr.Cnt || 0;
+                            rewards.push(item);
+                        });
+                    }
+                    if (rewards.length) r.rinfo = rewards;
+                } catch (e) { warn('rinfo build failed:', e && e.message); }
             }
+
+            // campaign (CamBattle) обязателен для passLevelBack при победе
+            try {
+                var cb = new window.campaign.CamBattle();
+                cb.chapter_id = camp.chapter_id;
+                cb.pass_id = camp.pass_id;
+                cb.state = camp.state;
+                r.campaign = cb;
+            } catch (e) { warn('campaign CamBattle failed:', e && e.message); }
+
             return { bytes: p.response.encode(r).finish() };
         }
     };
@@ -650,19 +706,27 @@
         });
     }
 
-    /** Состав врагов для главы: HookBattleNo из конфига кампании (BattleData) */
-    function chapterMonsters(chapterId) {
+    /** Состав врагов для уровня главы: HookBattleNo из конфига кампании (BattleData).
+     *  Если передан passId — берём бой КОНКРЕТНОГО уровня, иначе первый уровень главы. */
+    function chapterMonsters(chapterId, passId) {
         try {
             var conf = window.Conf.CampaignData[String(chapterId)] || window.Conf.CampaignData[chapterId];
             if (!conf) return null;
             var passKeys = Object.keys(conf.PassId || {});
             if (!passKeys.length) return null;
-            var firstPass = conf.PassId[passKeys[0]];
-            var hookNos = firstPass.HookBattleNo || [];
+            var pass = (passId && conf.PassId[String(passId)]) || conf.PassId[passKeys[0]];
+            var hookNos = pass.HookBattleNo || [];
             for (var i = 0; i < hookNos.length; i++) {
                 var bd = window.Conf.BattleData[String(hookNos[i])];
                 if (bd && bd.MonsterPosInfos && bd.MonsterPosInfos.length) {
                     return { hookNo: hookNos[i], mons: bd.MonsterPosInfos };
+                }
+            }
+            // fallback: основной бой уровня (BattleNo)
+            if (pass.BattleNo) {
+                var bd2 = window.Conf.BattleData[String(pass.BattleNo)];
+                if (bd2 && bd2.MonsterPosInfos && bd2.MonsterPosInfos.length) {
+                    return { hookNo: pass.BattleNo, mons: bd2.MonsterPosInfos };
                 }
             }
         } catch (e) { warn('chapterMonsters failed:', e && e.message); }
@@ -775,7 +839,7 @@
             return rg;
         });
         // враги со статами из формулы клиента
-        var cm = chapterMonsters(prog.chapter_id);
+        var cm = chapterMonsters(prog.chapter_id, prog.pass_id);
         if (cm) {
             r.ewarlist = cm.mons.map(function (m, i) {
                 var w = new window.battle.Battle_enemy_warrior();
