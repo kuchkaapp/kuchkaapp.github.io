@@ -23,6 +23,8 @@
  *       дебаг-админка правкой localStorage) — авто-пуш обновления, вкладки
  *       открываются без перезахода;
  *    4) API: PseudoServer.refreshFuncOpen() / PseudoServer.unlockedFuncs().
+ *    5) автовход: AppVars.isH5SDK=1 — LoginScene сразу вызывает
+ *       LoginCtrl.login() (без кнопки «Играть»), новая роль — окно создания.
  *
  *  Совместимость: если PseudoServer >= v1.5 (funcopen внутри), слой отключает
  *  собственные обработку 102 и пуши — дубли исключены проверкой версии.
@@ -386,6 +388,12 @@
     function start() {
         PS = window.PseudoServer;
         try { IS_V15 = parseFloat(PS.version) >= 1.5; } catch (e) { IS_V15 = false; }
+
+        /* АВТОВХОД без экрана «Играть»: LoginScene.enter при AppVars.isH5SDK
+         * сразу вызывает LoginCtrl.ins().login() -> msg 10 CorpAccount ->
+         * создание роли или вход по слоту сохранения. Псевдо-серверу SDK
+         * экран не нужен — логин идёт целиком через перехваченный WS. */
+        try { window.AppVars.isH5SDK = 1; } catch (e) { warn('isH5SDK не установлен:', e && e.message); }
 
         var PrevWS = window.WebSocket; // конструктор StoryServer-обёртки
         window.WebSocket = function (url, protocols) {
