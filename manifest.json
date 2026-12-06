@@ -1,13 +1,14 @@
 [
     "pseudo-server.js",
+    "debug-admin.js",
     "lib.min.js",
     "protobuf-bundles.min.js",
     "proto-stubs.js",
     "thm.min.js",
-    "timsort.js",    
-	"Box2dweb.js",
-	"fairygui.min.js",
-	"rawinflate.min.js",
-	"gamebase.min.js",
+    "timsort.js",
+        "Box2dweb.js",
+        "fairygui.min.js",
+        "rawinflate.min.js",
+        "gamebase.min.js",
     "main.min.js"
 ]
