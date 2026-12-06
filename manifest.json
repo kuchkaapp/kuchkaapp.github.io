@@ -1,5 +1,6 @@
 [
     "pseudo-server.js",
+    "story-server.js",
     "debug-admin.js",
     "lib.min.js",
     "protobuf-bundles.min.js",
