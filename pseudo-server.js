@@ -15,8 +15,8 @@
  *    - стартовые герои (пуш 56) со статами;
  *    - предпросмотр боя (173 -> battle.S2c_display);
  *    - сохранённое построение (209 -> role.S2c_get_formation);
- *    - полный бой кампании (1067 -> battle.S2c_start) с составом врагов
- *      из конфигов игры и статами по формулам клиента;
+ *    - полный бой кампании (103 confirmstart -> ПУШ 104 battle.S2c_start)
+ *      с составом врагов из конфигов игры и статами по формулам клиента;
  *    - состав врагов уровня (1528);
  *    - итог боя (102) с продвижением прогресса кампании.
  *
@@ -475,6 +475,26 @@
             return { bytes: p.response.encode(r).finish() };
         },
 
+        /** 103 battle.C2s_confirmstart -> battle.Empty; после — ПУШ 104 (S2c_start),
+         *  который открывает CharpterFightView через onFightStart. */
+        103: function () {
+            var p = getProto(103);
+            var r = new p.response();
+            return {
+                bytes: p.response.encode(r).finish(),
+                after: function (sock) {
+                    try {
+                        var start = buildS2cStart();
+                        var p104 = getProto(104);
+                        if (p104 && p104.response) {
+                            sock._deliver(packetPush(104, p104.response.encode(start).finish()));
+                            log('пуш 104: старт боя ' + start.fid + ', героев ' + start.owarlist.length + ', врагов ' + (start.ewarlist ? start.ewarlist.length : 0));
+                        }
+                    } catch (e) { warn('push 104 failed:', e && e.message); }
+                }
+            };
+        },
+
         /** 209 role.C2s_get_formation -> role.S2c_get_formation (сохранённое построение).
          *  Клиент ждёт owarlist — иначе arraySystemBack падает на owarlist.map. */
         209: function () {
@@ -496,43 +516,7 @@
         /** 1067 campaign.C2s_battle_start -> battle.S2c_start (полные данные боя) */
         1067: function () {
             var p = getProto(1067);
-            var r = new p.response();
-            var prog = campaignProgress();
-            r.fid = String(prog.pass_id);
-            r.battle_type = 1;
-            r.time = 0;              // 0 = без лимита времени
-            r.is_losecheck = 0;
-            // свой отряд со статами
-            r.owarlist = (store.heroes || []).slice(0, 5).map(function (h, i) {
-                var w = new window.battle.Battle_ownside_warrior_enc();
-                w.hero_id = String(h.id);
-                w.pos = i + 1;
-                w.i_attr = heroAttrList(h);
-                return w;
-            });
-            // враги со статами из формулы клиента
-            var cm = chapterMonsters(prog.chapter_id);
-            if (cm) {
-                r.ewarlist = cm.mons.map(function (m, i) {
-                    var w = new window.battle.Battle_enemy_warrior();
-                    var md = (window.Conf.MonsterData || {})[String(m.MonsterNo)] || {};
-                    w.no = m.MonsterNo;
-                    w.enemy_id = 'm_' + m.MonsterNo + '_' + i;
-                    w.pos = m.Pos || (i + 1);
-                    w.name = md.Name || '';
-                    w.rare = m.Rare || 1;
-                    w.grade = m.Grade || 1;
-                    w.fgrade = m.FGrade || m.Grade || 1;
-                    w.modle = String(md.Modle || '');
-                    w.camp = md.Camp || 2;
-                    w.career = md.Career || 1;
-                    w.ragekill = md.RageKill || 0;
-                    w.exlusive_grade = 0;
-                    w.score = 1000;
-                    w.i_attr = monsterAttrList(m.MonsterNo, m.Grade || 1);
-                    return w;
-                });
-            }
+            var r = buildS2cStart();
             log('старт боя ' + r.fid + ': героев ' + r.owarlist.length + ', врагов ' + (r.ewarlist ? r.ewarlist.length : 0));
             return { bytes: p.response.encode(r).finish() };
         },
@@ -754,7 +738,67 @@
     }
 
     /* ID, ответ которых не кэшируется (динамические / на каждое действие) */
-    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 157: 1, 173: 1, 209: 1, 1067: 1, 1528: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
+    var VOLATILE = { 410: 1, 411: 1, 5: 1, 8: 1, 10: 1, 11: 1, 26: 1, 191: 1, 1352: 1, 157: 1, 173: 1, 209: 1, 103: 1, 1067: 1, 1528: 1, 102: 1, 393: 1, 504: 1, 714: 1, 20: 1 };
+
+    /* ======================================================================
+     * 5.2 БОЕВОЙ ЦИКЛ: S2c_start builder + confirmstart push
+     * ====================================================================== */
+    /** Полные данные боя battle.S2c_start (для пуша 104 и запроса 1067) */
+    function buildS2cStart() {
+        var p = getProto(1067);
+        var r = new p.response();
+        var prog = campaignProgress();
+        r.fid = String(prog.pass_id);
+        r.battle_type = 1;
+        r.time = 0;              // 0 = без лимита времени
+        r.is_losecheck = 0;
+        // свой отряд со статами
+        var heroes = (store.heroes || []).slice(0, 5);
+        r.owarlist = heroes.map(function (h, i) {
+            var w = new window.battle.Battle_ownside_warrior_enc();
+            w.hero_id = String(h.id);
+            w.pos = i + 1;
+            w.i_attr = heroAttrList(h);
+            return w;
+        });
+        // текущие HP/ярость героев (полные, ярость 0)
+        r.ohplist = heroes.map(function (h) {
+            var hp = new window.battle.Battle_ownside_hp();
+            hp.hero_id = String(h.id);
+            hp.hp = 4000 + (h.rare || 1) * 1000;
+            return hp;
+        });
+        r.oragelist = heroes.map(function (h) {
+            var rg = new window.battle.Battle_ownside_rage();
+            rg.hero_id = String(h.id);
+            rg.rage = 0;
+            return rg;
+        });
+        // враги со статами из формулы клиента
+        var cm = chapterMonsters(prog.chapter_id);
+        if (cm) {
+            r.ewarlist = cm.mons.map(function (m, i) {
+                var w = new window.battle.Battle_enemy_warrior();
+                var md = (window.Conf.MonsterData || {})[String(m.MonsterNo)] || {};
+                w.no = m.MonsterNo;
+                w.enemy_id = 'm_' + m.MonsterNo + '_' + i;
+                w.pos = m.Pos || (i + 1);
+                w.name = md.Name || '';
+                w.rare = m.Rare || 1;
+                w.grade = m.Grade || 1;
+                w.fgrade = m.FGrade || m.Grade || 1;
+                w.modle = String(md.Modle || '');
+                w.camp = md.Camp || 2;
+                w.career = md.Career || 1;
+                w.ragekill = md.RageKill || 0;
+                w.exlusive_grade = 0;
+                w.score = 1000;
+                w.i_attr = monsterAttrList(m.MonsterNo, m.Grade || 1);
+                return w;
+            });
+        }
+        return r;
+    }
 
     /* ======================================================================
      * 6. ВИРТУАЛЬНЫЙ WEBSOCKET
