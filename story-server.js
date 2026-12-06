@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  KUCHKA STORY SERVER v1.0 — восстановление сюжетного режима (герои)
+ *  KUCHKA STORY SERVER v1.1 — восстановление сюжетного режима (герои)
  * ============================================================================
  *  Работает поверх PseudoServer v1.4, НЕ изменяя его. Подключается в manifest
  *  сразу после pseudo-server.js (до библиотек игры) и:
@@ -26,8 +26,12 @@
  *    3. Протокол сюжета (act_type 136, боевой тип 71):
  *         802  push  S2c_themeact_tablist        — тема активности
  *         914        S2c_themeact_maincfg        — конфиг темы (вкладка)
- *         915        S2c_themeact_viewcfg        — ClassName="PlotMainView"
- *         1488 push  S2c_heroplot_act_push       — активность открыта
+ *         915        S2c_themeact_viewcfg        — ClassName="PlotMainView",
+ *                      Param=[1,290,160,160] (Param[0]=1 -> игра сама открывает
+ *                      промо-окно PlotActView1 после входа)
+ *         1488 push  S2c_heroplot_act_push       — активность открыта,
+ *                      plot_get_way_no=136 (Conf.ItemWayData[136].Id совпадает
+ *                      с iway id -> кнопка промо-окна ведёт в сюжет)
  *         1462       S2c_heroplot_mainui         — главы/уровни/записи
  *         1463       S2c_heroplot_play           — диалоги сюжета
  *         1461       S2c_heroplot_plot_is_success— диалог просмотрен
@@ -41,13 +45,14 @@
  *    4. Прогресс сюжета хранится в localStorage (свой неймспейс) и переживает
  *       перезагрузку. API для дебаг-админки: window.PseudoServer.plot
  *       (progress / doneCount / cfg / reset / unlockAll / completeAll) и
- *       window.PseudoServer.openStoryMode().
+ *       window.PseudoServer.openStoryMode() — открытие окна сюжета с обходом
+ *       funcId-блокировки (ThemeActivityView.funcId=1150 требует 20 уровень).
  * ============================================================================
  */
 (function () {
     'use strict';
 
-    var VERSION = '1.0';
+    var VERSION = '1.1';
     var TAG = '%c[StoryServer]';
     var TAG_STYLE = 'color:#b7791f;font-weight:bold';
 
@@ -113,6 +118,7 @@
         var PLOT_TAB_NO = 1;          // tab_no
         var PLOT_BATTLE_BASE = 71000; // база fid сюжетных боёв
         var PLOT_BATTLE_TYPE = 71;    // боевой тип сюжета (PlotFightView/Result)
+        var PLOT_WAY_NO = 136;        // Conf.ItemWayData[136] -> кнопка промо-окна
         var PLOT_BEFORE_BASE = 600000; // plot_no диалогов "до боя"
         var PLOT_AFTER_BASE = 620000;  // plot_no диалогов "после боя"
 
@@ -441,7 +447,7 @@
         }
 
         function buildS2cStart(fid) {
-            var r = {};
+            var r = new (getProto(1067).response)();
             var pass = plotPassByBattleFid(fid);
             r.fid = String(fid);
             r.battle_type = PLOT_BATTLE_TYPE;
@@ -449,10 +455,16 @@
             r.is_losecheck = 0;
             r.owarlist = ownWarriors(window.battle.Battle_ownside_warrior_enc, true);
             r.ohplist = (PS.state.heroes || []).slice(0, 5).map(function (h) {
-                return { hero_id: String(h.id), hp: 4000 + (h.rare || 1) * 1000 };
+                var hp = new window.battle.Battle_ownside_hp();
+                hp.hero_id = String(h.id);
+                hp.hp = 4000 + (h.rare || 1) * 1000;
+                return hp;
             });
             r.oragelist = (PS.state.heroes || []).slice(0, 5).map(function (h) {
-                return { hero_id: String(h.id), rage: 0 };
+                var rg = new window.battle.Battle_ownside_rage();
+                rg.hero_id = String(h.id);
+                rg.rage = 0;
+                return rg;
             });
             r.ewarlist = enemyWarriors(plotPassMonsters(pass), window.battle.Battle_enemy_warrior);
             return r;
@@ -497,7 +509,7 @@
                 item.RedTipsNo = [];
                 item.PackIcon = '';
                 item.ClassName = 'PlotMainView';
-                item.Param = [];
+                item.Param = [1, 290, 160, 160]; // Param[0]=1 -> игра открывает PlotActView1 (промо-окно сюжета)
                 item.Special = 0;
                 item.HelpId = 0;
                 item.MoneyBar = [];
@@ -550,7 +562,6 @@
 
         function hMainUI(sock, tabNo) {
             var PlotRecCls = window.themeactivity && window.themeactivity.PlotRecord;
-            var cfg = plotCfg();
             var prog = plotProgress();
             ensureState();
             var p = getProto(1462);
@@ -566,7 +577,7 @@
             resp.new_chap_id = prog.new_chap_id;
             resp.new_pass_id = prog.new_pass_id;
             resp.plot_map_width = 5;
-            resp.plot_get_way_no = 0;
+            resp.plot_get_way_no = PLOT_WAY_NO;
             resp.is_get_all_reward = false;
             resp.curr_reward_chap_no = 0;
             resp.chapter_info = buildChapterInfos();
@@ -790,7 +801,7 @@
                     deliver(sock, 1488, {
                         act_type: PLOT_ACT_TYPE,
                         actsub_type: PLOT_ACTSUB,
-                        plot_get_way_no: 0,
+                        plot_get_way_no: PLOT_WAY_NO, // Conf.ItemWayData[136].Id == iway id — кнопка промо-окна ведёт в сюжет
                         hero_no: 0,
                         act_endtime: Math.floor(Date.now() / 1000) + 90 * 86400
                     }, true);
@@ -875,20 +886,21 @@
 
         /* ==================================================================
          * ОТКРЫТИЕ СЮЖЕТНОГО ОКНА В КЛИЕНТЕ
+         *  ThemeActivityView.funcId = 1150 (требует 20 уровень в ActivateData).
+         *  Vopen молча не открывает окно, пока funcId-блокировка активна, поэтому
+         *  временно обнуляем funcId на время вызова (админ-обход для отладки).
          * ================================================================== */
         function openStoryMode() {
             try {
                 var ViewCls = window.egret && egret.getDefinitionByName('ThemeActivityView');
-                if (ViewCls) {
-                    if (window.Vopen) { Vopen(ViewCls, 0); return true; }
-                    if (window.WinPushMgr && WinPushMgr.ins) {
-                        WinPushMgr.ins().addWin({ view: new ViewCls(), param: [0] });
-                        return true;
-                    }
-                }
-                warn('openStoryMode: ThemeActivityView недоступен');
-            } catch (e) { warn('openStoryMode failed:', e && e.message); }
-            return false;
+                if (!ViewCls || !window.Vopen) { warn('openStoryMode: ThemeActivityView/Vopen недоступны'); return false; }
+                var saved = ViewCls.funcId;
+                try { ViewCls.funcId = 0; } catch (e) { /* noop */ }
+                var result;
+                try { result = Vopen(ViewCls, PLOT_ACT_TYPE, PLOT_ACTSUB); }
+                finally { try { ViewCls.funcId = saved; } catch (e) { /* noop */ } }
+                return !!result;
+            } catch (e) { warn('openStoryMode failed:', e && e.message); return false; }
         }
 
         /* ==================================================================
