@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  KUCHKA STORY SERVER v1.1 — восстановление сюжетного режима (герои)
+ *  KUCHKA STORY SERVER v1.2 — восстановление сюжетного режима (герои)
  * ============================================================================
  *  Работает поверх PseudoServer v1.4, НЕ изменяя его. Подключается в manifest
  *  сразу после pseudo-server.js (до библиотек игры) и:
@@ -23,7 +23,16 @@
  *         - враги:          Conf.BattleData (реальные составы монстров);
  *         - награды:        Conf.RewardData.
  *
- *    3. Протокол сюжета (act_type 136, боевой тип 71):
+ *    3. НУМЕРАЦИЯ (требование клиента):
+ *         chapter_id  — ПОЗИЦИЯ главы в списке (1..N): клиент делает
+ *                       chapter_info[chapter_id-1] и грузит plot_chapter_nameN;
+ *         pass_no     — ГЛОБАЛЬНЫЙ сквозной номер уровня (1..11);
+ *         pass_id     — номер уровня внутри главы;
+ *         unlock      — день разблокировки главы (сравнивается с day_no);
+ *         new_chap_id — позиция текущей главы; new_pass_id — уровень в главе.
+ *       Оригинальные номера PlotPassData (108…) хранятся в src_chapter.
+ *
+ *    4. Протокол сюжета (act_type 136, боевой тип 71):
  *         802  push  S2c_themeact_tablist        — тема активности
  *         914        S2c_themeact_maincfg        — конфиг темы (вкладка)
  *         915        S2c_themeact_viewcfg        — ClassName="PlotMainView",
@@ -42,7 +51,7 @@
  *         1496       S2c_heroplot_chap_reward_ui — состояния наград глав
  *         1487       S2c_heroplot_battle_record  — записи боёв
  *
- *    4. Прогресс сюжета хранится в localStorage (свой неймспейс) и переживает
+ *    5. Прогресс сюжета хранится в localStorage (свой неймспейс) и переживает
  *       перезагрузку. API для дебаг-админки: window.PseudoServer.plot
  *       (progress / doneCount / cfg / reset / unlockAll / completeAll) и
  *       window.PseudoServer.openStoryMode() — открытие окна сюжета с обходом
@@ -52,7 +61,7 @@
 (function () {
     'use strict';
 
-    var VERSION = '1.1';
+    var VERSION = '1.2';
     var TAG = '%c[StoryServer]';
     var TAG_STYLE = 'color:#b7791f;font-weight:bold';
 
@@ -122,7 +131,7 @@
         var PLOT_BEFORE_BASE = 600000; // plot_no диалогов "до боя"
         var PLOT_AFTER_BASE = 620000;  // plot_no диалогов "после боя"
 
-        /** Персонажи сюжетных глав (heroNo из Conf.HeroData) */
+        /** Персонажи сюжетных глав (heroNo из Conf.HeroData, ключ = src_chapter) */
         var PLOT_CHARS = {
             '108': 3001,  // Клара
             '109': 6005,  // Оракул (Сумер. лес / Оракул)
@@ -178,6 +187,12 @@
 
         /* ==================================================================
          * КОНФИГ СЮЖЕТА (из Conf, кэш)
+         *  ВАЖНО (по логике клиента): chapter_id — это ПОЗИЦИЯ главы в списке
+         *  (1..N: клиент делает chapter_info[chapter_id-1], ищет ресурсы
+         *  plot_chapter_nameN), pass_no — ГЛОБАЛЬНЫЙ сквозной номер уровня,
+         *  pass_id — номер уровня внутри главы, unlock — день разблокировки
+         *  (сравнивается с day_no). Оригинальные номера PlotPassData (108…)
+         *  сохраняются в src_chapter для выборки персонажей.
          * ================================================================== */
         function plotCfg() {
             if (plotCfg._cache) return plotCfg._cache;
@@ -185,18 +200,20 @@
             try {
                 var pd = (window.Conf && window.Conf.PlotPassData) || {};
                 var chOrder = ['108', '109', '110', '111', '112', '118', '605'].filter(function (c) { return pd[c]; });
-                chOrder.forEach(function (chId) {
+                chOrder.forEach(function (chId, posIdx) {
                     var passes = pd[chId];
                     var passIds = Object.keys(passes).sort();
                     if (!passIds.length) return;
                     var first = passes[passIds[0]];
+                    var seqChapter = posIdx + 1; // chapter_id = позиция 1..N
                     var passInfos = [];
-                    passIds.forEach(function (pid) {
+                    passIds.forEach(function (pid, pi) {
                         var p = passes[pid];
-                        var seq = flat.length + 1;
+                        var seq = flat.length + 1; // глобальный pass_no
                         var info = {
-                            chapter_id: +chId,
-                            pass_id: +pid,
+                            chapter_id: seqChapter,
+                            src_chapter: +chId,
+                            pass_id: pi + 1,
                             pass_no: seq,
                             reward_no: p.RewardNo || 0,
                             battle_no: PLOT_BATTLE_BASE + (++battleSeq),
@@ -211,12 +228,13 @@
                         flat.push(info);
                     });
                     chapters.push({
-                        chapter_id: +chId,
-                        unlock: 1,
+                        chapter_id: seqChapter,
+                        src_chapter: +chId,
+                        unlock: 1, // день разблокировки (day_no=1 — открыто сразу)
                         pass_info: passInfos,
                         chapter_reward_no: 0,
                         chapter_desc: first.HeadChapterName || '',
-                        chapter_name: first.ChapterName || ('Глава ' + chId)
+                        chapter_name: first.ChapterName || ('Глава ' + seqChapter)
                     });
                 });
             } catch (e) { warn('plotCfg build failed:', e && e.message); }
@@ -323,16 +341,16 @@
             var next = cfg.flat[newPassNo - 1] || cfg.flat[cfg.flat.length - 1];
             return {
                 new_pass_no: newPassNo,
-                new_chap_id: next ? next.chapter_id : 108,
-                new_pass_id: next ? next.pass_id : 0
+                new_chap_id: next ? next.chapter_id : 1, // позиция главы (1..N)
+                new_pass_id: next ? next.pass_id : 1     // номер уровня в главе
             };
         }
 
         /* ==================================================================
          * ДИАЛОГИ СЮЖЕТА (персонажи из HeroData)
          * ================================================================== */
-        function plotCharacter(chapterId) {
-            var heroNo = PLOT_CHARS[String(chapterId)] || 201;
+        function plotCharacter(srcChapter) {
+            var heroNo = PLOT_CHARS[String(srcChapter)] || 201;
             var md = (window.Conf.HeroData || {})[String(heroNo)] || {};
             return {
                 heroNo: heroNo,
@@ -343,9 +361,9 @@
 
         function plotDialogue(plotNo, passNo) {
             var pass = plotPassByNo(passNo) || plotPassByBattleFid(String(plotNo));
-            var chId = pass ? pass.chapter_id : 0;
+            var srcCh = pass ? pass.src_chapter : 0;
             var ch = plotChapterOfPass(passNo);
-            var chr = plotCharacter(chId);
+            var chr = plotCharacter(srcCh);
             var heroStory = '';
             try {
                 var hs = (window.Conf.HeroStoryData || {})[String(chr.heroNo)];
@@ -592,7 +610,8 @@
             resp.fighted = plot.fighted.slice();
             sock._deliver(packetResponse(1462, p.response.encode(resp).finish()));
             log('1462: mainui — глав ' + (resp.chapter_info ? resp.chapter_info.length : 0) +
-                ', new_pass_no=' + prog.new_pass_no + ', пройдено ' + doneCount());
+                ', new_pass_no=' + prog.new_pass_no + ', new_chap_id=' + prog.new_chap_id +
+                ', пройдено ' + doneCount());
         }
 
         function hPlay(sock, req) {
